@@ -1,0 +1,182 @@
+{
+  "planVersion": 2,
+  "n": 9612,
+  "monday": "2026-09-21",
+  "isoWeek": "2026-W39",
+  "days": [
+    {
+      "date": "2026-09-21",
+      "weekday": "Mon",
+      "d": 1,
+      "loops": 6,
+      "slice": 1602,
+      "toRank": 1601,
+      "plays": 9612,
+      "shortfall": 0,
+      "words": 3577,
+      "estAudioSec": null,
+      "estWorkSec": null,
+      "sessions": null,
+      "missingAudio": 0,
+      "recovery": false
+    },
+    {
+      "date": "2026-09-22",
+      "weekday": "Tue",
+      "d": 2,
+      "loops": 5,
+      "slice": 1922,
+      "toRank": 1921,
+      "plays": 9610,
+      "shortfall": 2,
+      "words": 4376,
+      "estAudioSec": null,
+      "estWorkSec": null,
+      "sessions": null,
+      "missingAudio": 0,
+      "recovery": false
+    },
+    {
+      "date": "2026-09-23",
+      "weekday": "Wed",
+      "d": 3,
+      "loops": 4,
+      "slice": 2403,
+      "toRank": 2402,
+      "plays": 9612,
+      "shortfall": 0,
+      "words": 5574,
+      "estAudioSec": null,
+      "estWorkSec": null,
+      "sessions": null,
+      "missingAudio": 0,
+      "recovery": false
+    },
+    {
+      "date": "2026-09-24",
+      "weekday": "Thu",
+      "d": 4,
+      "loops": 3,
+      "slice": 3204,
+      "toRank": 3203,
+      "plays": 9612,
+      "shortfall": 0,
+      "words": 7598,
+      "estAudioSec": null,
+      "estWorkSec": null,
+      "sessions": null,
+      "missingAudio": 0,
+      "recovery": false
+    },
+    {
+      "date": "2026-09-25",
+      "weekday": "Fri",
+      "d": 5,
+      "loops": 2,
+      "slice": 4806,
+      "toRank": 4805,
+      "plays": 9612,
+      "shortfall": 0,
+      "words": 11782,
+      "estAudioSec": null,
+      "estWorkSec": null,
+      "sessions": null,
+      "missingAudio": 0,
+      "recovery": false
+    },
+    {
+      "date": "2026-09-26",
+      "weekday": "Sat",
+      "d": 6,
+      "loops": 1,
+      "slice": 9612,
+      "toRank": 9611,
+      "plays": 9612,
+      "shortfall": 0,
+      "words": 25272,
+      "estAudioSec": null,
+      "estWorkSec": null,
+      "sessions": null,
+      "missingAudio": 0,
+      "recovery": false
+    },
+    {
+      "date": "2026-09-27",
+      "weekday": "Sun",
+      "d": 7,
+      "loops": 0,
+      "slice": 0,
+      "toRank": -1,
+      "plays": 0,
+      "shortfall": 0,
+      "words": 0,
+      "estAudioSec": null,
+      "estWorkSec": null,
+      "sessions": null,
+      "missingAudio": 0,
+      "recovery": true
+    }
+  ],
+  "coverage": [
+    {
+      "fromRank": 0,
+      "toRank": 1601,
+      "lines": 1602,
+      "passes": 6,
+      "loopsPerWeek": 21,
+      "pct": 16.7
+    },
+    {
+      "fromRank": 1602,
+      "toRank": 1921,
+      "lines": 320,
+      "passes": 5,
+      "loopsPerWeek": 15,
+      "pct": 3.3
+    },
+    {
+      "fromRank": 1922,
+      "toRank": 2402,
+      "lines": 481,
+      "passes": 4,
+      "loopsPerWeek": 10,
+      "pct": 5.0
+    },
+    {
+      "fromRank": 2403,
+      "toRank": 3203,
+      "lines": 801,
+      "passes": 3,
+      "loopsPerWeek": 6,
+      "pct": 8.3
+    },
+    {
+      "fromRank": 3204,
+      "toRank": 4805,
+      "lines": 1602,
+      "passes": 2,
+      "loopsPerWeek": 3,
+      "pct": 16.7
+    },
+    {
+      "fromRank": 4806,
+      "toRank": 9611,
+      "lines": 4806,
+      "passes": 1,
+      "loopsPerWeek": 1,
+      "pct": 50.0
+    }
+  ],
+  "totals": {
+    "plays": 57670,
+    "passesPerLine": 6.0,
+    "estAudioSec": null,
+    "estWorkSec": null,
+    "sessions": null,
+    "breakSec": null,
+    "elapsedSec": null
+  },
+  "measurement": null,
+  "generatedAt": "2026-09-22T18:36:42+00:00",
+  "tool": "tools/week_plan.py"
+}

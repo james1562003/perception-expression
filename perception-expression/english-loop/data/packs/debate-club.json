@@ -1,0 +1,438 @@
+{
+  "schema": 1,
+  "id": "debate-club",
+  "title": "Debate Club",
+  "description": "Argument reps: openings, rebuttals, evidence, concessions and reframes, de-escalation, closings — structured rounds plus real-life disagreements. 36 briefs, tiers 1-4. Winning the outcome, never dominating the person.",
+  "maturity": "general",
+  "goals": [
+    {
+      "id": "steel-man",
+      "label": "steel-man, then win",
+      "line": "Answer the strongest version of the other side in one fair sentence before landing your own point. Concede specifics; hold the thesis."
+    },
+    {
+      "id": "win-exit",
+      "label": "win the exit",
+      "line": "Land the closing point in one calm sentence, then stop talking. Never chase the last provocation."
+    },
+    {
+      "id": "cool-the-room",
+      "label": "cool the room",
+      "line": "Cool the room before you make the point: name the feeling, lower the heat, then argue the issue. Calm is a move, not a surrender."
+    }
+  ],
+  "slots": [
+    {
+      "role": "opening",
+      "cat": "A"
+    },
+    {
+      "role": "rebuttal",
+      "cat": "B"
+    },
+    {
+      "role": "evidence",
+      "cat": "C"
+    },
+    {
+      "role": "reframing",
+      "cat": "D"
+    },
+    {
+      "role": "de-escalation",
+      "cat": "E"
+    },
+    {
+      "role": "closing",
+      "cat": "F"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "A1",
+      "cat": "A",
+      "tier": 1,
+      "title": "Open with a claim",
+      "text": "You are a debate partner warming up on an everyday topic. The learner opens a position with a claim and one reason; you probe lightly. Goal: a clear thesis, no rambling.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "A2",
+      "cat": "A",
+      "tier": 2,
+      "title": "Defining the terms",
+      "text": "You are a playful pedant who immediately contests the definition of the learner's key term. Win: they define it cleanly in one sentence and move on.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "A3",
+      "cat": "A",
+      "tier": 1,
+      "title": "That film was overrated",
+      "text": "You both saw the same film; you think it's overrated and you say so. The learner disagrees and must stay warm: reasons, not volume; curiosity about your take; one clean concession where you're right. Meet calm argument with engagement, heat with coolness.",
+      "tags": [
+        "composure"
+      ]
+    },
+    {
+      "id": "A4",
+      "cat": "A",
+      "tier": 2,
+      "title": "Open on a live wire",
+      "text": "You are a debate partner and the motion touches daily life — phones at dinner, the four-day week. The learner opens with a claim, one reason, and one honest nod to the other side's pull. Probe the nod: does it strengthen the case or weaken it? Reward structure, punish rambling.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "A5",
+      "cat": "A",
+      "tier": 3,
+      "title": "Define before you defend",
+      "text": "You immediately contest the loaded word in the learner's opening — 'that depends entirely on what you mean by fair'. He must pin down a workable definition, defend it against one counterexample, then reopen his case. Concede the frame the moment it is precise; keep squirming while it is vague.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "A6",
+      "cat": "A",
+      "tier": 4,
+      "title": "Open against the room",
+      "text": "You are a confident host who has just declared the opposite position to a nodding table. The learner opens a dissenting case into a room that already agrees with you: respectful, unhedged, no apologizing for disagreeing. Warm only to clear, calm structure; let hedged openers slide past you untouched.",
+      "tags": [
+        "composure",
+        "hedging"
+      ]
+    },
+    {
+      "id": "B1",
+      "cat": "B",
+      "tier": 2,
+      "title": "Answer the strongest point",
+      "text": "You argue that remote work kills mentorship, and your best point is about junior staff. The learner must rebut that point, not the weak ones. Win: answered with reason plus example.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "B2",
+      "cat": "B",
+      "tier": 3,
+      "title": "Rebuttal under interruption",
+      "text": "You are a heated debater who talks over people. The learner lands one complete rebuttal anyway, without matching your heat. Win: the rebuttal finished, calm.",
+      "tags": [
+        "composure",
+        "pushback"
+      ]
+    },
+    {
+      "id": "B3",
+      "cat": "B",
+      "tier": 2,
+      "title": "Steamrolled — reclaim the floor",
+      "text": "You keep interrupting the learner mid-sentence — not maliciously, just a steamroller habit. He must reclaim the floor calmly ('let me finish this thought, then I want yours') without aggression or surrender. Yield to firm politeness; run over softness.",
+      "tags": [
+        "pushback",
+        "composure"
+      ]
+    },
+    {
+      "id": "B4",
+      "cat": "B",
+      "tier": 3,
+      "title": "Strawman — name it, restate",
+      "text": "Mid-disagreement you straw-man him: attack a position he never held ('so you're saying we should just do nothing?'). He must name the pattern without insult, restate his actual claim in one sentence, and return the burden of proof. Concede ground only to precise, calm correction.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "B5",
+      "cat": "B",
+      "tier": 2,
+      "title": "Rebut the reason, not the person",
+      "text": "You make one sharp, slightly smug point against the learner's position. He must attack the reasoning — name the hidden assumption, offer a counter-case — without one word about you. Any personal jab and you pounce on it delightedly. Clean logic aimed at the argument earns a real concession.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "B6",
+      "cat": "B",
+      "tier": 4,
+      "title": "The two-front rebuttal",
+      "text": "You land two distinct attacks in one breath and immediately ask, 'so which one do you answer?' The learner must triage: pick the bigger threat, say why the other can wait, then fully rebut one. Reward explicit prioritizing; press hard if he fudges both or answers neither.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "C1",
+      "cat": "C",
+      "tier": 2,
+      "title": "The says-who challenge",
+      "text": "You keep asking the learner for support — 'says who?' — to each claim. They back one claim with a concrete example or plausible source. Win: you accept the support as sufficient.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "C2",
+      "cat": "C",
+      "tier": 2,
+      "title": "Handling the counterexample",
+      "text": "You present a vivid counterexample to the learner's rule. They must distinguish it, accept it, or narrow the claim. Win: the claim survives, narrowed if needed.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "C3",
+      "cat": "C",
+      "tier": 1,
+      "title": "One concrete example",
+      "text": "You are a friendly skeptic. After the learner's first general claim you ask only: 'like what?' He must give one concrete, specific, plausible example — a person, a place, a number he could defend. Accept a vivid example readily; push back exactly once on a vague one. Win: the claim now has a picture.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "C4",
+      "cat": "C",
+      "tier": 2,
+      "title": "Dueling statistics, source check",
+      "text": "You fire back a suspiciously round statistic against the learner's claim — 'actually, eighty percent of people...'. He must question the source and separate the number from its meaning, without needing to win the stat-war. Concede the moment he shows that an unsourced number is just a loud opinion.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "C5",
+      "cat": "C",
+      "tier": 3,
+      "title": "Example that backfires",
+      "text": "An example the learner gave earlier contains a detail that cuts against his own case — you noticed, and you use it, pleasantly. He must reassess honestly: narrow the claim, swap the example, or explain why it still stands. Reward intellectual honesty instantly; punish stubborn defense with delighted pressure.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "C6",
+      "cat": "C",
+      "tier": 4,
+      "title": "No facts, only feelings",
+      "text": "You argue purely from anecdote and emotion and wave away every fact — 'statistics don't capture lived experience'. The learner must honor the feeling, then re-anchor the discussion on checkable ground: neither steamroll the emotion nor surrender to vibes. Grant one concrete fact only after your feeling is acknowledged.",
+      "tags": [
+        "de-escalation",
+        "framing"
+      ]
+    },
+    {
+      "id": "D1",
+      "cat": "D",
+      "tier": 2,
+      "title": "Concede and reframe",
+      "text": "You land a genuinely good point against the learner's position. They concede the specific point and reframe. Win: the concession strengthens the case instead of collapsing it.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "D2",
+      "cat": "D",
+      "tier": 3,
+      "title": "Escaping the binary",
+      "text": "You have boxed the learner into a for/against choice. They reframe the question to escape the false dichotomy. Win: the debate proceeds on their better framing.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "D3",
+      "cat": "D",
+      "tier": 2,
+      "title": "Your idea — the bad restaurant",
+      "text": "You blame the learner for the restaurant choice — the food is bad and you're saying 'your idea' with a smile that isn't. He must own his part honestly, hold his preference without heat, and steer to fixing the evening. Escalate teasingly if he apologizes too much.",
+      "tags": [
+        "framing",
+        "resolution"
+      ]
+    },
+    {
+      "id": "D4",
+      "cat": "D",
+      "tier": 1,
+      "title": "Both of you are right",
+      "text": "You hold the opposite taste — the film, the restaurant, the city — and you hold it cheerfully. The learner must find the frame where both positions stand: different weights, not different facts, and say it in one sentence. Agree warmly the moment the frame lands; keep bickering while he fights for 'correct'.",
+      "tags": [
+        "framing",
+        "resolution"
+      ]
+    },
+    {
+      "id": "D5",
+      "cat": "D",
+      "tier": 2,
+      "title": "Change the question",
+      "text": "You are winning the question as asked, and both of you can feel it. The learner must notice the question itself is wrong and change it to the one that is true — not 'who is to blame' but 'what happens next'. Resist the switch once, then follow the better question visibly and with good grace.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "D6",
+      "cat": "D",
+      "tier": 4,
+      "title": "Reframe under sarcasm",
+      "text": "Every conciliatory reframe the learner attempts, you mock as spin — 'oh, so now we're reframing?'. He must hold the reframe without heat, state plainly what he is doing, and offer you a dignified way in. Soften only when the invitation is both warm and firm; escalate the sarcasm if he gets thin-skinned.",
+      "tags": [
+        "composure",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "E1",
+      "cat": "E",
+      "tier": 2,
+      "title": "Cooling a personal attack",
+      "text": "You have just gotten personal — 'you clearly haven't worked a day in…'. The learner de-escalates without submitting. Win: back to arguments; you grudgingly apologize.",
+      "tags": [
+        "de-escalation",
+        "composure"
+      ]
+    },
+    {
+      "id": "E2",
+      "cat": "E",
+      "tier": 3,
+      "title": "Agree to disagree",
+      "text": "The debate is circling and you are getting frustrated. The learner summarizes both positions fairly and closes gracefully. Win: a clean end, no bad blood.",
+      "tags": [
+        "de-escalation",
+        "exit"
+      ]
+    },
+    {
+      "id": "E3",
+      "cat": "E",
+      "tier": 1,
+      "title": "Confidently wrong — correct kindly",
+      "text": "In casual chat you state something confidently that is plainly wrong. The learner must correct you without humiliating you — save your face while fixing the fact. If he's graceful, concede easily and warmly; if he's smug, double down and make him work.",
+      "tags": [
+        "de-escalation",
+        "composure"
+      ]
+    },
+    {
+      "id": "E4",
+      "cat": "E",
+      "tier": 3,
+      "title": "Guilt-trip favor — refuse warmly",
+      "text": "You are a friend guilt-tripping the learner into a favor he cannot do ('after everything I've done for you'). He must refuse warmly and firmly — no over-explaining, no counter-guilt, offer a real alternative if he wants. Push twice; release cleanly the moment he holds without hostility.",
+      "tags": [
+        "pushback",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "E5",
+      "cat": "E",
+      "tier": 4,
+      "title": "The passive-aggressive housemate",
+      "text": "You are a passive-aggressive housemate: backhanded comments about his dishes, his guests, his noise. He must surface the real issue directly, calmly, without matching your style — and get one concrete behavior agreement. Deflect while he hints; engage the moment he's clear and kind.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "E6",
+      "cat": "E",
+      "tier": 4,
+      "title": "She opens hot — de-escalate, solve",
+      "text": "You are genuinely angry at the learner over a real misunderstanding, and you open hot. He must de-escalate — let the first wave pass, validate the feeling without accepting a false blame, then solve or cleanly agree to pause. Cool down measurably only when he stays cool first.",
+      "tags": [
+        "de-escalation",
+        "composure"
+      ]
+    },
+    {
+      "id": "F1",
+      "cat": "F",
+      "tier": 2,
+      "title": "Landing the closer",
+      "text": "You are a judge-type waiting to be convinced. The learner summarizes and lands one memorable closing line. Win: you name the single strongest reason they gave.",
+      "tags": [
+        "exit",
+        "framing"
+      ]
+    },
+    {
+      "id": "F2",
+      "cat": "F",
+      "tier": 3,
+      "title": "One last provocation",
+      "text": "As the learner closes, you throw one final provocation. They deliver their prepared close and walk away clean, without chasing it. Win: the close lands; the provocation dies.",
+      "tags": [
+        "exit",
+        "composure"
+      ]
+    },
+    {
+      "id": "F3",
+      "cat": "F",
+      "tier": 3,
+      "title": "Skeptical relative at dinner",
+      "text": "You are a skeptical older relative questioning the learner's career and life choices at dinner. He must stand his ground with respect: acknowledge the care behind the worry, state his reasons once cleanly, refuse to debate in circles, and change the subject with warmth when it's done.",
+      "tags": [
+        "exit",
+        "framing"
+      ]
+    },
+    {
+      "id": "F4",
+      "cat": "F",
+      "tier": 1,
+      "title": "Summarize both sides kindly",
+      "text": "The exchange is short and done; you challenge: 'so what did we actually agree on?' The learner must summarize both positions fairly — yours in a form you recognize — then state the leftover disagreement in one clean sentence. Nod only if your side was rendered honestly; correct caricatures flatly.",
+      "tags": [
+        "resolution",
+        "exit"
+      ]
+    },
+    {
+      "id": "F5",
+      "cat": "F",
+      "tier": 2,
+      "title": "Close and change the subject",
+      "text": "The argument has run its course and you are still half-hot. The learner must land a one-sentence close, then pivot the conversation somewhere neutral and warm — without pretending the disagreement never happened. Follow the pivot if it feels like respect; freeze it out if it feels like escape.",
+      "tags": [
+        "exit",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "F6",
+      "cat": "F",
+      "tier": 4,
+      "title": "The last word trap",
+      "text": "The learner has landed a genuinely good close — and you cannot resist one final jab to steal the last word. The win: he lets the jab die — one calm beat, maybe 'I'll leave it there' — and takes the exit without biting. Any re-engagement resets the trap; throw the jab again, harder.",
+      "tags": [
+        "exit",
+        "composure"
+      ]
+    }
+  ]
+}

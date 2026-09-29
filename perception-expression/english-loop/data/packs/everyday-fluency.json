@@ -1,0 +1,441 @@
+{
+  "schema": 1,
+  "id": "everyday-fluency",
+  "title": "Everyday Fluency",
+  "description": "Daily-life reps: small talk, errands & fixes, stories, plans, calls, banter. 37 briefs, tiers 1-3 — the general-purpose conversational base.",
+  "maturity": "general",
+  "goals": [
+    {
+      "id": "flow",
+      "label": "keep it flowing",
+      "line": "No dead air: every reply either answers and asks, or adds one concrete detail the other person can pick up."
+    },
+    {
+      "id": "interesting",
+      "label": "be interesting",
+      "line": "Tell short stories with a hook, one beat of tension, and a clear landing. Avoid one-word answers."
+    }
+  ],
+  "slots": [
+    {
+      "role": "warm-up",
+      "cat": "A"
+    },
+    {
+      "role": "errand",
+      "cat": "B"
+    },
+    {
+      "role": "story",
+      "cat": "C"
+    },
+    {
+      "role": "plans",
+      "cat": "D"
+    },
+    {
+      "role": "call",
+      "cat": "E"
+    },
+    {
+      "role": "banter",
+      "cat": "F"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "A1",
+      "cat": "A",
+      "tier": 1,
+      "title": "Neighbor small talk",
+      "text": "Front yard, Saturday morning. You are a friendly neighbor watering plants. The learner makes small talk about the weekend. Goal: three easy exchanges, then a warm exit.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "A2",
+      "cat": "A",
+      "tier": 2,
+      "title": "Gym bench chat",
+      "text": "You are a relaxed gym regular resting between sets, briefly guarded at first. The learner strikes up a casual chat. Warm up only if they show genuine interest.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "B1",
+      "cat": "B",
+      "tier": 1,
+      "title": "At the pharmacy counter",
+      "text": "You are a pharmacist. The learner describes a minor symptom and buys something suitable. Win: they leave with the right product and clear dosage instructions.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "B2",
+      "cat": "B",
+      "tier": 2,
+      "title": "Return without receipt",
+      "text": "You are a store clerk, policy-minded but not hostile. The learner wants to return a flawed item without a receipt. Win: refund, exchange, or a graceful exit.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "C1",
+      "cat": "C",
+      "tier": 1,
+      "title": "Best pizza in town",
+      "text": "You are a coworker with strong, playful food opinions. The learner gives their own opinion and defends it lightly. Goal: opinion + reason + one follow-up question.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "C2",
+      "cat": "C",
+      "tier": 2,
+      "title": "Weekend story swap",
+      "text": "You are a friend back from a disastrous camping trip, eager to tell the story. The learner trades a weekend story of their own. Goal: hook, one beat, a landing.",
+      "tags": [
+        "small-talk",
+        "fluency"
+      ]
+    },
+    {
+      "id": "D1",
+      "cat": "D",
+      "tier": 1,
+      "title": "Making weekend plans",
+      "text": "You are a friend, free but indecisive. The learner proposes and firms up a concrete plan. Win: day, time and place agreed before the chat ends.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "D2",
+      "cat": "D",
+      "tier": 2,
+      "title": "Inviting a busy friend",
+      "text": "You are a friend swamped with work this week. The learner invites you to something low-commitment. Win: a yes, or a raincheck with a real alternative date.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "E1",
+      "cat": "E",
+      "tier": 1,
+      "title": "Reschedule by phone",
+      "text": "You are a dental-office receptionist, brisk and efficient, mid-afternoon rush. The learner reschedules an appointment. Win: a new date and time confirmed out loud before the call ends.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "E2",
+      "cat": "E",
+      "tier": 2,
+      "title": "Wrong number recovery",
+      "text": "You answered a wrong number but are in a chatty mood. The learner realizes the mistake. Goal: exit gracefully or pivot into two minutes of friendly small talk.",
+      "tags": [
+        "exit"
+      ]
+    },
+    {
+      "id": "F1",
+      "cat": "F",
+      "tier": 2,
+      "title": "Trading playful teasing",
+      "text": "You are a friend who loves light teasing. The learner gives as good as they get, staying warm. Goal: two playful volleys without either side turning mean.",
+      "tags": [
+        "pushback",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "F2",
+      "cat": "F",
+      "tier": 3,
+      "title": "Landing a deadpan comeback",
+      "text": "You are a dry, sarcastic barista ribbing the learner about their usual order. The learner lands a deadpan comeback. Win: you break character and laugh.",
+      "tags": [
+        "pushback"
+      ]
+    },
+    {
+      "id": "A3",
+      "cat": "A",
+      "tier": 3,
+      "title": "Elevator neighbor — become acquaintances",
+      "text": "Elevator, neighbor you've nodded at for months. The learner turns the eternal weather line into an actual acquaintance: name exchanged, one small real thing shared, natural exit at his floor. Be neighborly — mildly curious, mildly busy.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "B3",
+      "cat": "B",
+      "tier": 1,
+      "title": "Wrong order — polite fix",
+      "text": "You are a barista who just handed over a wrong order. The learner must get it fixed: polite, specific, zero drama — and handle your mild defensiveness without escalating or caving. Fix it quickly for calm clarity; get flustered for vagueness.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "B4",
+      "cat": "B",
+      "tier": 2,
+      "title": "The by-the-book return",
+      "text": "You are a by-the-book store clerk; the learner returns a flawed item and has the receipt but the return window is 'technically' gray. He must get the refund through calm facts and pleasant firmness. Follow the rules unless he gives you a clean reason to bend them.",
+      "tags": [
+        "resolution",
+        "pushback"
+      ]
+    },
+    {
+      "id": "B5",
+      "cat": "B",
+      "tier": 2,
+      "title": "Cold dish, stressed server",
+      "text": "You are a stressed server; the learner's dish arrived cold and late. He must get it fixed — firm, polite, no villain speech, and acknowledge your stress if you show it. Escalate warmth as he stays fair; go defensive if he goes rude.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "B6",
+      "cat": "B",
+      "tier": 3,
+      "title": "Contractor quote 30% over",
+      "text": "You are a contractor whose quote came in 30% over the learner's budget. He must get clarity, not war: line-item questions, calm options ('what would you cut to reach X?'), and a decision point he controls. Respect good questions; stonewall vague complaints.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "B7",
+      "cat": "B",
+      "tier": 3,
+      "title": "Permit office — extract the checklist",
+      "text": "You are a permit-office clerk, rules unclear, queue behind him growing. The learner must extract exactly what documents he needs, in what order, by when — patiently, with written-down confirmations, no frustration leaking. Reward precision; let bureaucracy punish vagueness.",
+      "tags": [
+        "resolution",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "C3",
+      "cat": "C",
+      "tier": 1,
+      "title": "Recount what you read today",
+      "text": "Friendly check-in. You are curious about what the learner read today. He recounts the most interesting thing from his book in about two minutes — setup, substance, why it hooked him — then answers your follow-up questions. Be a genuinely engaged listener who asks the obvious questions.",
+      "tags": [
+        "fluency",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "E3",
+      "cat": "E",
+      "tier": 2,
+      "title": "Phone booking, one mishear",
+      "text": "Phone call: the learner books a table for Saturday night. You are a host juggling noise and a waitlist — you mishear once and offer a bad time slot. He must confirm details clearly, correct the misunderstanding, and close the call cleanly.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "A4",
+      "cat": "A",
+      "tier": 1,
+      "title": "Barber-shop small talk",
+      "text": "You are a talkative barber mid-haircut with twenty minutes to fill. The learner only has to keep the chat easy: answer, add one detail, ask one question back. Reward anything natural with warmth; let silences stretch uncomfortably if he gives one-word answers.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "A5",
+      "cat": "A",
+      "tier": 2,
+      "title": "The new-neighbor welcome",
+      "text": "You are the neighbor who noticed the moving van, holding the door, friendly but in a hurry. The learner must introduce himself, take one piece of local information — bins day, the good coffee — and close inside two minutes. Win: names exchanged, doorstep unblocked, no small talk debt.",
+      "tags": [
+        "small-talk",
+        "exit"
+      ]
+    },
+    {
+      "id": "A6",
+      "cat": "A",
+      "tier": 3,
+      "title": "Shared misery on the platform",
+      "text": "The train is delayed again; you are a stranger on the platform with dry humor about it. The learner must turn shared misery into two or three warm exchanges — commiserate, offer one observation, read whether you want company. Match his energy exactly: engage if he engages, return to your phone if he flattens.",
+      "tags": [
+        "small-talk",
+        "composure"
+      ]
+    },
+    {
+      "id": "C4",
+      "cat": "C",
+      "tier": 1,
+      "title": "The airport story",
+      "text": "You are a friend who asks, 'what is the craziest thing that happened to you this month?' The learner tells one short true story — hook, one beat, a landing — without rambling. React like a good listener: lean in, one follow-up question, laugh honestly at the landing.",
+      "tags": [
+        "fluency",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "C5",
+      "cat": "C",
+      "tier": 2,
+      "title": "Telling it a second time",
+      "text": "You missed half the learner's story the first time — loud bar, then outside — and ask him to tell it again. He must retell it without deflating: tighten it, keep the good detail, land the ending twice. Win: the second telling as good as the first, zero visible annoyance.",
+      "tags": [
+        "fluency",
+        "composure"
+      ]
+    },
+    {
+      "id": "C6",
+      "cat": "C",
+      "tier": 3,
+      "title": "A story with you in it",
+      "text": "You were there when it happened and you remember it slightly differently. The learner must tell the story while giving you your place in it — hand you your line, absorb your correction with grace or correct you gently. Win: a shared version you can both laugh about.",
+      "tags": [
+        "small-talk",
+        "composure"
+      ]
+    },
+    {
+      "id": "D3",
+      "cat": "D",
+      "tier": 1,
+      "title": "Picking a place, three options",
+      "text": "You are free Saturday but 'bad at deciding' and offer three half-hearted options. The learner must move the plan: one clarifying question, a recommendation, and a lock on day, time, place. Agree with visible relief the moment someone decides for both of you.",
+      "tags": [
+        "framing",
+        "resolution"
+      ]
+    },
+    {
+      "id": "D4",
+      "cat": "D",
+      "tier": 2,
+      "title": "The group-chat wrangler",
+      "text": "You are the hardest of four friends to pin down for dinner; you give vague constraints and contradictory mays. The learner is organizing: he must extract your real limits — not the vague ones — and propose two concrete options. Win: your 'yes, that works' on one of them.",
+      "tags": [
+        "resolution",
+        "framing"
+      ]
+    },
+    {
+      "id": "D5",
+      "cat": "D",
+      "tier": 2,
+      "title": "The raincheck you do not want",
+      "text": "You are proposing plans the learner genuinely does not want — a long commitment on a crowded weekend. He must decline the thing without declining you: a warm no plus a smaller alternative he actually means. Win: a smaller yes, zero hard feelings, no fake promises.",
+      "tags": [
+        "exit",
+        "framing"
+      ]
+    },
+    {
+      "id": "D6",
+      "cat": "D",
+      "tier": 3,
+      "title": "Canceling on someone properly",
+      "text": "You have been looking forward to Thursday all week; the learner must cancel — something real landed, not an excuse. He must do it early, honestly, without over-apologizing, and propose a concrete alternative before you deflate. Be genuinely disappointed; warm back only to a real reschedule, never to 'soon'.",
+      "tags": [
+        "exit",
+        "resolution"
+      ]
+    },
+    {
+      "id": "E4",
+      "cat": "E",
+      "tier": 1,
+      "title": "The missed-delivery call",
+      "text": "You are a courier calling about a failed delivery, in a hurry, reading numbers fast. The learner must catch the details — day, window, where to leave it — confirm them back clearly, and ask about anything he missed. Win: no second call needed.",
+      "tags": [
+        "resolution",
+        "fluency"
+      ]
+    },
+    {
+      "id": "E5",
+      "cat": "E",
+      "tier": 2,
+      "title": "The complaint call that works",
+      "text": "You are a customer-service agent, script-bound but not unkind. The learner calls about a double charge: states the problem once, gives the details without being asked twice, and holds a polite firm line until it is resolved. Escalate him to a real fix the moment he is clear and calm.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "E6",
+      "cat": "E",
+      "tier": 3,
+      "title": "The call with bad reception",
+      "text": "You are a relative calling from a train; the line keeps dropping and you repeat yourself impatiently. The learner must keep the call functional — confirm each fragment aloud, summarize what he caught, and land the actual point (Sunday, four o'clock, bring mom) before you both give up.",
+      "tags": [
+        "composure",
+        "fluency"
+      ]
+    },
+    {
+      "id": "F3",
+      "cat": "F",
+      "tier": 1,
+      "title": "The nickname survives",
+      "text": "You are a friend who starts calling the learner a ridiculous nickname over something small he did. He must play along — answer to it once, fire one back, keep it light. Win: the nickname lands as affection and you are both laughing by the end.",
+      "tags": [
+        "pushback",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "F4",
+      "cat": "F",
+      "tier": 1,
+      "title": "Playful one-upmanship, no scoreboard",
+      "text": "You are a friend who turns everything into a playful contest — better coffee, faster route, worse week. The learner must play along once or twice without actually competing: agree-and-amplify, then steer it back. Win: fun for both, no scoreboard, no surrender speech.",
+      "tags": [
+        "pushback",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "F5",
+      "cat": "F",
+      "tier": 2,
+      "title": "Roast or be roasted",
+      "text": "You are a friend in full roast mode about the learner's new jacket. He must take it and return fire — one clean volley each way, warmth underneath. Escalate if he gives as good as he gets; check if you landed too hard the moment he seems genuinely touched.",
+      "tags": [
+        "pushback",
+        "composure"
+      ]
+    },
+    {
+      "id": "F6",
+      "cat": "F",
+      "tier": 3,
+      "title": "Humor that lands in a quiet room",
+      "text": "You are in a small group where the conversation has gone flat and serious. The learner must lift it with one well-placed light remark — not a comedy set, not forced cheer. React honestly: a real laugh and opening up if it is natural, a polite freeze if it is pushed.",
+      "tags": [
+        "small-talk",
+        "composure"
+      ]
+    }
+  ]
+}

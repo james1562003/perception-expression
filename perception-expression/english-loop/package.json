@@ -1,0 +1,40 @@
+{
+  "name": "english-loop",
+  "version": "0.3.4",
+  "private": true,
+  "description": "Local-first English training loop: READ (PDF books) \u00b7 DRILL (sentence trainer on the owner-fixed Mon\u2013Sat slice\u00d7loops plan) \u00b7 TALK (Gemini 3.8 Live conversation with 3 suggestions)",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "clean": "sh tools/clean.sh",
+    "clean:dry": "sh tools/clean.sh --dry-run",
+    "clean:all": "sh tools/clean.sh --all",
+    "measure": "python3 tools/measure_audio.py",
+    "measure:selftest": "python3 tools/measure_audio.py --selftest",
+    "plan": "python3 tools/week_plan.py",
+    "plan:selftest": "python3 tools/week_plan.py --selftest",
+    "plan:check": "node tools/check_plan_mirror.mjs",
+    "pacer:selftest": "node tools/check_pacer.mjs",
+    "assist:extract": "node tools/extract_book_text.mjs",
+    "assist:audio": "python3 tools/book_audio.py",
+    "assist:voices": "python3 tools/voice_pick.py",
+    "assist:selftest": "python3 tools/book_audio.py --selftest"
+  },
+  "dependencies": {
+    "next": "^16.3.5",
+    "pdfjs-dist": "^5.5.207",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

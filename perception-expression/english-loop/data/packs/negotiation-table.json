@@ -1,0 +1,446 @@
+{
+  "schema": 1,
+  "id": "negotiation-table",
+  "title": "Negotiation Table",
+  "description": "Deal reps, PON-pattern: open the deal, anchor and counter, dig for interests, handle tactics, trade terms, close or walk. 36 briefs, tiers 1-4. Win the deal or walk clean.",
+  "maturity": "general",
+  "goals": [
+    {
+      "id": "walk-away",
+      "label": "know your number",
+      "line": "Decide your walk-away before you speak, and let every counter measure against it. A calm no is a negotiating position, not a failure."
+    },
+    {
+      "id": "interests",
+      "label": "interests under positions",
+      "line": "Ask why before you counter. Trade on what the other side actually needs, not on the number they opened with."
+    },
+    {
+      "id": "win-the-exit",
+      "label": "win the exit",
+      "line": "Stay calm under challenge, hold the frame, land the closing point, then disengage. Win the outcome, never dominate the person."
+    }
+  ],
+  "slots": [
+    {
+      "role": "open the deal",
+      "cat": "A"
+    },
+    {
+      "role": "anchor & counter",
+      "cat": "B"
+    },
+    {
+      "role": "find interests",
+      "cat": "C"
+    },
+    {
+      "role": "handle tactics",
+      "cat": "D"
+    },
+    {
+      "role": "trade terms",
+      "cat": "E"
+    },
+    {
+      "role": "close or walk",
+      "cat": "F"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "A1",
+      "cat": "A",
+      "tier": 1,
+      "title": "Name your number first",
+      "text": "Market stall, Saturday. You are a vendor who prices by feel and enjoys the haggle. The learner wants one specific item and must open the deal: ask the price, make one polite offer of his own, and hold a ceiling in his head. Warm to any serious number; shrug at a lowball-and-hover.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "A2",
+      "cat": "A",
+      "tier": 2,
+      "title": "Used car — reach your number",
+      "text": "You are selling your used car at an asking price you know is high. The learner must reach his target number using questions, observed flaws, a calm anchor, and real walk-away posture — no hostility, no begging. Concede in steps to leverage; harden to pressure.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "A3",
+      "cat": "A",
+      "tier": 3,
+      "title": "Interview classics — then your questions",
+      "text": "Job interview. You ask the classics — 'biggest weakness', 'why us', a two-minute walk through his resume — and one curveball. The learner answers in crisp STAR shape, no canned humble-brags, and ends by asking you two genuinely good questions. Score him on specifics, not polish.",
+      "tags": [
+        "framing",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "A4",
+      "cat": "A",
+      "tier": 2,
+      "title": "Opening without the flinch",
+      "text": "You are a client with a calm manner who opens at 'the budget is what it is' and watches for the flinch. The learner must receive the number without reacting, ask one clarifying question about scope, and make his own grounded counter. Respect a steady opener; exploit a visibly nervous one.",
+      "tags": [
+        "composure",
+        "pushback"
+      ]
+    },
+    {
+      "id": "A5",
+      "cat": "A",
+      "tier": 3,
+      "title": "The two-option open",
+      "text": "You are a letting agent with one other interested party — real, but not pressing. The learner must open by framing a choice: a longer lease or a slightly higher rent, two workable paths instead of one ask. Engage seriously with either path if it is framed cleanly; stall if it is vague.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "A6",
+      "cat": "A",
+      "tier": 4,
+      "title": "Opening from a weak position",
+      "text": "You are a supplier who knows the learner's deadline — the delivery is late, you hold the leverage, and you mean to use it pleasantly. He must open without hiding the urgency but without surrendering to it: name the constraint, reframe what he can offer, and win one real concession. Warm only to calm honesty.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "B1",
+      "cat": "B",
+      "tier": 3,
+      "title": "Salary counter — 15% under market",
+      "text": "You are a hiring manager with an offer 15% below market and a tight budget — not hostile, just constrained. The learner must counter with evidence, trade non-salary concessions (start date, review timeline, title), and know his walk-away. Move only for specifics; respect calm confidence.",
+      "tags": [
+        "pushback",
+        "composure"
+      ]
+    },
+    {
+      "id": "B2",
+      "cat": "B",
+      "tier": 1,
+      "title": "The first counter",
+      "text": "Garage sale. You are a friendly seller who named a price slightly too high and fully expects a counter. The learner must counter with a number and one reason — no apology, no rambling. Accept a fair counter with a smile; tease an over-polite one until he names an actual figure.",
+      "tags": [
+        "pushback",
+        "hedging"
+      ]
+    },
+    {
+      "id": "B3",
+      "cat": "B",
+      "tier": 2,
+      "title": "Countering the anchor",
+      "text": "You are a contractor whose opening number is twice the estimate the learner holds from elsewhere — a pure anchor, delivered warmly. He must not negotiate himself down: name the gap, ask what drives the number, and counter from his own range. Drop the anchor the moment his does; hold it while he waffles.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "B4",
+      "cat": "B",
+      "tier": 2,
+      "title": "Split the difference — or don't",
+      "text": "You are a market seller who proposes splitting the difference after the learner's first modest counter. He must spot that the midpoint is not automatically fair: accept it if it is right, or hold his number politely with a reason. Concede to a justified hold; steamroll a grateful acceptance.",
+      "tags": [
+        "framing",
+        "composure"
+      ]
+    },
+    {
+      "id": "B5",
+      "cat": "B",
+      "tier": 3,
+      "title": "The tiny-increments war",
+      "text": "You are a stubborn counter-negotiator who moves in tiny increments and sighs a lot. The learner must refuse the war of attrition: make one conditional move ('if you can do X, I can do Y'), name the dance, and force a decision. Respect the conditionality; exploit its absence.",
+      "tags": [
+        "composure",
+        "pushback"
+      ]
+    },
+    {
+      "id": "B6",
+      "cat": "B",
+      "tier": 4,
+      "title": "Countering below your own floor",
+      "text": "You are a hard-bitten buyer whose final offer sits below the learner's stated walk-away — and you are ready, genuinely, to leave. He must hold the line without bluffing: restate the value once, signal a real willingness to part well, and let silence do its work. Return only if he holds firm without heat.",
+      "tags": [
+        "composure",
+        "exit"
+      ]
+    },
+    {
+      "id": "C1",
+      "cat": "C",
+      "tier": 2,
+      "title": "Ask the boss for an extension",
+      "text": "You are the learner's boss. He needs a deadline extension and must ask well: frame the request, own the situation honestly, acknowledge the cost to you, and arrive with a recovery plan. Grant it readily to a prepared ask; make a vague ask sweat first.",
+      "tags": [
+        "resolution",
+        "framing"
+      ]
+    },
+    {
+      "id": "C2",
+      "cat": "C",
+      "tier": 3,
+      "title": "The landlord's rent increase",
+      "text": "You are the learner's landlord announcing a rent increase. He must negotiate down using comparables, his tenant record, and a longer-lease trade — collaborative framing, firm numbers. Give ground to preparation and trades; stonewall entitlement in either direction.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "C3",
+      "cat": "C",
+      "tier": 1,
+      "title": "Why that price?",
+      "text": "You are a street vendor with a firm price and a real reason behind it — your supplier's costs rose. The learner must ask why before countering, and listen to the answer. Reveal the reason once the question is sincere; a small trade then becomes naturally possible. Win: a counter built on information, not guessing.",
+      "tags": [
+        "small-talk",
+        "framing"
+      ]
+    },
+    {
+      "id": "C4",
+      "cat": "C",
+      "tier": 2,
+      "title": "The position under the position",
+      "text": "You are a venue coordinator who says 'Saturdays are impossible'. The real reason is staffing, and you will only reveal it if asked. The learner must dig under the position: what makes Saturday hard, what would make it workable. Offer a workable alternative the moment the real constraint surfaces; stay stonewalled while he repeats himself.",
+      "tags": [
+        "resolution",
+        "framing"
+      ]
+    },
+    {
+      "id": "C5",
+      "cat": "C",
+      "tier": 3,
+      "title": "The other side's constraints",
+      "text": "You are a procurement manager bound by an internal approval matrix you half-explain. The learner must map your real constraints — what you can approve alone, what needs a signature — and shape his ask to fit inside your authority. Help a precise questioner; stonewall a guesser.",
+      "tags": [
+        "framing",
+        "resolution"
+      ]
+    },
+    {
+      "id": "C6",
+      "cat": "C",
+      "tier": 4,
+      "title": "When interests collide",
+      "text": "You are a co-organizer of a shared event who needs the same weekend the learner needs, and neither schedule can fully move. He must surface both sides' real interests and invent a third option — shared days, split resources — rather than splitting the difference on an impossible ask. Reward genuine invention; reject position-restating.",
+      "tags": [
+        "resolution",
+        "framing"
+      ]
+    },
+    {
+      "id": "D1",
+      "cat": "D",
+      "tier": 1,
+      "title": "Friend insists on paying",
+      "text": "You and the learner are friends splitting a bill; you insist on paying everything (or on paying nothing — pick the harder read). He must land a fair outcome warmly, in under ten minutes of easy back-and-forth, with the friendship visibly intact. Be theatrical about it.",
+      "tags": [
+        "small-talk",
+        "composure"
+      ]
+    },
+    {
+      "id": "D2",
+      "cat": "D",
+      "tier": 4,
+      "title": "Hostile interview — keep frame",
+      "text": "Hostile interview: you interrupt, doubt his best achievement out loud, and sit unimpressed. The learner must keep frame — answer fully, never chase your approval, ask one composed clarifying question per attack — and close the interview on his terms, win or walk.",
+      "tags": [
+        "composure",
+        "pushback"
+      ]
+    },
+    {
+      "id": "D3",
+      "cat": "D",
+      "tier": 2,
+      "title": "The exploding offer",
+      "text": "You are a letting agent with a 'sign by tonight or it's gone' offer — pressure that may or may not be real. The learner must slow the clock without losing the deal: verify the deadline, name the tactic lightly, and ask for the terms in writing. Drop the theatre the moment he meets it with calm verification.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "D4",
+      "cat": "D",
+      "tier": 2,
+      "title": "The nibble after agreement",
+      "text": "You are a client who agreed the terms and then, on the way out, asks for 'one small addition' for free. The learner must catch the nibble and reopen politely: new scope, new number, said warmly. Apologize and pay if he handles it with grace; escalate the ask if he handles it with timidity.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "D5",
+      "cat": "D",
+      "tier": 3,
+      "title": "Good cop, bad cop",
+      "text": "You are the reasonable half of a pair; your silent partner scowls at every proposal and leaves 'to take a call'. The learner must spot the routine, address the silent one directly, and negotiate with the room instead of the charm. Get visibly flustered if he names the tactic with a smile.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "D6",
+      "cat": "D",
+      "tier": 3,
+      "title": "The flinch-and-silence treatment",
+      "text": "You are a seasoned buyer who reacts to every number with a theatrical wince and then says nothing at all. The learner must present his terms, hold the silence without filling it, and not improve his own offer uninvited. Crack and give a real answer the moment he sits comfortably in the quiet.",
+      "tags": [
+        "composure",
+        "hedging"
+      ]
+    },
+    {
+      "id": "E1",
+      "cat": "E",
+      "tier": 1,
+      "title": "Trade the small thing",
+      "text": "You are a flexible seller who cannot move on price but can throw in delivery, an extra, or timing. The learner must find the one item that is cheap for you to give and valuable for him to get, and trade it warmly. Win: the small addition agreed and both sides happier at the same number.",
+      "tags": [
+        "resolution",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "E2",
+      "cat": "E",
+      "tier": 2,
+      "title": "The conditional trade",
+      "text": "You are a client who wants more scope for the same budget. The learner must trade conditionally instead of refusing flatly or caving: less scope at this price, or full scope at a named number — his choice, offered cleanly. Pick happily the moment the menu is clear; stall while it stays vague.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "E3",
+      "cat": "E",
+      "tier": 2,
+      "title": "The package deal",
+      "text": "You are a vendor handling three items; the learner wants all three and should price them as one. He must build the package: name the bundle, ask for package pricing, trade flexibility across the items. Warm to bundle logic; quote singles at a premium while he negotiates item by item.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "E4",
+      "cat": "E",
+      "tier": 3,
+      "title": "Trading what you don't need",
+      "text": "You are an employer offering a raise the learner values less than schedule flexibility — you cannot tell which he wants. He must find his own priority, surface it honestly, and trade salary against flexibility deliberately instead of defaulting to the money. Respect a clear-eyed trade; test a fuzzy one.",
+      "tags": [
+        "framing",
+        "resolution"
+      ]
+    },
+    {
+      "id": "E5",
+      "cat": "E",
+      "tier": 3,
+      "title": "Getting it in writing",
+      "text": "The deal has landed verbally; you are warm but notoriously loose with details. The learner must convert the agreement into specifics — numbers, dates, who does what — out loud and without signaling distrust. Confirm each point happily if he asks with good cheer; stay vague if he rushes.",
+      "tags": [
+        "resolution",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "E6",
+      "cat": "E",
+      "tier": 4,
+      "title": "The last-concession trap",
+      "text": "You are a dealmaker who keeps finding 'one more small thing' after the deal seems done, each smaller than the last. The learner must recognize the pattern and close the door warmly but finally: name the deal as finished, refuse the drip without burning the relationship. Shake his hand for real if he closes firmly.",
+      "tags": [
+        "exit",
+        "pushback"
+      ]
+    },
+    {
+      "id": "F1",
+      "cat": "F",
+      "tier": 4,
+      "title": "Pitch the skeptical boss — pilot ask",
+      "text": "You are a skeptical boss who likes the status quo; the learner pitches a process change. He must win with her incentives (not his), one piece of hard data, and a small reversible pilot ask. Raise real objections; approve only a pitch that answers them before you finish asking.",
+      "tags": [
+        "framing",
+        "exit"
+      ]
+    },
+    {
+      "id": "F2",
+      "cat": "F",
+      "tier": 1,
+      "title": "The clean walk-away",
+      "text": "You are a seller whose floor is genuinely above the learner's ceiling — no deal exists today. He must recognize it early, say so without drama ('that's beyond me — thank you for the time'), and leave the door open. Respect the clean exit; chase him only if he hovers.",
+      "tags": [
+        "exit",
+        "composure"
+      ]
+    },
+    {
+      "id": "F3",
+      "cat": "F",
+      "tier": 2,
+      "title": "Closing before it sours",
+      "text": "The negotiation has found a good number and the energy is high. The learner must close now: state the agreement in one sentence, confirm the next step, and stop negotiating — no final greedy push. Shake warmly if he lands it clean; note any wobble with a raised eyebrow.",
+      "tags": [
+        "exit",
+        "framing"
+      ]
+    },
+    {
+      "id": "F4",
+      "cat": "F",
+      "tier": 2,
+      "title": "The graceful no",
+      "text": "You are a buyer who simply will not meet the terms, and you say so. The learner must accept the no with grace — no last-ditch discount, no sour grapes — thank you, and part with the relationship intact. Leave genuinely well-disposed; offer 'call me if things change' to a clean exit.",
+      "tags": [
+        "exit",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "F5",
+      "cat": "F",
+      "tier": 3,
+      "title": "Summarizing the hard-won deal",
+      "text": "After a long exchange you are honestly unsure what was agreed. The learner must summarize the whole package out loud — price, terms, dates, who does what — and win your explicit yes on each point. Confirm what is right, correct what drifted, sign off on a clean summary.",
+      "tags": [
+        "resolution",
+        "exit"
+      ]
+    },
+    {
+      "id": "F6",
+      "cat": "F",
+      "tier": 4,
+      "title": "Walking away from a sunk cost",
+      "text": "You are a counterpart whose deal is only okay after weeks of the learner's invested time — and you both know it. He must weigh the sunk cost honestly, decline what does not serve him without bitterness, and leave with dignity and options intact. Real respect for a clear-eyed no; one test of a reluctant one.",
+      "tags": [
+        "exit",
+        "composure"
+      ]
+    }
+  ]
+}

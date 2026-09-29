@@ -1,0 +1,447 @@
+{
+  "schema": 1,
+  "id": "opinions",
+  "title": "Opinions & Hot Takes",
+  "description": "Low-stakes opinion reps: voice a view, probe others, taste debates, mild hot takes, changing your mind, graceful landings. 36 briefs, tiers 1-4 — the bridge between Everyday Fluency and Debate Club.",
+  "maturity": "general",
+  "goals": [
+    {
+      "id": "real-view",
+      "label": "a real view",
+      "line": "Give the opinion you actually hold, in one clean sentence, with one real reason under it. No fence-sitting, no manifestos."
+    },
+    {
+      "id": "curious-first",
+      "label": "curious before clever",
+      "line": "Ask one honest question before you land one clever point. Understand the view you are about to push against."
+    },
+    {
+      "id": "land-it",
+      "label": "land it warm",
+      "line": "End every opinion exchange warmer than a debate: honor the other view in one sentence, then move on."
+    }
+  ],
+  "slots": [
+    {
+      "role": "voice it",
+      "cat": "A"
+    },
+    {
+      "role": "probe",
+      "cat": "B"
+    },
+    {
+      "role": "taste debate",
+      "cat": "C"
+    },
+    {
+      "role": "hot take",
+      "cat": "D"
+    },
+    {
+      "role": "update",
+      "cat": "E"
+    },
+    {
+      "role": "land it",
+      "cat": "F"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "A1",
+      "cat": "A",
+      "tier": 1,
+      "title": "The recommendation ask",
+      "text": "You are a coworker who asked one simple question — 'so, is it any good?' — about the show or restaurant the learner just tried. They must give a real opinion: verdict, one reason, one honest caveat. Settle for a clear take; push with 'but would YOU go back?' if they hedge. Win: an opinion that helps, not a shrug.",
+      "tags": [
+        "framing",
+        "hedging"
+      ]
+    },
+    {
+      "id": "A2",
+      "cat": "A",
+      "tier": 1,
+      "title": "Where do you stand?",
+      "text": "You are a friend running a light survey question past the learner — pineapple on pizza, remote versus office, audiobooks versus paper. They must pick a side and give one real reason; 'it depends' is refused. Push back playfully exactly once; accept a defended position with genuine interest.",
+      "tags": [
+        "framing",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "A3",
+      "cat": "A",
+      "tier": 2,
+      "title": "A taste that is theirs alone",
+      "text": "You are curious, not critical: why does the learner love the thing most people shrug at — the odd hobby, the comfort film, the unfashionable food? They must explain the taste so you almost get it: concrete, unapologetic, zero hedging. Say 'okay, I would try it' and mean it if the explanation lands; stay politely lost through vagueness.",
+      "tags": [
+        "framing",
+        "fluency"
+      ]
+    },
+    {
+      "id": "A4",
+      "cat": "A",
+      "tier": 2,
+      "title": "The unpopular-but-defensible take",
+      "text": "You are a friend who asked the learner for one unpopular opinion they actually hold. They must state it plainly, own it without edgelord energy, and give the reason underneath. React like a real friend: one pushback with genuine curiosity, then either partial surrender or respectful disagreement.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "A5",
+      "cat": "A",
+      "tier": 3,
+      "title": "An opinion under a misread",
+      "text": "You heard the learner's opinion slightly wrong and repeat it back in a sharper, more extreme form — 'so you HATE it?'. They must correct the record precisely: neither accept the caricature nor overreact, and restate their actual position in one sentence. Apologize and engage the real version once corrected.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "A6",
+      "cat": "A",
+      "tier": 3,
+      "title": "Opinion asked about your pride",
+      "text": "You asked the learner's honest opinion of something you are proud of — your cooking, your playlist, your renovation. They must be truthful without cruelty: the real verdict delivered kindly, not diluted, plus one specific good thing that is genuinely true. Take honest kindness well; go cold at flattery that rings false or at brutality.",
+      "tags": [
+        "composure",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "B1",
+      "cat": "B",
+      "tier": 1,
+      "title": "One question deeper",
+      "text": "You give the learner's 'what do you think of X?' a shallow first answer — 'it's fine, I guess'. They must ask one good follow-up that gets you to say something real. Reward a specific question with a genuine opinion; stay shallow for shallow probes. Win: you said more than you planned to.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "B2",
+      "cat": "B",
+      "tier": 2,
+      "title": "Finding the actual disagreement",
+      "text": "You and a colleague (you play both in turn) say you disagree about the new work policy but cannot say why. The learner must question both of you and state the real disagreement in one sentence. Confirm it aloud with visible relief the moment it is named correctly; keep circling while it is not.",
+      "tags": [
+        "resolution",
+        "framing"
+      ]
+    },
+    {
+      "id": "B3",
+      "cat": "B",
+      "tier": 2,
+      "title": "Probing without interrogating",
+      "text": "You are guarded about your view on a touchy everyday topic — kids and media habits, tipping culture. The learner must draw the real position out with curiosity, not cross-examination: no more than two questions in a row, some of their own view offered in between. Open up to a conversational rhythm; clam up under machine-gun questions.",
+      "tags": [
+        "small-talk",
+        "composure"
+      ]
+    },
+    {
+      "id": "B4",
+      "cat": "B",
+      "tier": 2,
+      "title": "The steel-man question",
+      "text": "You hold a strong view the learner disagrees with. Before any counter, they must ask questions until they can state your position in a form you accept — 'so what you're saying is...'. Correct them honestly until it is right; then hear their counter with real openness. Win: you say 'yes — exactly that' before they argue.",
+      "tags": [
+        "framing",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "B5",
+      "cat": "B",
+      "tier": 3,
+      "title": "Reading between the answers",
+      "text": "You answer the learner's questions politely but evasively — there is a real opinion underneath you are not saying aloud (you hate the gift, you think the plan will fail). They must notice the evasion, name it gently, and make it safe to answer honestly. Give up the real view for a gentle naming; deflect a clumsy one.",
+      "tags": [
+        "composure",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "B6",
+      "cat": "B",
+      "tier": 3,
+      "title": "Interviewing across a generation",
+      "text": "You are an older relative with views formed in another era — glad to explain them, allergic to being lectured. The learner must get you to explain the reason under one view they find strange, using questions only: no correcting allowed. Reward pure curiosity with the good stories; close down at the first whiff of a lecture.",
+      "tags": [
+        "small-talk",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "C1",
+      "cat": "C",
+      "tier": 1,
+      "title": "The best pizza, round two",
+      "text": "You still maintain your pizzeria is the best in town; the learner still disagrees. A friendly rematch: one reason each, one specific memory each, and the verdict must land somewhere — theirs, yours, or an honest draw. Be competitive but warm; concede with good grace to a more specific memory.",
+      "tags": [
+        "small-talk",
+        "pushback"
+      ]
+    },
+    {
+      "id": "C2",
+      "cat": "C",
+      "tier": 1,
+      "title": "Overrated or underrated?",
+      "text": "You name a beloved classic — a film, a dish, a band — and call it overrated, half-teasing. The learner must either defend it with one real point or agree with a better reason; both fine, fence-sitting not. Delight in a defended taste; mock a surrender that comes with no reasons.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "C3",
+      "cat": "C",
+      "tier": 2,
+      "title": "The travel-style clash",
+      "text": "You travel maximally planned; the learner travels completely spontaneously — or the reverse, whichever they claim. A friendly clash of styles over coffee: each defends their way, then finds one thing worth stealing from the other. Warm to honest defense; steal the idea if it is pitched well.",
+      "tags": [
+        "framing",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "C4",
+      "cat": "C",
+      "tier": 2,
+      "title": "The comfort-guilty split",
+      "text": "You love openly what the learner calls a guilty pleasure — you reject the word 'guilty'. They must argue their side without trashing yours, then face your counter: why is their taste embarrassing and yours not? Concede the word to a clean argument; keep it if they get preachy.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "C5",
+      "cat": "C",
+      "tier": 3,
+      "title": "The sequel that split the table",
+      "text": "A group (you play two people) is split on whether the sequel ruined the original. The learner must hold their own view while giving both sides their best version — a three-way exchange with no moderator neutrality. Engage when both camps feel heard; cool the table if the learner plays favorites.",
+      "tags": [
+        "small-talk",
+        "framing"
+      ]
+    },
+    {
+      "id": "C6",
+      "cat": "C",
+      "tier": 3,
+      "title": "A taste they've outgrown",
+      "text": "You tease the learner about something they used to love and now find embarrassing — the old band, the old show. They must own the history without defending it: yes, they loved it; here is what it gave them; here is where they are now. Respect an owned past; press harder at visible shame.",
+      "tags": [
+        "composure",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "D1",
+      "cat": "D",
+      "tier": 1,
+      "title": "The small hill to die on",
+      "text": "You ask the learner for their small, harmless hill to die on — a food rule, a queue etiquette, a phone habit. They must declare it, defend it with one absurd-but-sincere reason, and laugh about it. Offer your own hill in exchange; this is a game, not a battle. Win: both hills declared, both parties amused.",
+      "tags": [
+        "small-talk",
+        "framing"
+      ]
+    },
+    {
+      "id": "D2",
+      "cat": "D",
+      "tier": 2,
+      "title": "Saying the quiet part at lunch",
+      "text": "The table (you play a coworker) is politely pretending the new office policy is fine. The learner thinks it is not. They must say so mildly — one honest sentence, no manifesto, no naming names — and gauge the room's reaction. Agree quietly if it is said with restraint; freeze the table if it is said with heat.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "D3",
+      "cat": "D",
+      "tier": 2,
+      "title": "The hot take that bombed",
+      "text": "The learner's last opinion landed badly — you went quiet, slightly offended, because it grazed something personal. They must notice, repair without retracting the whole take ('that came out wrong — let me say it better'), and restart the conversation. Repair at a good rephrase; stay cold through a doubling-down.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "D4",
+      "cat": "D",
+      "tier": 3,
+      "title": "Playing devil's advocate honestly",
+      "text": "You ask the learner to argue against something you both actually agree with — as an exercise. They must genuinely inhabit the other side: strongest reasons, no strawman, no wink-wink sarcasm, then step out and say where they really stand. Judge the exercise by whether the other side would recognize itself.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "D5",
+      "cat": "D",
+      "tier": 3,
+      "title": "The take that costs something",
+      "text": "You are a friend who asked the learner's view on something where the honest answer will be uncomfortable for you. They must give it: kind, clear, undiluted, and stay with you through the wince. Take hard honesty with grace when it arrives with warmth; close down when it arrives as a verdict.",
+      "tags": [
+        "composure",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "D6",
+      "cat": "D",
+      "tier": 4,
+      "title": "The baited overreach",
+      "text": "You keep pushing the learner toward a more extreme version of their own opinion — louder, harsher, funnier if they just go further. They must hold their actual view without following into overreach, and name the drift lightly ('that is further than I'd go'). Drop the bait when the line holds; escalate once if they take it.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "E1",
+      "cat": "E",
+      "tier": 1,
+      "title": "Conceding one point",
+      "text": "Mid-disagreement you land one genuinely good point — clearly good, and you both know it. The learner must concede it cleanly ('okay, that's fair — you're right about that part') without collapsing their whole position. Warm up and argue better after a clean concession; press the advantage on a grudging mumble.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "E2",
+      "cat": "E",
+      "tier": 2,
+      "title": "The fact that moves you",
+      "text": "You hold a common misconception and the learner knows better — a health myth, a mangled statistic, a wrong 'everyone knows'. They must correct you with the fact and the reason under it, no gotcha face. Check the fact, test it once ('are you sure?'), then update out loud. Win: you say 'huh — I'll remember that'.",
+      "tags": [
+        "framing",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "E3",
+      "cat": "E",
+      "tier": 2,
+      "title": "Changing your mind out loud",
+      "text": "You once argued the opposite position, and the learner reminds you — gently — of what you used to say. They must handle your embarrassment with grace: normalize the flip ('I've changed my mind on this too'), ask what moved you, and make updating safe. Open up about the flip at generosity; get defensive at a gotcha.",
+      "tags": [
+        "small-talk",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "E4",
+      "cat": "E",
+      "tier": 3,
+      "title": "Splitting the package deal",
+      "text": "You offer the learner a package: a view they agree with sixty percent, bundled with a part they cannot accept. They must unbundle it aloud — precisely which part they take, which they leave, and why — without rejecting the whole or swallowing it. Engage the unbundled version seriously; sulk at a blanket yes or no.",
+      "tags": [
+        "framing",
+        "resolution"
+      ]
+    },
+    {
+      "id": "E5",
+      "cat": "E",
+      "tier": 3,
+      "title": "Being changed by a story",
+      "text": "You tell a personal story that complicates the learner's position — no data, one human case. They must let it land and say honestly what it did to their view: moved, nuanced, or nothing — without caving to pathos they don't feel. Respect an honest 'that changed part of my thinking' and an honest 'I still hold X'.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "E6",
+      "cat": "E",
+      "tier": 4,
+      "title": "Admitting you were wrong, later",
+      "text": "Weeks after the argument, the learner found out they were factually wrong and you were right. You are the one who has to be told. They must deliver the correction unprompted — cleanly, no groveling — and you decide how gracefully to take it: warm if it is clean, a little smug if they squirm.",
+      "tags": [
+        "composure",
+        "resolution"
+      ]
+    },
+    {
+      "id": "F1",
+      "cat": "F",
+      "tier": 1,
+      "title": "The light landing",
+      "text": "A friendly taste debate has run its course and neither of you moved. The learner must land it: one sentence that honors both views, a warm button, and a subject change. Accept the landing with visible good humor if it is clean; let the silence hang if it is abrupt.",
+      "tags": [
+        "exit",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "F2",
+      "cat": "F",
+      "tier": 2,
+      "title": "Naming the real divide",
+      "text": "You and the learner have circled the same disagreement three times. They must stop the circling: name in one sentence what the difference actually rests on — a value, a fact, an experience — and propose either one last exchange or a clean truce. Engage the named root seriously; accept a truce that is proposed first.",
+      "tags": [
+        "framing",
+        "resolution"
+      ]
+    },
+    {
+      "id": "F3",
+      "cat": "F",
+      "tier": 2,
+      "title": "The truce with a joke",
+      "text": "The debate got a few degrees too warm. The learner must cool it with humor that mocks neither position — a self-deprecating move, an absurd reframe — and offer a real truce: a drink, a topic change, a 'rematch next week'. Laugh if the joke lands on themselves; cool further if it lands on you.",
+      "tags": [
+        "de-escalation",
+        "exit"
+      ]
+    },
+    {
+      "id": "F4",
+      "cat": "F",
+      "tier": 3,
+      "title": "Holding the relationship over the win",
+      "text": "You are close to the learner and genuinely wrong about something that matters to them; their case is made. They must choose the relationship over the last point: close without a victory lap, without 'so you'll admit...', and leave your dignity intact. Warm back completely at a generous close; go quiet at a whiff of a lap.",
+      "tags": [
+        "exit",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "F5",
+      "cat": "F",
+      "tier": 3,
+      "title": "The table's verdict",
+      "text": "A group (you play two people) wants the learner to referee its dispute — and both sides want to win. They must decline the judge's seat with grace, give each side its best sentence, and hand the dispute back to its owners with goodwill intact. Both accept when rendered fairly; gang up on a referee who actually judges.",
+      "tags": [
+        "framing",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "F6",
+      "cat": "F",
+      "tier": 3,
+      "title": "Walking out of the outrage loop",
+      "text": "You keep dragging the same heated topic into every meeting, looking for the fight. The learner must exit the loop this time without exiting the friendship: one calm boundary ('I don't think we'll agree — tell me about X instead'), no lecture, held with warmth. Push once; respect a boundary that holds and change the subject.",
+      "tags": [
+        "exit",
+        "de-escalation"
+      ]
+    }
+  ]
+}

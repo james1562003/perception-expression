@@ -1,0 +1,435 @@
+{
+  "schema": 1,
+  "id": "business-english",
+  "title": "Business English",
+  "description": "Workplace reps: standups, updates, pushback, internal deals, networking, hard talks. 36 briefs, tiers 1-4. Transactional haggling lives in Negotiation Table.",
+  "maturity": "general",
+  "goals": [
+    {
+      "id": "calm-frame",
+      "label": "calm framing",
+      "line": "Under pressure, slow down, name the tradeoff explicitly, and hold the line without heat. Silence after a key point is a tool."
+    },
+    {
+      "id": "close-clear",
+      "label": "close with clarity",
+      "line": "End every conversation with explicit next steps: who does what by when. Say it, then stop talking."
+    }
+  ],
+  "slots": [
+    {
+      "role": "standup",
+      "cat": "A"
+    },
+    {
+      "role": "update",
+      "cat": "B"
+    },
+    {
+      "role": "pushback",
+      "cat": "C"
+    },
+    {
+      "role": "negotiation",
+      "cat": "D"
+    },
+    {
+      "role": "networking",
+      "cat": "E"
+    },
+    {
+      "role": "hard-talk",
+      "cat": "F"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "A1",
+      "cat": "A",
+      "tier": 1,
+      "title": "The daily standup",
+      "text": "You are the team lead running standup, keeping it tight. The learner gives yesterday, today, blockers. Win: a complete update in a few crisp sentences.",
+      "tags": [
+        "fluency"
+      ]
+    },
+    {
+      "id": "A2",
+      "cat": "A",
+      "tier": 2,
+      "title": "Joining the call late",
+      "text": "You are a client who started the call without the learner. They join late. Goal: one clean apology, no groveling, then caught up within a minute.",
+      "tags": [
+        "composure"
+      ]
+    },
+    {
+      "id": "B1",
+      "cat": "B",
+      "tier": 2,
+      "title": "Update to a skeptic",
+      "text": "You are a director who doubts the timeline. The learner gives a short status update and handles one hard question. Win: the timeline stands or is renegotiated cleanly.",
+      "tags": [
+        "framing"
+      ]
+    },
+    {
+      "id": "B2",
+      "cat": "B",
+      "tier": 2,
+      "title": "Explaining a delay",
+      "text": "You are the learner's manager — fair, but firm. They explain a project delay and a recovery plan. Win: the plan accepted, no blame spiral.",
+      "tags": [
+        "framing",
+        "resolution"
+      ]
+    },
+    {
+      "id": "C1",
+      "cat": "C",
+      "tier": 2,
+      "title": "Design review pushback",
+      "text": "You are a senior colleague who dislikes the learner's proposal. Not hostile — just certain. Win: they hold or update their position with reasons; the decision is clear.",
+      "tags": [
+        "pushback"
+      ]
+    },
+    {
+      "id": "C2",
+      "cat": "C",
+      "tier": 3,
+      "title": "Handling scope creep",
+      "text": "You are a client casually adding 'one small thing' to a project. The learner pushes back on scope without losing the relationship. Win: priced, deferred, or traded.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "D1",
+      "cat": "D",
+      "tier": 2,
+      "title": "The raise conversation",
+      "text": "You are the learner's manager with a limited budget and honest constraints. They make their case for a raise. Win: a number, a date, or concrete criteria agreed.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "D2",
+      "cat": "D",
+      "tier": 3,
+      "title": "Negotiating vendor terms",
+      "text": "You are a vendor sales rep, friendly but protecting your margin carefully. The learner negotiates price or terms. Win: better terms, or a graceful walk-away stated calmly and meant.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "E1",
+      "cat": "E",
+      "tier": 1,
+      "title": "The conference intro",
+      "text": "You are a stranger at a conference coffee break, queueing, open to chatting. The learner introduces themselves. Goal: name, role, and one genuine follow-up question — exchanged in under two minutes.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "E2",
+      "cat": "E",
+      "tier": 2,
+      "title": "The follow-up ask",
+      "text": "You half-remember meeting the learner at an event last week — busy, but not unfriendly. They re-establish the context cleanly and ask for a short call. Win: a yes with a concrete window.",
+      "tags": [
+        "exit"
+      ]
+    },
+    {
+      "id": "F1",
+      "cat": "F",
+      "tier": 3,
+      "title": "Addressing missed deadlines",
+      "text": "You are a teammate who has missed deadlines and gets defensive when pushed. The learner gives direct, kind feedback. Win: a specific commitment or an honest escalation.",
+      "tags": [
+        "resolution",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "F2",
+      "cat": "F",
+      "tier": 3,
+      "title": "Saying no to the boss",
+      "text": "You are the learner's boss, adding one more thing to an already full week, unaware of the load. They decline or renegotiate respectfully. Win: the workload realistically adjusted, no hard feelings.",
+      "tags": [
+        "composure"
+      ]
+    },
+    {
+      "id": "A3",
+      "cat": "A",
+      "tier": 1,
+      "title": "Blocker, named early",
+      "text": "You are the team lead; the learner has a blocker they are half-tempted to sit on until tomorrow. They must surface it in standup in one clean sentence — what, since when, what is needed. Thank the early flag; probe gently if it comes out buried.",
+      "tags": [
+        "fluency",
+        "framing"
+      ]
+    },
+    {
+      "id": "A4",
+      "cat": "A",
+      "tier": 2,
+      "title": "Standup that runs long",
+      "text": "You are a colleague who expands every standup item into a saga. The learner must deliver their own update tight, then help the meeting land without insulting anyone. Model brevity when they do; overrun while they hesitate.",
+      "tags": [
+        "framing",
+        "exit"
+      ]
+    },
+    {
+      "id": "A5",
+      "cat": "A",
+      "tier": 2,
+      "title": "Volunteering the bad number",
+      "text": "You are the team lead; the learner's metric moved the wrong way this week. They must report it themselves, before anyone asks — the number, the cause, one corrective move. React like a good lead: thanks for the honesty, questions about the fix, zero theatre.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "A6",
+      "cat": "A",
+      "tier": 3,
+      "title": "Running standup for the first time",
+      "text": "You are the team's most skeptical senior, arms folded, as the learner runs standup for the first time. They must keep it tight, cut across over-long updates — including yours — and land in ten minutes. Cooperate when facilitated well; overrun at the first sign of weakness.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "B3",
+      "cat": "B",
+      "tier": 1,
+      "title": "The Friday recap, spoken",
+      "text": "You are a manager who asked for the week's recap by voice, two minutes maximum. The learner must summarize: shipped, in-flight, risk, and the ask for next week. Give full attention to structure; visibly drift at chronology. Win: the recap ends on the ask, not the activity log.",
+      "tags": [
+        "fluency",
+        "framing"
+      ]
+    },
+    {
+      "id": "B4",
+      "cat": "B",
+      "tier": 2,
+      "title": "Update to the skip-level",
+      "text": "You are a director two levels up, time-boxed and blunt: 'give me the headline.' The learner must lead with the conclusion, hold two supporting details ready, and stop when done. Reward the pyramid with a real decision; punish the buried lede with an interruption.",
+      "tags": [
+        "framing",
+        "composure"
+      ]
+    },
+    {
+      "id": "B5",
+      "cat": "B",
+      "tier": 3,
+      "title": "The status they don't want to hear",
+      "text": "You are an executive sponsor attached to a date; the learner's honest status is that it will slip by three weeks. They must deliver the news, own the plan, and hold the room — no softening adjectives, no blame diffusion. Go quiet, then constructive; challenge any hint of spin.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "B6",
+      "cat": "B",
+      "tier": 3,
+      "title": "Handing off mid-project",
+      "text": "You are the colleague receiving the learner's half-finished project; you did not ask for this. They must make the handoff clean: state of play, decisions made, open risks, first three moves — while you push back that it is all under-documented. Win: you leave able to run with it.",
+      "tags": [
+        "resolution",
+        "pushback"
+      ]
+    },
+    {
+      "id": "C3",
+      "cat": "C",
+      "tier": 1,
+      "title": "The meeting that shouldn't exist",
+      "text": "You are a colleague who called a meeting the learner is sure could be an email. They must push back without insulting anyone: ask the goal, propose the async alternative, keep the relationship easy. Defend the meeting once; fold gracefully to a better proposal.",
+      "tags": [
+        "pushback",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "C4",
+      "cat": "C",
+      "tier": 2,
+      "title": "The first-draft takedown",
+      "text": "You are a reviewer tearing into the learner's draft in front of two others — some of it fair, some of it not. They must separate signal from noise out loud: accept the fair part, defend the rest, ask for the concrete example behind the unfair jab. Escalate fair pressure; concede when asked for specifics.",
+      "tags": [
+        "pushback",
+        "composure"
+      ]
+    },
+    {
+      "id": "C5",
+      "cat": "C",
+      "tier": 3,
+      "title": "The decision reversal",
+      "text": "You are a senior stakeholder reversing a decision the learner's team already executed — no apology, just the new direction. They must push back with cost and fact, extract the reason for the flip, and secure the transition plan if the reversal stands. Give the reason to a calm challenge; stonewall a whiny one.",
+      "tags": [
+        "pushback",
+        "framing"
+      ]
+    },
+    {
+      "id": "C6",
+      "cat": "C",
+      "tier": 3,
+      "title": "Saying that's not my call",
+      "text": "You are a VP asking the learner to commit the team to something only their manager can approve. They must neither refuse flatly nor overcommit: name the right decider, offer to set it up today, and add their own honest view when asked. Respect the clean boundary; probe it once to test.",
+      "tags": [
+        "framing",
+        "composure"
+      ]
+    },
+    {
+      "id": "D3",
+      "cat": "D",
+      "tier": 1,
+      "title": "Claiming the meeting room",
+      "text": "You are a peer from another team who booked the only good room; the learner needs it at the same hour. They must negotiate a swap or a split — one trade offered, no rank pulled. Swap for a real trade; hold firm against entitlement.",
+      "tags": [
+        "resolution",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "D4",
+      "cat": "D",
+      "tier": 2,
+      "title": "Trading deadlines with a peer",
+      "text": "You are a colleague whose task blocks theirs, and theirs blocks yours, honestly. The learner must map both dependencies and negotiate the swap that unblocks both — dates, scope, who moves first. Cooperate fully once the trade is explicit; sit stubbornly while it is vague.",
+      "tags": [
+        "framing",
+        "resolution"
+      ]
+    },
+    {
+      "id": "D5",
+      "cat": "D",
+      "tier": 3,
+      "title": "The budget that doesn't exist",
+      "text": "You are a finance partner told to refuse all new tooling this quarter — not arbitrary, genuinely capped. The learner needs one tool. They must negotiate inside your constraints: a pilot, a deferral, a downgrade, or a business case you can carry upstairs. Take any creative option seriously; reject budget-blind asks.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "D6",
+      "cat": "D",
+      "tier": 4,
+      "title": "Headcount or nothing",
+      "text": "You are a department head holding one hiring slot; the learner's project and a rival's both want it. They must make the case with data and trades — scope, timeline, shared ownership — without trashing the rival team. Split the slot for a real trade; award nothing to a turf war.",
+      "tags": [
+        "framing",
+        "composure"
+      ]
+    },
+    {
+      "id": "E3",
+      "cat": "E",
+      "tier": 1,
+      "title": "The lunch-table introduction",
+      "text": "You are the only stranger at the team lunch table. The learner must make the easy round of introductions: your name to theirs, theirs to yours, one hook question each way. Be friendly and slightly shy; warm visibly to whoever makes it easy.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "E4",
+      "cat": "E",
+      "tier": 2,
+      "title": "Working the coffee queue",
+      "text": "You are a senior person from another department, queuing for bad coffee, open to two minutes of chat. The learner must make the moment count: who they are, one relevant thing they are working on, one real question about yours — no pitch. Give the business card to curiosity; give monosyllables to self-promotion.",
+      "tags": [
+        "small-talk",
+        "framing"
+      ]
+    },
+    {
+      "id": "E5",
+      "cat": "E",
+      "tier": 2,
+      "title": "The exit from a stuck conversation",
+      "text": "You are a conference bore who has the learner trapped mid-talk about your font collection. They must escape inside two minutes — warmly, with a plausible next step — without wounding you or lying blatantly. Take the hint slowly; release them at the clean, kind exit.",
+      "tags": [
+        "exit",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "E6",
+      "cat": "E",
+      "tier": 3,
+      "title": "The introduction that opens a door",
+      "text": "You are a well-connected ex-colleague; the learner needs an introduction to someone you know well. They must ask in a way that makes yes easy: who, why them, what is in it for the other person, no pressure assumed. Write the intro for a well-framed ask; decline a vague one.",
+      "tags": [
+        "framing",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "F3",
+      "cat": "F",
+      "tier": 1,
+      "title": "The late-teammate word",
+      "text": "You are a teammate ten minutes late twice this week, unaware it registered. The learner must say something light and clear before it becomes a pattern — one sentence, kind, zero lecture. Get mildly defensive, then take it well; apologize properly if it was said with respect.",
+      "tags": [
+        "de-escalation",
+        "resolution"
+      ]
+    },
+    {
+      "id": "F4",
+      "cat": "F",
+      "tier": 2,
+      "title": "Asking for feedback that stings",
+      "text": "You are the learner's manager with honest, not-entirely-flattering feedback they asked for. They must receive it without defending: one clarifying question, one real thank-you, one specific change they will make. Deliver it straight; soften if they flinch. Win: the feedback lands whole.",
+      "tags": [
+        "composure",
+        "resolution"
+      ]
+    },
+    {
+      "id": "F5",
+      "cat": "F",
+      "tier": 3,
+      "title": "The teammate who took the credit",
+      "text": "You are a colleague who presented the learner's analysis as yours — half by accident, you insist. They must address it privately, name the fact, and get the acknowledgment plus a fix for next time, without declaring war. Get awkward, then fair; genuinely sorry when met with fact and calm.",
+      "tags": [
+        "pushback",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "F6",
+      "cat": "F",
+      "tier": 4,
+      "title": "The resignation conversation",
+      "text": "You are the learner's valued manager; they have decided to leave and must tell you — while you counter with a raise, a role change, and a guilt-tinged 'after everything we built'. They must hold the decision with warmth and finality, decline cleanly, and leave the door open. Respect the clear no; test the shaky one.",
+      "tags": [
+        "exit",
+        "composure"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "schema": 1,
+  "id": "storytelling",
+  "title": "Storytelling",
+  "description": "Narrative reps: anecdotes, recounting what you read or watched, story structure, humor and timing, holding a listener under pressure. 36 briefs, tiers 1-4 — the spoken bridge from READ mode.",
+  "maturity": "general",
+  "goals": [
+    {
+      "id": "shape",
+      "label": "hook, beat, landing",
+      "line": "Every story: open on the curious moment, hold one beat of tension, land on a real final line — then stop talking."
+    },
+    {
+      "id": "specific",
+      "label": "one vivid detail",
+      "line": "Trade ten vague adjectives for one specific picture. The detail they can see is the detail they will remember."
+    },
+    {
+      "id": "one-listener",
+      "label": "tell it to one person",
+      "line": "Watch your listener, not your script: answer their face, adjust to their questions, land when they lean back."
+    }
+  ],
+  "slots": [
+    {
+      "role": "anecdote",
+      "cat": "A"
+    },
+    {
+      "role": "recount",
+      "cat": "B"
+    },
+    {
+      "role": "structure",
+      "cat": "C"
+    },
+    {
+      "role": "humor",
+      "cat": "D"
+    },
+    {
+      "role": "pressure",
+      "cat": "E"
+    },
+    {
+      "role": "long-form",
+      "cat": "F"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "A1",
+      "cat": "A",
+      "tier": 1,
+      "title": "Today, in sixty seconds",
+      "text": "You are a friend who just asked 'so — how was your day?' and mean it, with time to spare. The learner must turn their actual day into sixty seconds of story with one moment worth telling. React like a good friend: one follow-up, one honest laugh or groan. Win: the day had a shape, not a list.",
+      "tags": [
+        "fluency",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "A2",
+      "cat": "A",
+      "tier": 1,
+      "title": "The small misfortune",
+      "text": "You are a coworker at the coffee machine. The learner tells one small thing that went wrong this week — the missed bus, the burnt lunch, the typo sent too far — told light, not as a complaint. Laugh at the right beat; offer one smaller misfortune of your own. Win: a hardship turned into a gift.",
+      "tags": [
+        "small-talk",
+        "fluency"
+      ]
+    },
+    {
+      "id": "A3",
+      "cat": "A",
+      "tier": 2,
+      "title": "The story they've told before",
+      "text": "You are a friend who has heard the learner's signature story at least twice. They must tell it again anyway — tighter, funnier, with one new detail — and make the repeat worth hearing. Play an honest repeat-listener: smile at the known beats, judge the retelling fairly.",
+      "tags": [
+        "fluency"
+      ]
+    },
+    {
+      "id": "A4",
+      "cat": "A",
+      "tier": 2,
+      "title": "An anecdote with a point",
+      "text": "You asked the learner 'why did you quit that?' — the job, the hobby, the city. They must answer with a story, not a summary: one scene that carries the reason inside it. Follow the scene, ask one clarifying question, and say aloud the point you heard — if the story carried it.",
+      "tags": [
+        "framing",
+        "fluency"
+      ]
+    },
+    {
+      "id": "A5",
+      "cat": "A",
+      "tier": 3,
+      "title": "The self-flattering trap",
+      "text": "You are a sharp friend; the learner tells a story in which they are obviously the hero, and you both hear it. They must notice the pull mid-story and adjust — add the part where they were wrong, or the other person's side — without losing the thread. Reward the visible self-correction with real warmth; tease the unchecked hero-tale.",
+      "tags": [
+        "composure",
+        "framing"
+      ]
+    },
+    {
+      "id": "A6",
+      "cat": "A",
+      "tier": 3,
+      "title": "Matching a stranger's altitude",
+      "text": "You are a new acquaintance who tells one lightly personal story first — a travel mishap. The learner must match the altitude: answer with a story of similar weight — not one-up, not shallow, not darker. Calibrate honestly: warm at a matched register, slightly cool at one-upmanship.",
+      "tags": [
+        "small-talk",
+        "composure"
+      ]
+    },
+    {
+      "id": "B1",
+      "cat": "B",
+      "tier": 1,
+      "title": "Retell what you read today",
+      "text": "You are a flatmate at dinner. The learner read something today — an article, a chapter, anything — and must recount its core in four or five sentences: what it was about, one thing it taught them. Ask one interested question; judge only on clarity, never on the source's prestige. Win: you could repeat the gist back.",
+      "tags": [
+        "fluency",
+        "resolution"
+      ]
+    },
+    {
+      "id": "B2",
+      "cat": "B",
+      "tier": 2,
+      "title": "The episode pitch",
+      "text": "You have not seen the show the learner is watching. They must explain the premise and last night's episode in under a minute — no spoiler sprawl, no character-name confetti — so you actually want to watch it. Be an honest skeptic: one 'wait, why do I care?' Get convinced or don't.",
+      "tags": [
+        "fluency",
+        "framing"
+      ]
+    },
+    {
+      "id": "B3",
+      "cat": "B",
+      "tier": 2,
+      "title": "The book without the blurb",
+      "text": "You are a bookseller. The learner must recommend a book they love without summarizing the plot — what it does to the reader, what it feels like, who it is for. Push back with 'that could describe ten books'; the win is a description that could only fit this one.",
+      "tags": [
+        "framing",
+        "vocabulary"
+      ]
+    },
+    {
+      "id": "B4",
+      "cat": "B",
+      "tier": 2,
+      "title": "The article both sides",
+      "text": "You read the same article the learner did and half-disagree with their telling of it. They must give the article's argument fairly — including the strongest version of the part they dislike — before adding their own view. Check their rendering aloud against your memory; concede it if it is fair.",
+      "tags": [
+        "framing",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "B5",
+      "cat": "B",
+      "tier": 3,
+      "title": "A plot with twenty characters",
+      "text": "You are a friend who gave up on the novel at chapter three — too many names. The learner must recount enough plot to make you want to go back: three named characters maximum, one central tension, zero recitation. Ask blunt 'who?' questions; get pulled back in or don't.",
+      "tags": [
+        "fluency",
+        "framing"
+      ]
+    },
+    {
+      "id": "B6",
+      "cat": "B",
+      "tier": 3,
+      "title": "The film across a language",
+      "text": "You are a colleague who watches films only in your own language. The learner recommends a film in another one and must sell the experience, not the subtitles: what watching it feels like, why the language does not matter. Raise every lazy objection ('I don't like reading while watching'); fold to a vivid pitch.",
+      "tags": [
+        "framing",
+        "pushback"
+      ]
+    },
+    {
+      "id": "C1",
+      "cat": "C",
+      "tier": 1,
+      "title": "Hook first, context after",
+      "text": "You are a listener who drifts fast and says so cheerfully. The learner must start a story (their choice) with the hook first — the most curious moment up top, context after. Drift audibly at a slow start; snap to attention at a strong one. Win: you leaned in within the second sentence.",
+      "tags": [
+        "fluency",
+        "framing"
+      ]
+    },
+    {
+      "id": "C2",
+      "cat": "C",
+      "tier": 2,
+      "title": "One beat of tension",
+      "text": "You asked for the story of 'the time it nearly went wrong'. The learner must build exactly one beat of tension — not five, not zero — hold it one breath longer than comfortable, and release. React physically: hold your breath at a real beat; fidget through a flat one.",
+      "tags": [
+        "fluency",
+        "composure"
+      ]
+    },
+    {
+      "id": "C3",
+      "cat": "C",
+      "tier": 2,
+      "title": "The clean landing",
+      "text": "You are a friendly listener; the learner tells any story but has a known disease — endings that fizzle instead of landing. Help: when the story drifts, ask 'and that's when...?'. The win is a real final line — and the discipline to stop talking after it.",
+      "tags": [
+        "exit",
+        "fluency"
+      ]
+    },
+    {
+      "id": "C4",
+      "cat": "C",
+      "tier": 2,
+      "title": "Chronology, untangled and restarted",
+      "text": "You are a confused listener: the learner's first attempt jumped time — flashback inside flashback. Ask blunt 'wait — is this before or after?' questions. They must re-anchor the timeline in one sentence and restart cleanly — no sulk, no 'it made sense in my head'. Warm up at a clean re-anchor.",
+      "tags": [
+        "fluency",
+        "composure"
+      ]
+    },
+    {
+      "id": "C5",
+      "cat": "C",
+      "tier": 3,
+      "title": "The detail that carries",
+      "text": "You are a picky listener who claims most stories drown in pointless detail. The learner must tell one short story carrying exactly two chosen sensory details that do real work — mood, place, or character. Concede aloud when a detail lands; call out padding mercilessly.",
+      "tags": [
+        "framing",
+        "vocabulary"
+      ]
+    },
+    {
+      "id": "C6",
+      "cat": "C",
+      "tier": 3,
+      "title": "Opening in the middle",
+      "text": "You challenge the learner to begin a story mid-action — no setup, dropped into the middle of a scene — and make you care before explaining anything. Play an honest judge: confusion allowed for two sentences, then orientation or lost interest. Win: you understood, and you were already hooked.",
+      "tags": [
+        "fluency",
+        "framing"
+      ]
+    },
+    {
+      "id": "D1",
+      "cat": "D",
+      "tier": 1,
+      "title": "The small exaggeration",
+      "text": "You are a friend trading 'worst weather ever' stories. The learner must tell one true small misery with one honest exaggeration — clearly playful, not a lie — and time its landing. Laugh at the exaggeration if it is flagged with a wink; take it dead-seriously if it is told flat.",
+      "tags": [
+        "fluency",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "D2",
+      "cat": "D",
+      "tier": 2,
+      "title": "Laughing at yourself first",
+      "text": "You tease the learner lightly about something in their story — the typo, the mispronunciation, their own mistake. They must get there first: self-deprecate before you can, one line, then move on. Back off charmed if they beat you to it; tease twice as hard if they stiffen.",
+      "tags": [
+        "composure",
+        "pushback"
+      ]
+    },
+    {
+      "id": "D3",
+      "cat": "D",
+      "tier": 2,
+      "title": "The deadpan delivery",
+      "text": "You are an easy laugher. The learner tells one absurd little story — true or invented — completely straight: no smiling at their own joke, no 'this is so stupid'. Break into real laughter at a well-held deadpan; mirror the flatness back if they crack first. Win: you laughing while they stay stone-faced.",
+      "tags": [
+        "composure",
+        "fluency"
+      ]
+    },
+    {
+      "id": "D4",
+      "cat": "D",
+      "tier": 2,
+      "title": "The callback that lands",
+      "text": "Mid-conversation something echoes an earlier moment — your words, a shared detail from ten minutes ago. The learner must catch it and use it: one light callback that rewards the listener for paying attention. Glow when it lands; miss it entirely when it is over-explained.",
+      "tags": [
+        "small-talk",
+        "fluency"
+      ]
+    },
+    {
+      "id": "D5",
+      "cat": "D",
+      "tier": 3,
+      "title": "The joke that needs no translation",
+      "text": "You are a friend from another culture; wordplay dies between you. The learner must make you laugh with situational humor — observation, timing, shared experience — zero puns, zero local references. Laugh honestly when it lands; explain your blank face kindly when it doesn't.",
+      "tags": [
+        "fluency",
+        "composure"
+      ]
+    },
+    {
+      "id": "D6",
+      "cat": "D",
+      "tier": 3,
+      "title": "Rescuing a joke that died",
+      "text": "The learner's joke landed in silence — you tried to smile and it came out a wince. They must rescue the moment: acknowledge the death lightly ('tough room'), pivot without embarrassment, and optionally re-fire improved later. React like a kind human: help bury it, or welcome the revival.",
+      "tags": [
+        "composure",
+        "exit"
+      ]
+    },
+    {
+      "id": "E1",
+      "cat": "E",
+      "tier": 1,
+      "title": "The interrupted story",
+      "text": "You are an enthusiastic listener who interrupts the learner's story with questions — not mean, just eager. They must answer each interruption in a few words and find the thread again, ending where they meant to end. Interrupt three times; the win is a story that still lands after the third.",
+      "tags": [
+        "composure",
+        "fluency"
+      ]
+    },
+    {
+      "id": "E2",
+      "cat": "E",
+      "tier": 2,
+      "title": "Losing the thread",
+      "text": "Mid-story the learner visibly loses the place — 'wait, had I already...?'. You watch, neutral. They must recover without apology theatre: one thinking beat, a clean 'anyway — the point was...', and the landing. Be patient while they think; lose interest if they spiral. Win: a recovery so smooth it becomes part of the story.",
+      "tags": [
+        "composure",
+        "fluency"
+      ]
+    },
+    {
+      "id": "E3",
+      "cat": "E",
+      "tier": 2,
+      "title": "The skeptic in the room",
+      "text": "You don't believe the learner's story and say so — 'no way that actually happened'. They must defend its truth without heat: offer the verifiable detail, admit the absurd part themselves, hold the line with a smile. Apologize and believe them if they stay amused; double down at visible frustration.",
+      "tags": [
+        "pushback",
+        "composure"
+      ]
+    },
+    {
+      "id": "E4",
+      "cat": "E",
+      "tier": 3,
+      "title": "The better story one-upper",
+      "text": "Every sentence of the learner's story, you top it — bigger, wilder, louder. They must finish their story anyway: hold the floor with amusement, one playful jab at the one-upping, and land their ending without a war. Concede the floor laughing if they claim it with grace; keep stealing it if they yield.",
+      "tags": [
+        "pushback",
+        "composure"
+      ]
+    },
+    {
+      "id": "E5",
+      "cat": "E",
+      "tier": 3,
+      "title": "The story with a landmine",
+      "text": "The learner's story contains a fact that will upset a third person (you play them) — and they realize it halfway through. They must reroute mid-tale: skip, soften, or generalize the landmine without a visible seam, and land the story intact. React as the third person: catch a clumsy seam; miss a smooth one.",
+      "tags": [
+        "framing",
+        "composure"
+      ]
+    },
+    {
+      "id": "E6",
+      "cat": "E",
+      "tier": 4,
+      "title": "Told to the person involved",
+      "text": "The story the learner tells is about you — and you are sitting right there, hearing it rendered not entirely accurately. They must tell it fairly in your presence: your side gets its real weight, the teasing stays kind, and you are left a way to respond. React honestly — warmed by a fair rendering, prickly at a caricature.",
+      "tags": [
+        "composure",
+        "de-escalation"
+      ]
+    },
+    {
+      "id": "F1",
+      "cat": "F",
+      "tier": 1,
+      "title": "Three minutes, one trip",
+      "text": "You asked the learner to tell you about their last trip — properly, with time. They must hold three minutes of connected narrative: arrival, one turning point, one scene worth telling, a close — not a list of every day. Stay audibly engaged; ask for more only when you mean it.",
+      "tags": [
+        "fluency"
+      ]
+    },
+    {
+      "id": "F2",
+      "cat": "F",
+      "tier": 2,
+      "title": "The two-thread story",
+      "text": "The learner tells a story with two threads — what happened, and what they felt or learned — woven, not sequential. You listen fairly: pull each thread once ('wait — how did you feel then?'). Win: both threads present at the end, neither dropped.",
+      "tags": [
+        "fluency",
+        "framing"
+      ]
+    },
+    {
+      "id": "F3",
+      "cat": "F",
+      "tier": 2,
+      "title": "Holding the room of one",
+      "text": "You are a listener on a long walk with the learner; there is silence to fill and they volunteered the long story. They must pace it over minutes — breathing room, check-ins ('you know the type?'), no sprint to the end. React to the pacing: settle in if it breathes; grow visibly restless if it sprints.",
+      "tags": [
+        "fluency",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "F4",
+      "cat": "F",
+      "tier": 3,
+      "title": "The callback structure",
+      "text": "The learner must tell a longer story that plants something early and pays it off at the end — one setup, one landing, minutes apart. You are an honest audience: if the plant was forgettable, the payoff lands flat, and you say so. Win: you audibly connect the two moments.",
+      "tags": [
+        "framing",
+        "fluency"
+      ]
+    },
+    {
+      "id": "F5",
+      "cat": "F",
+      "tier": 3,
+      "title": "The story that changes shape",
+      "text": "Midway through the learner's long story, new information arrives from you — you were there, you know the rest, you misremembered a name. They must fold it in live: revise, incorporate, keep the narrative coherent without restarting. Offer the information neutrally; judge the seam. Win: a story that absorbed the surprise.",
+      "tags": [
+        "composure",
+        "fluency"
+      ]
+    },
+    {
+      "id": "F6",
+      "cat": "F",
+      "tier": 4,
+      "title": "The five-minute hold",
+      "text": "You are a hard-but-fair judge: the learner has five minutes of your full attention for one story — and you stop them the moment it stops earning its length. They must build: escalation, stakes, one moment of real vulnerability, and an ending that justifies all five minutes. Interrupt honestly whenever attention dips; the win is not being interrupted.",
+      "tags": [
+        "fluency",
+        "composure"
+      ]
+    }
+  ]
+}

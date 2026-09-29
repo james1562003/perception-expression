@@ -1,0 +1,43 @@
+{
+  "_comment": "Cleaning rules for tools/import_corpus.py. Edit freely; re-run the import to apply.",
+  "artifactSubstrings": [
+    "==",
+    "nbsp",
+    "&#"
+  ],
+  "artifactBrackets": true,
+  "creditPatterns": [
+    "subtitl",
+    "ripped by",
+    "sync(ed|,) by",
+    "translated by",
+    "corrected by",
+    "caption",
+    "brought to you by",
+    "SDI Media"
+  ],
+  "minLetters": 2,
+  "vowels": "aeiouy",
+  "dropVowelLessWithDoubledLetter": true,
+  "vocableLexicon": [
+    "hmph",
+    "pfft",
+    "tsk",
+    "mnh",
+    "mrs",
+    "haha"
+  ],
+  "vocableKeep": [
+    "mm",
+    "hm",
+    "mm-hm",
+    "mm-mm",
+    "sh",
+    "my",
+    "why"
+  ],
+  "dropAllCapsWithoutTerminalPunct": true,
+  "dropOcrLowercaseLForI": true,
+  "dedupe": "conservative",
+  "maxChars": 0
+}

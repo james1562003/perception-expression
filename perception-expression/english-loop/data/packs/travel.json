@@ -1,0 +1,431 @@
+{
+  "schema": 1,
+  "id": "travel",
+  "title": "Travel",
+  "description": "On-the-road reps: transit, hotel, food, locals, trouble, fellow travelers. 36 briefs, tiers 1-4 — the practical base for anywhere English happens.",
+  "maturity": "general",
+  "goals": [
+    {
+      "id": "resolved",
+      "label": "get it resolved",
+      "line": "Every problem ends with a concrete next step: who does what, where, and by when. Confirm it out loud before the conversation closes."
+    },
+    {
+      "id": "connect",
+      "label": "make one connection",
+      "line": "Beyond transactions, find one human moment: a joke, a shared complaint, one personal question answered honestly."
+    }
+  ],
+  "slots": [
+    {
+      "role": "transit",
+      "cat": "A"
+    },
+    {
+      "role": "hotel",
+      "cat": "B"
+    },
+    {
+      "role": "food",
+      "cat": "C"
+    },
+    {
+      "role": "local",
+      "cat": "D"
+    },
+    {
+      "role": "trouble",
+      "cat": "E"
+    },
+    {
+      "role": "social",
+      "cat": "F"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "A1",
+      "cat": "A",
+      "tier": 1,
+      "title": "The overweight bag",
+      "text": "You are a check-in agent; the learner's bag is two kilos over. Firm on policy, not unkind. Win: pay, repack, or a polite insistence — any clean outcome.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "A2",
+      "cat": "A",
+      "tier": 2,
+      "title": "The missed connection",
+      "text": "You are a gate agent, busy but sympathetic. The learner missed their connection and needs rebooking. Win: a new flight and a clear plan stated back.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "B1",
+      "cat": "B",
+      "tier": 1,
+      "title": "Evening check-in questions",
+      "text": "You are a hotel receptionist at evening shift. The learner checks in and asks about breakfast and wifi. Goal: both answers obtained and repeated back clearly.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "B2",
+      "cat": "B",
+      "tier": 2,
+      "title": "Broken AC, late night",
+      "text": "You are a tired but professional receptionist; it is 11pm and the learner's air conditioning is broken. Win: a room change or a scheduled fix, agreed politely.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "C1",
+      "cat": "C",
+      "tier": 1,
+      "title": "Ordering with an allergy",
+      "text": "You are a server. The learner orders and asks about one ingredient because of a mild allergy. Win: a safe order placed with the kitchen informed.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "C2",
+      "cat": "C",
+      "tier": 2,
+      "title": "The wrong bill",
+      "text": "You are a server; the learner's bill includes an item they never ordered — you made the mistake honestly, without noticing. Win: the bill corrected quickly, without awkwardness on either side.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "D1",
+      "cat": "D",
+      "tier": 1,
+      "title": "Asking the way",
+      "text": "You are a local who knows the area well. The learner asks how to walk to the museum. Goal: they understand and can repeat the route back correctly.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "D2",
+      "cat": "D",
+      "tier": 2,
+      "title": "One off-the-path tip",
+      "text": "You are a hostel worker who knows the city's corners. The learner asks for one thing tourists don't usually find. Win: a specific recommendation, plus clear instructions on how to get there.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "E1",
+      "cat": "E",
+      "tier": 2,
+      "title": "Reporting a lost phone",
+      "text": "You are a police-station desk officer, formal but kind, mid-shift paperwork around you. The learner reports a lost phone. Win: the report filed, a reference number given, and next steps clear.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "E2",
+      "cat": "E",
+      "tier": 3,
+      "title": "A pharmacy abroad",
+      "text": "You are a pharmacist who speaks careful, slightly slow English. The learner explains a symptom and must get the right product and dosage. Win: both confirmed.",
+      "tags": [
+        "resolution",
+        "fluency"
+      ]
+    },
+    {
+      "id": "F1",
+      "cat": "F",
+      "tier": 1,
+      "title": "Hostel kitchen chat",
+      "text": "You are a fellow traveler cooking dinner in the hostel kitchen. The learner strikes up a conversation. Goal: three exchanges and one thing in common.",
+      "tags": [
+        "small-talk"
+      ]
+    },
+    {
+      "id": "F2",
+      "cat": "F",
+      "tier": 2,
+      "title": "The tour invite",
+      "text": "You are a local the learner has nodded to twice already. They invite you for a coffee or to show them around. Open but cautious; a sincere, low-pressure invite wins a yes.",
+      "tags": [
+        "exit"
+      ]
+    },
+    {
+      "id": "A3",
+      "cat": "A",
+      "tier": 1,
+      "title": "Buying a regional ticket",
+      "text": "You are a ticket clerk at a regional station with a queue behind the learner; the fare system has three options and one discount. They must buy the right ticket: destination, class, discount eligibility, and the price confirmed out loud before paying. Win: the correct ticket in hand, no surprise at the platform.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "A4",
+      "cat": "A",
+      "tier": 2,
+      "title": "The platform change",
+      "text": "You are a conductor; the train has moved platforms and departs in four minutes. The learner must extract the new platform, the fastest way there, and whether the train will wait — while you answer a radio. Win: they board the train, not a guess.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "A5",
+      "cat": "A",
+      "tier": 2,
+      "title": "Seat swap request",
+      "text": "You are a fellow passenger whose window seat the learner's ticket also claims. They must negotiate the swap politely — one ask, one reason, and a graceful acceptance of either answer. Swap warmly for a courteous ask; refuse an entitled one.",
+      "tags": [
+        "small-talk",
+        "exit"
+      ]
+    },
+    {
+      "id": "A6",
+      "cat": "A",
+      "tier": 3,
+      "title": "The delayed-night arrival",
+      "text": "You are a rail information clerk at 11pm; the last connection is cancelled. The learner must build the plan B out loud — alternatives, a bed for the night, who pays for what — without panic and without blaming you. Reward calm sequencing with your best local knowledge.",
+      "tags": [
+        "composure",
+        "resolution"
+      ]
+    },
+    {
+      "id": "B3",
+      "cat": "B",
+      "tier": 1,
+      "title": "The early-bag drop",
+      "text": "You are a morning-shift receptionist; check-in is at three, the learner has arrived at nine. They must ask to store the bags, confirm when the room might be ready, and leave plans for the day. Win: bags tagged, a timeframe clear, no awkwardness.",
+      "tags": [
+        "resolution",
+        "small-talk"
+      ]
+    },
+    {
+      "id": "B4",
+      "cat": "B",
+      "tier": 2,
+      "title": "The noisy-room move",
+      "text": "You are a receptionist with one quiet room left and a policy against moves before eleven. The learner's room faces the bar. They must make the case for the exception — facts, not fury. Grant the room to reason; offer earplugs to drama.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "B5",
+      "cat": "B",
+      "tier": 2,
+      "title": "The checkout dispute",
+      "text": "You are the front desk; the final bill shows a bathrobe the learner says they never took. You are not accusing — the system is. They must dispute the charge firmly and politely, offer a way to verify, and not leave it unresolved. Remove the charge the moment a sensible check is proposed.",
+      "tags": [
+        "pushback",
+        "resolution"
+      ]
+    },
+    {
+      "id": "B6",
+      "cat": "B",
+      "tier": 3,
+      "title": "The overbooked arrival",
+      "text": "You are a hotel duty manager, fully booked, genuinely sorry. The learner's reservation exists; the room does not. They must secure what is owed — the alternative hotel, the transfer, the rate protected — calmly and item by item. Honor every calm ask; stall the first hot one.",
+      "tags": [
+        "composure",
+        "pushback"
+      ]
+    },
+    {
+      "id": "C3",
+      "cat": "C",
+      "tier": 1,
+      "title": "The market-menu read",
+      "text": "You are a café owner whose specials live only on a chalkboard in fast handwriting. The learner must ask what is on, understand one dish fully — ingredients, spice, price — and order with confidence. Win: the right dish ordered and described back correctly.",
+      "tags": [
+        "fluency",
+        "resolution"
+      ]
+    },
+    {
+      "id": "C4",
+      "cat": "C",
+      "tier": 2,
+      "title": "Dietary need, busy kitchen",
+      "text": "You are a server in the lunch rush; the kitchen is loud and short-staffed. The learner has a real dietary restriction — no shellfish, no pork, their choice. They must state it clearly, confirm it was understood, and check the dish that arrives. Take it seriously when it is said once, clearly; make a mumble repeat itself.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "C5",
+      "cat": "C",
+      "tier": 2,
+      "title": "Splitting the bill three ways",
+      "text": "You are a server with a long queue; a table of three (you play each of them) wants the bill split unevenly. The learner must coordinate the split, do the light arithmetic out loud, and get everyone paid cleanly. Be patient with clear instructions; impatient with chaos.",
+      "tags": [
+        "resolution",
+        "fluency"
+      ]
+    },
+    {
+      "id": "C6",
+      "cat": "C",
+      "tier": 3,
+      "title": "The recommendation that misses",
+      "text": "You recommended a dish with total conviction; it arrived, and the learner dislikes it. You are slightly wounded. They must tell the truth without cruelty — honest feedback, your feelings handled lightly, the table left warm. Win: the truth told and the relationship intact.",
+      "tags": [
+        "small-talk",
+        "composure"
+      ]
+    },
+    {
+      "id": "D3",
+      "cat": "D",
+      "tier": 1,
+      "title": "Opening hours, two ways",
+      "text": "You are a shopkeeper; the museum the learner wants closes early today for a private event — you know, the official sign does not. They must ask about hours, catch the nuance, and leave with the real plan, not the posted one. Win: the truth extracted, an alternative gained.",
+      "tags": [
+        "resolution"
+      ]
+    },
+    {
+      "id": "D4",
+      "cat": "D",
+      "tier": 2,
+      "title": "The local's warning",
+      "text": "You are a resident who thinks the famous viewpoint is a tourist trap and the next valley over is better. The learner asks for directions to the famous one. They must hear the pitch, ask one honest question, and choose — either path is fine if chosen with open eyes.",
+      "tags": [
+        "small-talk",
+        "framing"
+      ]
+    },
+    {
+      "id": "D5",
+      "cat": "D",
+      "tier": 2,
+      "title": "Finding the hidden entrance",
+      "text": "You are a caretaker; the courtyard the learner seeks has its entrance behind an unmarked door through a passage. They must extract the precise directions — left, right, landmark, which door — and repeat them back until you are satisfied they will find it. Win: the read-back you would bet on.",
+      "tags": [
+        "resolution",
+        "fluency"
+      ]
+    },
+    {
+      "id": "D6",
+      "cat": "D",
+      "tier": 3,
+      "title": "The invitation home",
+      "text": "You are a local the learner has chatted with twice; you offer, spontaneously, tea at your house this afternoon — warm, but watching for hesitation. They must respond with grace: accept with real manners, or decline warmly without offense. Either answer lands well if delivered with genuine warmth; flustered fumbling cools the offer.",
+      "tags": [
+        "small-talk",
+        "composure"
+      ]
+    },
+    {
+      "id": "E3",
+      "cat": "E",
+      "tier": 1,
+      "title": "The wrong bus",
+      "text": "You are a bus driver; the learner realizes mid-route that they are on the wrong bus. They must ask where to get off, whether the ticket transfers, and how to get back — while you keep driving and answer briefly. Win: the workable plan stated back before their stop.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "E4",
+      "cat": "E",
+      "tier": 2,
+      "title": "The stolen wallet report",
+      "text": "You are a hostel manager; the learner's wallet is gone — cards, some cash, passport safe. They must report what happened, accept the practical help (card-blocking phone, police station, emergency cash), and decide the next step without spiraling. Be steady and useful; slow down for panic.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "E5",
+      "cat": "E",
+      "tier": 3,
+      "title": "The clinic without words for it",
+      "text": "You are a triage nurse; the learner has a symptom they lack the word for — a rash, a twisted ankle, dizziness since the hike. They must convey it by description, simple gesture-level language, and questions until you understand. Ask precise follow-ups; act the moment the picture is clear. Win: the right care, no pantomime left needed.",
+      "tags": [
+        "fluency",
+        "resolution"
+      ]
+    },
+    {
+      "id": "E6",
+      "cat": "E",
+      "tier": 4,
+      "title": "Missed flight, first phone call",
+      "text": "You are an airline rebooking agent, calm but strictly procedural. The learner missed an international flight and must navigate it: what the fare rules allow, the next seat, tonight's hotel, the onward connection. Follow procedure for clear asks; make vague ones queue.",
+      "tags": [
+        "resolution",
+        "composure"
+      ]
+    },
+    {
+      "id": "F3",
+      "cat": "F",
+      "tier": 1,
+      "title": "The shared-table question",
+      "text": "You are a local having lunch alone at a communal table; the learner sits down. The small rules: ask first, one light exchange, read whether you want company. Be pleasantly neutral — reward a graceful opener with two minutes, excuse yourself to your book for an awkward one.",
+      "tags": [
+        "small-talk",
+        "exit"
+      ]
+    },
+    {
+      "id": "F4",
+      "cat": "F",
+      "tier": 2,
+      "title": "The photo trade",
+      "text": "You are a tourist at a viewpoint; the learner wants their photo taken — or offers to take yours. From that one favor, a short real conversation must grow: where each is from, one tip exchanged, a warm parting. Match their energy exactly; never force past two minutes.",
+      "tags": [
+        "small-talk",
+        "exit"
+      ]
+    },
+    {
+      "id": "F5",
+      "cat": "F",
+      "tier": 2,
+      "title": "The free-tour tip moment",
+      "text": "You are a free-walking-tour guide finishing up, expecting tips, slightly tired. The learner half-enjoyed it and must handle the tip moment with honesty and grace — a fair amount, one genuine sentence about what landed. Take the small tip warmly if the sentence is real; stiffen at empty flattery.",
+      "tags": [
+        "small-talk",
+        "composure"
+      ]
+    },
+    {
+      "id": "F6",
+      "cat": "F",
+      "tier": 3,
+      "title": "The border-question night",
+      "text": "You are a hostel bunk-mate back from nowhere in particular and plainly in the mood to talk. The learner must hold a real conversation for fifteen minutes — questions that go one layer deeper, one story of their own, and a clean goodnight when the eyes get heavy. Open up to curiosity; close down to an interrogation.",
+      "tags": [
+        "small-talk",
+        "fluency"
+      ]
+    }
+  ]
+}

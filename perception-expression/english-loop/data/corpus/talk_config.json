@@ -1,0 +1,11 @@
+{
+  "chatMinutes": 12,
+  "breakMinutes": 3,
+  "chatsPerBlock": 6,
+  "grandBreakMinutes": 6,
+  "breakAfterChats": [
+    2,
+    4
+  ],
+  "allowMaturePacks": true
+}

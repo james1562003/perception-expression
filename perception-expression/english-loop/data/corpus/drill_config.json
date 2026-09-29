@@ -1,0 +1,11 @@
+{
+  "importedAt": "2026-09-20T16:16:21.566863Z",
+  "corpus": "data/corpus/sentences.txt",
+  "sessionMinutes": 66,
+  "breakMinutes": 6,
+  "delaySecondsPerWord": 0.05,
+  "fontSize": 140,
+  "progress": {
+    "index": 0
+  }
+}
