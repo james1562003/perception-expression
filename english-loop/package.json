@@ -1,8 +1,8 @@
 {
   "name": "english-loop",
-  "version": "0.3.4",
+  "version": "0.3.3",
   "private": true,
-  "description": "Local-first English training loop: READ (PDF books) \u00b7 DRILL (sentence trainer on the owner-fixed Mon\u2013Sat slice\u00d7loops plan) \u00b7 TALK (Gemini 3.8 Live conversation with 3 suggestions)",
+  "description": "Local-first English training loop: READ (PDF books) · DRILL (sentence trainer on the owner-fixed Mon–Sat slice×loops plan) · TALK (Gemini 3.8 Live conversation with 3 suggestions)",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -13,6 +13,8 @@
     "clean:all": "sh tools/clean.sh --all",
     "measure": "python3 tools/measure_audio.py",
     "measure:selftest": "python3 tools/measure_audio.py --selftest",
+    "drill:audio": "python3 tools/drill_audio.py",
+    "drill:audio:selftest": "python3 tools/drill_audio.py --selftest",
     "plan": "python3 tools/week_plan.py",
     "plan:selftest": "python3 tools/week_plan.py --selftest",
     "plan:check": "node tools/check_plan_mirror.mjs",
@@ -35,6 +37,6 @@
     "typescript": "^5.6.0"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20.19.0"
   }
 }
