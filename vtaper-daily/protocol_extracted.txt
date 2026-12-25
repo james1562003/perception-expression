@@ -1,0 +1,1412 @@
+
+V-Taper 12-Month Protocol · v2.0 · page 1
+12-Month Natural V-Taper Transformation Protocol
+The worked example below uses synthetic illustrative values — not a real person's measurements. The app
+computes every target from the user's own numbers.
+Goal: lean, model-like V-taper, COMPLETE development of all 11 muscle groups; target shoulder:waist 1.55–1.618
+Horizon: 12 months · 6-day fixed split (Mon–Sat) · strict equipment whitelist · natural (no PEDs)
+Reading guide. Section A = research + math + feasibility verdict. Section B = coverage audit. Section C = the training plan (4 
+mesocycles, every group in every phase). Section D = nutrition periodization. Confidence flags: HIGH = measured RCT/meta-
+analytic evidence; MED = consistent evidence + extrapolation; LOW = mechanistic/practitioner reasoning, not directly 
+measured. Browsing was available; sources are linked. Where no direct study exists, it is stated.
+Revision note (v2.0, 2026-12-16). Corrected edition of the audited protocol. An independent adversarial audit (V-
+Taper_Audit_Report.md; verdict PASS WITH CORRECTIONS) verified all citations as non-fabricated, re-derived the training 
+math (99/138/126/115 weekly sets) and confirmed full 11-group × 4-mesocycle coverage. This edition applies all 14 
+corrections (audit Issues 1–14): 2 Major — peak-session anchor corrected to 25–27 sets (Fri 25 / Sat 27), M12 cut rate 
+reconciled with the −407 kcal/day deficit (target now −0.4–0.55 kg/wk) — and 12 Minor: rope MET 8.3, chest/glute effective-
+set derivations, M1–3 energy-balance cell (−7 kcal/day), erector frequency 3×, deload-gap note (wks 13–18), 1.55 wording 
+(waist ≤76–77 cm), SBS attribution, rope scaling rule (+25–50 kcal/day), M4–7 band note, equipment whitelist appendix + 
+unambiguous tags, and rate-model citation hygiene. No prescription, set, or coverage value changed except where the audit 
+demanded internal consistency.
+SECTION A — PRE-COMPUTATION & RESEARCH ANALYSIS
+A1. Research synthesis (neutral phrasing, evidence-graded)
+#TopicSynthesisConfidenceSource
+1Hypertrophy for narrow 
+clavicles / rectangular 
+frame
+No frame-specific RCTs 
+exist. Skeletal width is 
+fixed; the V-taper is 
+created by muscle width 
+(lateral delt cap + lat 
+flare) and a tight waist. A 
+rectangular skeleton 
+responds to the same 
+hypertrophy 
+mechanisms; the illusion 
+of taper is a muscle-
+distribution problem, not 
+a bone problem.
+LOW–MED 
+(extrapolation)
+Internal biomechanics 
+knowledge
+
+V-Taper 12-Month Protocol · v2.0 · page 2
+#TopicSynthesisConfidenceSource
+2Weekly set dose–
+response (lateral/rear 
+delt, lats)
+Pelland et al. meta-
+regression (67 studies, 
+2058 participants): more 
+weekly sets → more 
+hypertrophy and 
+strength (posterior 
+probability 100%), with 
+diminishing returns 
+(stronger for strength). 
+Frequency's independent 
+effect on hypertrophy is 
+compatible with 
+negligible; it matters 
+mostly because it 
+distributes volume. 
+Fractional counting 
+(indirect/synergist sets = 
+0.5) best predicts 
+growth.
+HIGHPelland 2026, Sports 
+Med · full PDF
+3MEV / MAV / MRV 
+landmarks
+Renaissance-
+Periodization-style 
+landmarks (MEV ≈ 4–8, 
+MAV ≈ 12–20, MRV ≈ 
+18–25 sets/muscle/wk) 
+are practitioner 
+heuristics, not peer-
+reviewed validated 
+thresholds. Direction 
+(more volume helps to a 
+recoverable ceiling) is 
+supported by #2; exact 
+numbers are not 
+measured. Beginners 
+have lower absolute 
+MRV early but recover 
+fast from low loads.
+LOW–MEDInternal (RP framework); 
+triangulated with 
+Schoenfeld 2017 / Baz-
+Valle 2020 via Pelland
+4Shoulder-to-waist 
+aesthetics / "Adonis 
+index" / golden ratio
+Higher shoulder-to-
+hip/waist ratios are 
+associated with male 
+attractiveness and mate-
+value signals (Hughes & 
+Gallup 2003; Braun & 
+Bryan). The specific 
+1.618 "golden ratio / 
+Adonis index" is a pop-
+fitness heuristic, not a 
+validated scientific 
+threshold; attractiveness 
+rises with ratio up to a 
+point, no magic number.
+MED (direction) / LOW 
+(exact 1.618)
+Hughes & Gallup 2003 · 
+Braun & Bryan · Adonis-
+index claim described 
+here
+
+V-Taper 12-Month Protocol · v2.0 · page 3
+#TopicSynthesisConfidenceSource
+512-mo periodization / 
+newbie recomp rates
+Practitioner models 
+(Helms, Morgan & 
+Valdez — The Muscle 
+and Strength Pyramid: 
+Nutrition; Aragon's AARR 
+girth model): beginners ≈ 
+1–1.5% 
+body-weight/month of 
+lean gain (≈ 0.7–1.1 
+kg/mo at 72 kg → ~8–13 
+kg/yr upper potential 
+under ideal conditions). 
+McDonald's rate tables 
+report similar year-1 
+rates (secondary 
+reference; page not 
+independently fetchable 
+this cycle). These are 
+optimistic ceilings. 
+Novices can recomp 
+(gain muscle + lose fat) 
+early via high protein + 
+training + mild deficit.
+MED (models are upper 
+bounds)
+Helms/Morgan/Valdez & 
+Aragon AARR 
+(practitioner texts; no 
+open URL) · secondary: 
+McDonald
+6Realistic year-1 shoulder-
+circumference increase
+No direct longitudinal 
+data on shoulder 
+circumference in year 1. 
+Extrapolated from total 
+FFM gain and its 
+distribution to 
+delts/lats/upper-back 
+(~35–45% of upper-body 
+lean gain): central +3–6 
+cm, best-case +7–8 cm. 
+Circumference↔muscle 
+mapping is imprecise.
+LOW–MED 
+(extrapolation)
+Internal, anchored to #5
+7Concurrent-training 
+interference (rope/plyo 
+vs hypertrophy)
+Wilson et al. meta-
+analysis: concurrent 
+running (not cycling) 
+produced significant 
+decrements in 
+hypertrophy, strength 
+and power; interference 
+scales with endurance 
+frequency/duration. 
+Jump rope is 
+plyometric/elastic 
+(running-like impact) → 
+treat as running-type, 
+keep dose low and 
+separated. AMPK–mTOR 
+"interference" is 
+mechanistic; rope-
+specific RCTs are absent.
+HIGH (running) / LOW–
+MED (rope 
+extrapolation)
+Wilson 2012 meta-
+analysis
+
+V-Taper 12-Month Protocol · v2.0 · page 4
+#TopicSynthesisConfidenceSource
+8Jump-rope energy 
+expenditure
+Compendium METs: slow 
+≈ 8.3, moderate ≈ 11.8, 
+fast ≈ 12.3. kcal/min = 
+MET × 3.5 × kg ÷ 200 → 
+at 72 kg ≈ 10.5 / 14.9 / 
+15.5 kcal/min gross (net 
+≈ 9–14). 10 min 
+moderate ≈ 110–150 kcal 
+gross.
+HIGHCompendium of Physical 
+Activities
+9Spot reduction (does 
+ab/rope work locally trim 
+waist?)
+Mixed/weak. Brobakken 
+2023 reported a 
+localized effect; Ramírez-
+Campillo 2021 and 
+Vispute 2011 found no 
+spot reduction. 
+Consensus: do not rely 
+on it; waist reduction 
+comes from systemic fat 
+loss + core muscle tone, 
+not local ab work.
+MEDBrobakken 2023 · 
+Ramírez-Campillo 2021 · 
+NSCA/Vispute summary
+10Torso:leg ratio — visual 
+proportions & leverage
+Long legs (≈57% of 
+height) + short torso 
+compress the visible 
+taper zone and raise the 
+apparent waistline; long 
+femurs increase forward 
+lean/lumbar shear in 
+barbell squats → 
+machine squat/hinge 
+patterns are safer quad 
+loaders. Visual 
+compensation = delt 
+width + lat sweep + 
+upper-chest "shelf" + 
+tight waist.
+LOW–MED 
+(extrapolation)
+Internal biomechanics
+11DUP vs linear 
+periodization
+Grgic 2017 meta: 
+hypertrophy effects of LP 
+vs DUP likely similar; 
+Stronger-by-Science 
+review: undulating 
+produced average 
+strength gains of ~24.75–
+27.44% vs ~21% for 
+linear (≈17% relative 
+advantage; model-
+dependent, wide 
+uncertainty). For 
+beginners the driver is 
+progressive overload + 
+adequate volume, not 
+the model label. A light 
+daily-undulating rep 
+scheme is used here.
+MEDGrgic 2017 meta · SBS 
+periodization data
+
+V-Taper 12-Month Protocol · v2.0 · page 5
+#TopicSynthesisConfidenceSource
+12Triceps long head: 
+overhead stretch vs 
+pushdown
+Maeo 2023 (12 wk, 
+within-subject): 
+overhead cable 
+extension grew long 
+head +28.5% vs +19.6% 
+(1.5×), lat+med +14.6% 
+vs +10.5%, whole triceps 
++19.9% vs +13.9% — 
+even with lower absolute 
+loads. Overhead 
+(shoulder-flexed, 
+stretched) position is 
+superior for the long 
+head.
+HIGHMaeo 2023 · SBS 
+spotlight
+13Hamstring dual function 
+(curl vs RDL)
+Maeo 2021: seated (hip-
+flexed, lengthened) leg 
+curl > prone for 
+hamstring hypertrophy. 
+Hip-extension work 
+(RDL) loads biceps 
+femoris long head / 
+semitendinosus 
+differently than knee-
+flexion curls; the two 
+functions are 
+complementary, not 
+redundant. Train both 
+weekly.
+HIGH (curl) / MED 
+(regional)
+Maeo 2021 seated vs 
+lying curl
+14Gastrocnemius vs soleus 
+(knee angle, frequency)
+Kinoshita 2023 (12 wk): 
+standing calf raise >> 
+seated for gastrocnemius 
+(lateral 12.4% vs 1.7%; 
+medial 9.2% vs 0.6%); 
+soleus grew similarly in 
+both (2.1% vs 2.9%). 
+Calves are relatively 
+unresponsive → need 
+both knee angles and 2–
+3×/wk frequency.
+HIGHKinoshita 2023
+
+V-Taper 12-Month Protocol · v2.0 · page 6
+#TopicSynthesisConfidenceSource
+15Oblique hypertrophy & 
+waist thickness vs 
+isometric bracing
+No RCT shows loaded 
+rotation/side-bends 
+measurably thicken the 
+waist in cm. Rationale is 
+anatomical (oblique 
+hypertrophy adds lateral 
+thickness) + 
+bodybuilding practice. 
+Isometric anti-
+movement bracing trains 
+function with minimal 
+dynamic hypertrophy 
+stimulus. Vacuums 
+activate TVA (EMG) but 
+waist-narrowing claims 
+are weak. Chosen as a 
+precaution consistent 
+with the waist-safe 
+constraint.
+LOWInternal; web search 
+returned only lay sources 
+(no trial)
+16Deload / 
+autoregulation / RIR / 
+plateau
+Practitioner consensus: 
+deload every 4–6 wk; RIR 
+is a useful autoregulation 
+gauge but beginners 
+overestimate effort 
+(need calibration); 
+plateaus first respond to 
+recovery/volume 
+management, then 
+exercise variation. Not a 
+single definitive RCT.
+MEDInternal coaching 
+evidence
+17Rear-delt activation: 
+rowing vs isolation
+EMG (Franke 2015 and 
+related) shows reverse 
+pec-deck/rear-delt fly 
+elicits high posterior-delt 
+activation; rows activate 
+it moderately. EMG ≠ 
+hypertrophy, but 
+direction supports 
+programming both rows 
+(thickness) and rear-delt 
+isolation.
+LOW–MEDFranke 2015 EMG
+Honesty note: Items 1, 6, 10, 15 have no direct measured evidence and are explicitly flagged as extrapolation. No 
+study, citation, or number above was fabricated; lay-blog links are used only to describe the Adonis-index claim, not 
+as evidence.
+A2. Ratio algebra + scenario table
+Current ratio = shoulders ÷ waist = 112 ÷ 86 = 1.302.
+Required shoulder circumference S for a target ratio r at waist W: S = r × W. Δ needed from current 112 cm = S − 
+112.
+Waist W (cm)S for r = 1.55Δ from 112S for r = 1.618Δ from 112
+86 (current)133.3+21.3139.1+27.1
+
+V-Taper 12-Month Protocol · v2.0 · page 7
+Waist W (cm)S for r = 1.55Δ from 112S for r = 1.618Δ from 112
+82127.1+15.1132.7+20.7
+80124.0+12.0129.4+17.4
+78120.9+8.9126.2+14.2
+76117.8+5.8123.0+11.0
+Interpretation: even at an aggressive lean waist of 76 cm, 1.55 needs +5.8 cm of shoulder circumference and 1.618 
+needs +11.0 cm. At a more sustainable 78–80 cm waist, 1.55 needs +9–12 cm and 1.618 needs +14–17 cm.
+A3. Realistic 12-month projection RANGES (assumptions stated)
+Assumptions: starting body-fat ≈ 18–22% for the synthetic reference case (waist 86 cm at 175 cm/72 kg, untrained → MED confidence); adherence ≥ 
+90%; sleep 7–9 h; protein targets met; natural; measurements standardized (shoulders at widest delt, arms down; 
+waist at navel, relaxed exhale). Circumference↔muscle mapping is imprecise (LOW–MED).
+VariableStartM3 (recomp)M7 (lean bulk)M11 (bulk end)M12 (cut end)Confidence
+Body weight (kg)7271–7374–7676–7974–77MED
+Net FFM gain (kg, 
+cumulative)
+0+1.5–2.5+3–4.5+4.5–6.5+4–7MED
+Shoulder circ 
+(cm)
+112113–114115–117116–119115–118 central; 
+119–120 best
+LOW–MED
+Waist (cm)8683–8583–8583–8679–82 central; 
+76–78 best
+MED
+Body-fat (%)18–2216–1916–1916–1912–16MED
+Shoulder:waist 
+ratio
+1.301.33–1.371.35–1.411.35–1.431.40–1.49 
+central; ~1.54 
+best
+LOW–MED
+Resulting ratio range (month 12): central 1.40–1.49; upper-tail best case ≈ 1.54 (requires +8 cm shoulders and waist 
+76–78 simultaneously).
+Band note: the M7 weight range assumes the lower half of the C8 gain band (recomp carry-over); following the full 
+C8 adjustment rules typically lands M7 at the top of this range or ~1 kg above it.
+A4. Explicit feasibility verdict (non-negotiable honesty)
+•  1.618 in 12 months naturally: NOT physiologically achievable. It requires +11 to +17 cm of shoulder 
+circumference (A2) while the realistic year-1 gain is +3–6 cm central (+7–8 best). The gap is ~2–3× the achievable 
+growth. No natural beginner adds 11–17 cm of shoulder girth in one year. Verdict: unattainable at 12 months; 
+do not plan around it.
+•  1.55 in 12 months: upper-tail possibility, not a plan-on outcome. It needs the simultaneous best case of 
+shoulder growth (+7–8 cm) and an aggressive lean waist (≤76–77 cm; at 78 cm, +8 cm still yields only ~1.54). 
+Estimated likelihood ≈ 10–20% for an adherent beginner. Central expectation is 1.40–1.49.
+•  Closest reliably achievable range at 12 months: 1.42–1.50.
+•  Extended timeline (honest):
+•  1.55–1.60: realistic at ~18–30 months (year-2 shoulder gain +2–4 cm while holding waist ≤ 78–80).
+•  1.618: ~30–48+ months, and it may be genetically capped on a 30 cm-clavicle / 30 cm-hip rectangular frame — 
+it requires ≈ 126+ cm shoulders at a 78 cm waist (+14 cm), which many natural lifters never reach. State this 
+plainly: 1.618 is a direction, not a guaranteed destination.
+
+V-Taper 12-Month Protocol · v2.0 · page 8
+A5. Weekly set-budget math (fractional counting) + MEV/MAV/MRV justification
+Counting method (after Pelland): each exercise slot's sets are counted once for its primary mover; synergist/indirect 
+stimulus is counted at 0.5 ("fractional"). This avoids double-counting pressing overlap as full chest/delt/triceps 
+volume and keeps the budget honest and recoverable.
+Direct weekly sets by group/sub-head (slot-based):
+Group / sub-
+head
+M1–3M4–7M8–11M12Peak effective 
+(direct + 
+0.5×indirect)
+MEV / MAV / 
+MRV 
+(heuristic)
+Justification
+Lateral delt812109~12–136 / 12–20 / 22Tier 1 width 
+priority; at 
+MAV, 3×/wk
+Rear delt61088~12–14 
+(+rows/face-
+pull)
+4–6 / 10–18 / 
+20
+Tier 1; 
+isolation + row 
+overlap
+Anterior delt 
+(direct)
+2222~8–9 (+13 
+press×0.5)
+4–6 / 8–14 / 
+16
+Managed: 
+press overlap 
+counted, low 
+direct to avoid 
+junk volume
+Lats (vertical 
+pull)
+81098~13 (+6 
+row×0.5)
+8 / 14–20 / 22Tier 1 width; 
+pulldown/chin 
++ rows
+Upper chest6976~106–8 / 12–18 / 
+20
+Tier 1 shelf; 
+incline + Smith 
++ fly
+Mid chest3333~6–7 
+(+incline×0.5)
+(chest total 
+below)
+Full 
+hypertrophy
+Lower chest 
+(dip)
+2322~4–5—Full 
+hypertrophy
+Chest total11151211~15–16 (direct 
+15; no 
+meaningful 
+indirect chest 
+stimulus 
+beyond the 
+pressing that 
+already 
+constitutes the 
+direct count)
+8 / 12–18 / 20Upper MAV; 
+upper-chest 
+bias
+Upper traps 
+(shrug)
+2332~32–4 / 8–14 / 
+18
+Thickness
+Mid/lower 
+traps + 
+rhomboids 
+(face pull)
+2322~6 (+6 
+row×0.5)
+4–6 / 10–16 / 
+18
+Thickness + 
+posture
+Erectors (RDL)4554~5 (+bracing 
+iso)
+4–6 / 8–14 / 
+16
+Lumbar 
+protection; 
+hinge
+Biceps long 
+head (incline 
+curl)
+2333~12–14 biceps 
+total 
+(+pulls×0.5)
+6 / 12–18 / 20Stretch-
+position
+
+V-Taper 12-Month Protocol · v2.0 · page 9
+Group / sub-
+head
+M1–3M4–7M8–11M12Peak effective 
+(direct + 
+0.5×indirect)
+MEV / MAV / 
+MRV 
+(heuristic)
+Justification
+Biceps short 
+head (machine 
+curl)
+2322(included 
+above)
+—Full 
+hypertrophy
+Brachialis 
+(hammer + 
+reverse curl)
+3544~5 (+pulls)4–6 / 8–14 / 
+16
+Arm 
+width/thicknes
+s
+Triceps long 
+head 
+(overhead)
+4665~15 triceps 
+total 
+(+press×0.5)
+6 / 10–16 / 18Stretch-
+mediated 
+(Maeo)
+Triceps 
+lat/medial 
+(pushdown)
+2333(included 
+above)
+—All 3 heads
+Forearm 
+flexors (wrist 
+curl + hold)
+3444~4 (+grip on 
+pulls)
+2–4 / 8–14 / 
+16
+Grip/flexor
+Forearm 
+extensors (rev 
+wrist + rev 
+curl)
+3444~42–4 / 8–14 / 
+16
+Balance, elbow 
+health
+Rectus 
+abdominis
+4665~60–4 / 8–14 / 
+16
+Controlled 
+(front-back 
+thickness, not 
+width)
+Obliques + 
+TVA (isometric 
+ONLY)
+8999~9 iso—Anti-
+movement; 
+NO loaded 
+rotation
+Glutes (hip 
+thrust direct)
+2333~8 
+(+RDL/squat/p
+ress×0.5)
+4–6 / 8–16 / 
+16–20
+Capped; 
+posterior-
+chain/lumbar
+Quads (V-
+squat + ext + 
+press)
+71097~106 / 12–18 / 20Capped below 
+MAV (girth 
+control)
+Hamstrings 
+knee-flexion 
+(curls)
+4665~66 / 10–16 / 20Both functions 
+weekly
+Hamstrings 
+hip-extension 
+(RDL)
+4554~5(shared w/ 
+erectors/glute
+s)
+Both functions 
+weekly
+Gastrocnemius 
+(standing)
+4666~66 / 12–20 / 25Stubborn; 2–
+3×/wk
+Soleus 
+(seated)
+4666~66 / 12–20 / 25Stubborn; 2–
+3×/wk
+Arithmetic — total weekly sets (sum of all exercise slots, each set counted once):
+SessionM1–3M4–7M8–11M12
+Mon (Upper A)17242220
+Tue (Lower A)11171615
+
+V-Taper 12-Month Protocol · v2.0 · page 10
+SessionM1–3M4–7M8–11M12
+Wed (Upper B)18242120
+Thu (Lower B)14212117
+Fri (Upper C)17252118
+Sat (detail/armor)22272525
+Weekly total99138126115
+of which isometric core + 
+grip holds
+9111111
+Dynamic working sets90127115104
+Avg sets/session16.5232119
+Recoverability justification (natural beginner):
+•  No single muscle exceeds ~20 effective sets at peak (Pelland diminishing-returns zone); most Tier 2/3 sit 
+at/below MAV.
+•  Peak 27 sets/session (Sat M4–7; Fri 25) is the upper end of beginner MAV → flagged under the Recovery 
+Guardrail (C7) with an explicit trim ladder. M1–3 starts at 16.5 sets/session to respect connective-tissue lag.
+•  Indirect sets are fractional stimulus, so the effective per-muscle load is lower than the raw slot sum suggests.
+•  Volume is distributed across 6 days; absolute loads are low early; deloads every 4–6 wk and RIR autoregulation 
+keep cumulative fatigue inside recovery.
+•  Tier 3 (quads/glutes) deliberately capped below MAV to control lower-body girth on a long-leg frame and free 
+recovery for Tier 1 width work.
+A6. Torso / leg analysis (50 cm torso, ~100 cm legs)
+•  Visual: legs ≈ 57% of height; the short torso compresses the vertical distance over which a taper can be seen and 
+makes the waistline sit high. The taper must therefore be built horizontally (delt cap width + lat flare) rather 
+than relying on a long waist-to-shoulder run. Upper-chest "shelf" development lifts the visual shoulder line; a 
+tight waist maximizes contrast.
+•  Leverage / exercise selection: long femurs → greater forward lean and lumbar shear in barbell back squats. The 
+whitelist's 45° hack squat (#17), belt squat (#19), 45° leg press (#20) and selectorized seated leg press (#16) provide 
+controllable quad loading with less spinal shear — preferred over heavy barbell squatting. Long limbs → larger 
+ROM per rep → more mechanical work per set → counted toward fatigue (another reason lower-body volume is 
+capped).
+•  Hinge: long legs give the RDL a long moment arm; start light, prioritize the hip-hinge pattern, and let knee-
+flexion curls carry a share of hamstring volume to protect the lumbar spine.
+•  Compensation summary: maximize lateral-delt + lat width, build the upper-chest shelf, keep obliques slim 
+(isometric only), cap thigh/glute girth, and keep the waist lean — the frame's rectangular skeleton is overridden 
+by muscle distribution.
+A7. Beginner / recomp analysis
+•  Newbie-gains window (~6–12 mo): high training sensitivity; recomp (simultaneous muscle gain + fat loss) is 
+realistic early with high protein + resistance training + a mild deficit. M1–3 exploits this at ~maintenance 
+calories.
+•  Connective-tissue lag: tendon/ligament adaptation trails muscle by ~6–12 wk → M1–3 (B1) keeps compounds at 
+RIR 2 with controlled 2–3-s eccentrics at the foundation volume (113 sets/wk) before ramping.
+
+V-Taper 12-Month Protocol · v2.0 · page 11
+•  Motor learning: the exercise menu stays highly consistent across all 12 months so skill acquisition compounds; 
+only sets/reps/RIR/tempo/rest are periodized.
+•  Gradual volume progression: 113 → 144 → 144 → 102 sets/wk across phases (B1 foundation → B2/B3 full tier → 
+B4 minimum effective dose); intensity (load) rises as volume peaks then tapers.
+A8. Interference analysis (jump rope)
+•  Jump rope is impact/plyometric → running-type interference risk (Wilson 2012). Mitigation: low dose (≤ 45 
+min/wk in bulk phases), never pre-lift, ideally ≥ 6 h separated or placed after upper-body lifting (post-lift 
+ordering preserves the hypertrophy signaling priority), on upper-body days only (spares calves/Achilles before 
+lower days).
+•  Molecular AMPK–mTOR interference is a mechanistic rationale (LOW–MED for rope specifically); the practical, 
+evidence-backed levers are dose, modality and timing.
+•  LIVE (v5.0.2 pre-publish): the weekly rope-conditioning cycles were retired — rope lives in the daily warm-up
+only (C9 states the retirement); the retired cycles' dosing/surface/scaling guidance is history (version-chain zips).
+A9. Tier strategy — full coverage reconciled with waist/girth constraints
+•  Tier 1 (≥2×/wk, highest relative volume): lateral delt, rear delt, lats, upper chest → the width engine.
+•  Tier 2 (full hypertrophy, moderate volume): anterior delt (managed via press overlap), mid/lower chest, 
+traps/rhomboids/erectors, biceps (long+short)+brachialis, triceps (all 3 heads), forearms (flexors+extensors), 
+rectus abdominis (controlled).
+•  Tier 3 (capped, health-justified): glutes, quads, hamstrings, calves, obliques+TVA (isometric only). Capped to 
+protect joints/lumbar and control girth — never skipped.
+•  Waist safeguard: rectus abdominis gets controlled dynamic volume (adds front-back thickness, not lateral 
+width); obliques/TVA are trained only with isometric anti-movement bracing (planks, Pallof, vacuums, 
+compound bracing). No loaded rotation, no heavy side bends, no rotary-torso hypertrophy. No rotary-torso machine exists on the whitelist; anti-rotation is trained isometrically via the cable trainer (#4, Pallof).
+•  Result: every one of the 11 groups and every listed sub-component is trained in every mesocycle; aesthetics are 
+achieved by biasing volume/intensity/selection, never by omission.
+SECTION B — MUSCLE-GROUP COVERAGE AUDIT (MANDATORY)
+Weekly sets shown as M1–3 / M4–7 / M8–11 / M12 (direct slot sets; indirect overlap counted at 0.5 in A5). Every 
+group and sub-component appears in all four mesocycles.
+This table is byte-derived from planner.json — regenerate via scripts/reconcile_v502_prepub.py, never
+hand-edit. The v2.0 document's history numbers (99/138/126/115 and 116/131/119/104) are retained in
+A5/C11 as explicitly-labeled history.
+
+1 Shoulders — lateral, rear, anterior delts
+   Exercises: Cable lateral raise (Mon/Wed/Fri); reverse pec-fly (Mon/Fri) + face pull (Fri, rear overlap); cable front raise (Fri, + press overlap)
+   Weekly sets (direct): Lateral 8/11/11/6 · Rear 4/6/6/4 (+face-pull overlap 3/4.5/4.5/3) · Anterior 2/2/2/2
+   Freq/wk: Lat 3× · Rear 2× direct · Ant 1× + press overlap · Tier: T1 lat/rear · T2 ant
+   Waist/girth safeguard: Anterior managed via pressing overlap; no heavy direct front-delt junk volume
+
+2 Chest — upper, middle, lower
+   Exercises: Incline Smith press (Mon) + low-to-high cable fly (Fri) (upper); seated chest press machine (Wed, mid); assisted dip (Wed, lower)
+   Weekly sets (direct): Upper 6/8/8/4 · Mid 2/3/3/2 · Lower 2/2/2/2
+   Freq/wk: Upper 2× · Mid 1× · Lower 1× · Tier: T1 upper · T2 mid/lower
+   Waist/girth safeguard: Upper-chest “shelf” bias for the visual shoulder line
+
+3 Back — lats; upper/mid/lower traps + rhomboids; erectors
+   Exercises: Lat pulldown (Mon/Wed/Fri) + assisted chin-up (Wed, lats + brachialis overlap); chest-supported row (Mon/Wed, rows + lats/rear overlap); face pull (Fri) + DB shrug (Wed) (traps); barbell RDL (Thu) + light DB RDL (Sat) (erectors)
+   Weekly sets (direct): Lats 8/11/11/6 (+rows 4/6/6/4) · Traps 4/6/6/4 · Erectors 5/6/6/4
+   Freq/wk: Lats 3× · Traps 2× · Erectors 2× · Tier: T1 lats · T2 thickness
+   Waist/girth safeguard: Thickness built without loaded waist work
+
+4 Biceps — long head, short head, brachialis
+   Exercises: Incline DB curl 55° (Mon/Fri, long, stretched); seated bicep curl machine (Wed/Fri, short); DB hammer curl (Wed) + EZ reverse curl (Sat, brachialis/forearm overlap)
+   Weekly sets (direct): Long 4/6/6/4 · Short 4/5/5/4 · Brachialis 4/5/5/4
+   Freq/wk: 3× (long head Mon/Fri + short/brachialis Wed) · Tier: T2
+   Waist/girth safeguard: Stretch-position variation included
+
+5 Triceps — long, lateral, medial heads
+   Exercises: Overhead cable extension (Mon/Fri, long head, shoulder-flexed stretch); rope pushdown (Wed/Fri, lateral/medial)
+   Weekly sets (direct): Long 4/6/6/4 · Lat/med 4/5/5/4
+   Freq/wk: 3× · Tier: T2
+   Waist/girth safeguard: Overhead stretch-mediated (Maeo 2023); ≈2/3 of arm mass
+
+6 Forearms — flexors, extensors, grip
+   Exercises: DB wrist curl (Tue/Sat, flexors); DB reverse wrist curl (Thu) + EZ reverse curl (Sat, extensors); DB farmer hold (Sat, grip — yielding isometric) + loaded grip on pulls
+   Weekly sets (direct): Flexors 6/6/6/6 · Extensors 4/4/4/4 · Grip 2/2/2/2 (isometric)
+   Freq/wk: 2–3× · Tier: T2
+   Waist/girth safeguard: Flexor/extensor balance for elbow health
+
+7 Abs/Core — rectus abdominis; obliques + TVA
+   Exercises: Seated ab crunch machine (Thu/Sat, rectus); Pallof press + hold (Mon/Thu) + side plank (Sat) + stomach vacuum (Tue/Sat) + compound bracing (obliques/TVA — isometric)
+   Weekly sets (direct): Rectus 4/4/4/4 · Obliques 6/6/6/6 · TVA 4/4/4/4 (isometric)
+   Freq/wk: Rectus 2× · Obliques 3× · TVA 3× · Tier: T2 rectus · T3 obliques/TVA
+   Waist/girth safeguard: Obliques/TVA ISOMETRIC ONLY. No loaded rotation, no heavy side bends, no rotary-torso hypertrophy. Isometric work REQUIRED, not omitted
+
+8 Glutes
+   Exercises: 3D Smith hip thrust (Tue/Thu); hack-squat & leg-press overlap; RDL overlap
+   Weekly sets (direct): Direct 4/6/6/4 · Effective ~8/11.5/11.5/7
+   Freq/wk: 2× · Tier: T3 capped
+   Waist/girth safeguard: Capped for posterior-chain strength + lumbar protection
+
+9 Quads
+   Exercises: 45° hack squat (Tue) + leg extension (Tue) + 45° leg press (Thu)
+   Weekly sets (direct): 7/10/10/6
+   Freq/wk: 2× · Tier: T3 capped
+   Waist/girth safeguard: Capped below MAV; full ROM, controllable loads (girth control)
+
+10 Hamstrings — knee flexion AND hip extension
+   Exercises: Seated leg curl (Tue/Thu, knee flexion); barbell RDL (Thu) + light DB RDL (Sat, hip extension)
+   Weekly sets (direct): Knee flexion 5/6/6/4 · Hip extension 5/6/6/4
+   Freq/wk: 3× · Tier: T3 capped
+   Waist/girth safeguard: Both functions every week; protects knee + lumbar
+
+11 Calves — gastrocnemius AND soleus
+   Exercises: Smith standing calf raise (Tue/Sat, gastroc, knee-extended); seated calf raise machine (Thu/Sat, soleus, knee-flexed)
+   Weekly sets (direct): Gastroc 5/6/6/4 · Soleus 5/6/6/4
+   Freq/wk: 3× (both heads ≥2×) · Tier: T3
+   Waist/girth safeguard: Both knee angles (Kinoshita 2023); 2–3×/wk for a stubborn muscle
+
+
+11-point coverage checklist
+1.     Shoulders — all 3 heads present every phase (lateral/rear priority, anterior managed).  ✅
+2.     Chest — upper/mid/lower present every phase.  ✅
+3.     Back — lats + upper/mid/lower traps + rhomboids + erectors present every phase.  ✅
+4.     Biceps — long + short head + brachialis + stretch variation present every phase.  ✅
+5.     Triceps — all 3 heads (overhead long head + pushdown lat/med) present every phase.  ✅
+6.     Forearms — flexors + extensors + loaded grip holds present every phase.  ✅
+7.     Abs/Core — rectus (controlled dynamic) + obliques/TVA (isometric REQUIRED) present every phase.  ✅
+8.     Glutes — hip thrust + overlap present every phase (capped).  ✅
+9.     Quads — squat pattern + leg extension present every phase (capped).  ✅
+10.     Hamstrings — knee-flexion AND hip-extension present every phase.   ✅
+11.     Calves — gastrocnemius (standing) AND soleus (seated), 3×/wk, present every phase.   ✅
+"No empty slots" confirmation
+Explicitly verified present in every mesocycle (M1–3, M4–7, M8–11, M12): hamstrings (both knee-flexion and hip-
+extension functions), rear delts, triceps long head (overhead), brachialis (hammer/reverse curl), forearm flexors 
+AND extensors, soleus (seated calf raise), and TVA/obliques (isometric bracing). No group or sub-component listed 
+in Month 1–3 disappears by Month 8–11. Frequency floors met: every group ≥1×/wk; Tier 1 (lateral/rear delts, lats, 
+upper chest) ≥2×/wk; calves 3×/wk.
+
+V-Taper 12-Month Protocol · v2.0 · page 14
+SECTION C — PHASE 1: 12-MONTH PERIODIZED TRAINING PLAN
+C1. Split overview (fixed 6-day, Mon–Sat)
+DaySessionEmphasisApprox. duration
+MonUpper AWidth: upper chest, lats, 
+lateral/rear delt, triceps long 
+head, biceps long head
+60–85 min
+TueLower AQuad bias + hamstring knee-
+flexion + glutes + gastroc + forearm
+flexors + TVA
+50–70 min
+WedUpper BThickness + arms: mid/lower 
+chest, lats, traps, triceps 
+lat/med, brachialis
+60–85 min
+ThuLower BHinge/glute: RDL, hip thrust, 
+knee-flexion, quads, soleus + 
+anti-rotation core
+55–75 min
+FriUpper CV-taper specialization: upper 
+chest, lats, lateral/rear delt, 
+long head, short head
+60–85 min
+SatDetail / armorCalves (both heads), light 
+hamstring hinge (DB RDL), 
+brachialis/forearms, grip, 
+rectus + waist-safe isometric 
+holds (Pallof, side plank, 
+vacuum, farmer hold), 
+mobility — isolations reach 
+RIR 0–1 in B2/B3
+45–55 min
+SunRestFull recovery (optional easy 
+walk)
+—
+Methodology: the exercise menu below is held constant for all 12 months (progressive-overload tracking + motor 
+learning). Only sets, reps, RIR, tempo and rest are periodized across the four mesocycles. This is a light daily-
+undulating scheme (Grgic 2017: hypertrophy similar to linear; the driver is overload + volume).
+C2. Frequency audit (per week, all phases) — LIVE: generated from planner.json (regenerate via scripts/reconcile_v502_prepub.py, never hand-edit)
+The ✓ pattern is byte-derived from the planner's own DIRECT day slots (phase-invariant — asserted at
+generation time). “~” marks an overlap-only day (0.5-counted indirect exposure); the ×/wk column counts
+direct days; the floor column is the design floor (Tier 1 ≥2×, calves both heads ≥2×).
+
+GroupMon  Tue  Wed  Thu  Fri  Sat  ×/wkFloor
+Lateral delt✓         ✓         ✓         3≥2  ✅
+Rear delt✓         ~         ✓         2≥2  ✅
+Lats✓         ✓         ✓         3≥2  ✅
+Upper chest✓                   ✓         2≥2  ✅
+Anterior delt~         ~         ✓         1≥1  ✅
+Mid/lower chest          ✓                   1≥1  ✅
+Traps/rhomboids✓         ✓         ✓         3≥1  ✅
+Erectors               ✓         ✓    2≥1  ✅
+Biceps✓         ✓         ✓    ✓    4≥1  ✅
+Triceps✓         ✓         ✓         3≥1  ✅
+Forearms (flexors/extensors/grip)     ✓         ✓         ✓    3≥1  ✅
+Rectus abdominis               ✓         ✓    2≥1  ✅
+Obliques/TVA (isometric)✓    ✓         ✓         ✓    4≥1  ✅
+Glutes     ✓         ✓              2≥1  ✅
+Quads     ✓         ✓              2≥1  ✅
+Hamstrings (both functions)     ✓         ✓         ✓    3≥1  ✅
+Calves (gastroc + soleus)     ✓         ✓         ✓    32–3  ✅
+
+Overlap notes (unchanged design facts): anterior delt rides pressing overlap (Mon/Wed); rear delt takes row
+overlap on Wed; mid/lower chest and traps share the row-day slots; hamstrings train both functions 3×;
+calves 3× total with both heads ≥2×.
+C3. Master exercise menu (constant across all 12 months) — LIVE: generated from planner.json (v5.0.0 growth edition)
+Tempo notation: eccentric – bottom pause – concentric – top pause (seconds); X = deliberate strong
+concentric intent; the 1 s bottom pause is the stretched-position hold (long-length emphasis). Rest in
+seconds. Equipment numbers refer to the v2.1 whitelist. Every line below is a planner slot — dynamic
+straight sets plus the yielding isometric holds that carry the waist safeguard and grip; SUN is full rest.
+The menu is byte-derived from planner.json — regenerate via scripts/reconcile_v500_doc.py, never hand-edit.
+MON · Incline Smith press 30° (#24) — Upper chest · anterior delt
+MON · Lat pulldown (pronated, med-wide) (#11) — Lats (flare)
+MON · Chest-supported row (#14) — Mid-back · lats
+MON · Cable lateral raise (#4) — Lateral delt (V-width)
+MON · Reverse pec-fly (#7) — Rear delt
+MON · Rope overhead cable ext (#4) — Triceps long head (stretch)
+MON · Incline DB curl 55° (#26) — Biceps long head (stretch)
+MON · Pallof press + hold (#4) — Obliques (anti-rotation) — yielding isometric (waist safeguard / grip)
+TUE · 45° hack squat (#17) — Quads (deep)
+TUE · 3D Smith hip thrust (#12) — Glutes (direct)
+TUE · Seated leg curl (#1) — Hamstrings · knee flexion (long length)
+TUE · Leg extension (#1) — Quads · rectus femoris
+TUE · Smith standing calf raise (#24) — Gastrocnemius (knee-extended)
+TUE · DB wrist curl (#26) — Forearm flexors
+TUE · Stomach vacuum (bodyweight) — TVA (waist) — yielding isometric (waist safeguard / grip)
+WED · Seated chest press (machine) (#2) — Mid chest
+WED · Assisted chin-up (less assist) (#10) — Lats · brachialis
+WED · Chest-supported row (#14) — Mid-back thickness
+WED · Assisted dip (slight lean) (#10) — Lower chest
+WED · DB shrug (2-s hold) (#26) — Traps
+WED · Cable lateral raise (light) (#4) — Lateral delt (2nd exposure)
+WED · Rope pushdown (#4) — Triceps lateral/medial
+WED · Seated bicep curl machine (#21) — Biceps short head
+WED · DB hammer curl (#26) — Brachialis
+THU · Barbell RDL (#26 barbell in #18 half rack) — Hamstrings · hip extension + erectors
+THU · 45° leg press (#20) — Quads + glutes
+THU · Seated leg curl (#1) — Hamstrings · knee flexion (2nd)
+THU · 3D Smith hip thrust (#12) — Glutes (2nd exposure)
+THU · Seated calf raise (#23) — Soleus (knee-flexed)
+THU · Seated ab crunch (machine) (#22) — Rectus abdominis
+THU · DB reverse wrist curl (#26) — Forearm extensors
+THU · Pallof press + hold (#4) — Obliques (anti-rotation) — yielding isometric (waist safeguard / grip)
+FRI · Low-to-high cable fly (#4) — Upper chest (stretch)
+FRI · Lat pulldown (neutral/underhand) (#11) — Lats (3rd exposure)
+FRI · Cable lateral raise (#4) — Lateral delt (3rd exposure)
+FRI · Reverse pec-fly (#7) — Rear delt (2nd exposure)
+FRI · Cable face pull (#4) — Traps (2nd) · rear delt
+FRI · Overhead cable ext (single-arm) (#4) — Triceps long head (2nd)
+FRI · Rope pushdown (#4) — Triceps lateral/medial (2nd)
+FRI · Incline DB curl 55° (#26) — Biceps long head (2nd)
+FRI · Seated bicep curl machine (#21) — Biceps short head (2nd)
+FRI · Cable front raise (rope) (#4) — Anterior delt (direct)
+SAT · Smith standing calf raise (#24) — Gastrocnemius (2nd)
+SAT · Seated calf raise (#23) — Soleus (2nd)
+SAT · DB RDL (light) (#26) — Hamstrings hip-ext (2nd) · erectors
+SAT · EZ reverse curl (#26) — Brachialis · forearm extensors
+SAT · DB wrist curl (#26) — Forearm flexors (2nd)
+SAT · DB farmer hold (#26) — Grip · flexors (yielding) — yielding isometric (waist safeguard / grip)
+SAT · Seated ab crunch (machine) (#22) — Rectus abdominis (2nd)
+SAT · Side plank (bodyweight) — Obliques (yielding isometric) — yielding isometric (waist safeguard / grip)
+SAT · Stomach vacuum (bodyweight) — TVA (2nd) — yielding isometric (waist safeguard / grip)
+SAT · Mobility flow (—) — Hips, T-spine, ankles
+Equipment compliance: every exercise maps to the whitelist. No rotary-torso machine exists on the whitelist (waist safeguard); anti-rotation is trained isometrically via Pallof on the cable crossover (#4). The warm-up raiser is jump rope or a brisk walk (the rowing machine is off-list).
+
+C4. Per-mesocycle prescriptions (EVERY group in EVERY phase) — LIVE: generated from planner.json (v5.0.0 growth edition)
+The training planner is the v5.0.0 evidence-derived GROWTH method — the ONE method (findings matrix:
+report v18). Regenerating C3/C4 from planner.json reproduces these tables byte-for-byte.
+Phase map: B1 Growth Foundation (M1–3, weeks 1–13) · B2 Accumulation (M4–7, weeks 14–30) · B3 Intensification (M8–11, weeks 31–48) · B4 Reveal (M12, weeks 49–52). Live weekly working-set totals: 113 / 144 / 144 / 102.
+Deload weeks are listed in C5 and use the same menu at reduced load/volume. Field order per line: exercise —
+sets×reps · RIR · tempo · rest (seconds). The v2.0 document's own prescription tables and its A5 arithmetic
+(99/138/126/115), and the retired v4.5–v4.10 neural edition (116/131/119/104), are retained above as history;
+the tables below are the live growth prescriptions.
+
+M1–3 · B1 GROWTH FOUNDATION — weeks 1–13 · weekly working sets 113 (MON 19 · TUE 17 · WED 18 · THU 18 · FRI 23 · SAT 18)
+Phase goal: groove technique and build the work capacity inside the high-efficiency volume tier (Pelland 2026: the 5–10 fractional-sets band). Compounds 6–10 reps @ RIR 2 — pick every load by RIR, never test a max. Every set full ROM with a 1 s hold in the stretched position.
+Rest 2–2.5 min on compounds, 60–90 s on isolations; effort ramps later. Imaging-grade growth starts within 2–4 weeks (Illera-Domínguez 2018) — the tape reads it months later (its error floor is ~3% girth).
+DELOAD WEEKS THIS BLOCK: 4, 8, 12 · week 13 = transition / re-test
+MON 1 · Incline Smith press 30° — 3×6–10 · RIR 2 · 2-1-X-0 · rest 150
+MON 2 · Lat pulldown (pronated, med-wide) — 3×6–10 · RIR 2 · 2-1-X-1 · rest 120
+MON 3 · Chest-supported row — 2×8–10 · RIR 2 · 3-1-1-0 · rest 120
+MON 4 · Cable lateral raise — 3×10–15 · RIR 1–2 · 3-1-X-0 · rest 75
+MON 5 · Reverse pec-fly — 2×12–15 · RIR 1–2 · 3-1-1-0 · rest 75
+MON 6 · Rope overhead cable ext — 2×8–12 · RIR 1–2 · 3-1-X-0 · rest 75
+MON 7 · Incline DB curl 55° — 2×8–12 · RIR 1–2 · 3-1-X-0 · rest 75
+MON 8 · Pallof press + hold — 2×40 s/side · RIR — · isometric · rest 60
+TUE 1 · 45° hack squat — 3×6–10 · RIR 2 · 2-1-X-0 · rest 150
+TUE 2 · 3D Smith hip thrust — 2×8–10 · RIR 2 · 2-1-X-0 · rest 120
+TUE 3 · Seated leg curl — 3×8–12 · RIR 1–2 · 3-1-X-0 · rest 90
+TUE 4 · Leg extension — 2×10–12 · RIR 1–2 · 3-1-1-0 · rest 90
+TUE 5 · Smith standing calf raise — 3×8–12 · RIR 1–2 · 2-2-1-1 · rest 90
+TUE 6 · DB wrist curl — 2×12–15 · RIR 1–2 · 3-1-1-0 · rest 60
+TUE 7 · Stomach vacuum — 2×20 s · RIR — · isometric · rest 60
+WED 1 · Seated chest press (machine) — 2×8–10 · RIR 2 · 2-1-X-0 · rest 120
+WED 2 · Assisted chin-up (less assist) — 2×6–10 · RIR 2 · 2-1-X-1 · rest 120
+WED 3 · Chest-supported row — 2×8–10 · RIR 2 · 3-1-1-0 · rest 120
+WED 4 · Assisted dip (slight lean) — 2×6–10 · RIR 2 · 2-1-X-0 · rest 120
+WED 5 · DB shrug (2-s hold) — 2×8–12 · RIR 1 · 2-2-1-0 · rest 90
+WED 6 · Cable lateral raise (light) — 2×12–15 · RIR 1–2 · 3-1-X-0 · rest 60
+WED 7 · Rope pushdown — 2×8–12 · RIR 1–2 · 3-1-1-0 · rest 75
+WED 8 · Seated bicep curl machine — 2×8–12 · RIR 1–2 · 3-1-1-0 · rest 75
+WED 9 · DB hammer curl — 2×10–12 · RIR 1–2 · 3-1-1-0 · rest 75
+THU 1 · Barbell RDL — 3×6–10 · RIR 2 · 3-1-X-0 · rest 150
+THU 2 · 45° leg press — 2×6–10 · RIR 2 · 2-1-X-0 · rest 150
+THU 3 · Seated leg curl — 2×8–12 · RIR 1–2 · 3-1-X-0 · rest 90
+THU 4 · 3D Smith hip thrust — 2×8–10 · RIR 2 · 2-1-X-0 · rest 120
+THU 5 · Seated calf raise — 3×10–15 · RIR 1–2 · 2-2-1-1 · rest 90
+THU 6 · Seated ab crunch (machine) — 2×10–12 · RIR 1–2 · 3-1-1-0 · rest 60
+THU 7 · DB reverse wrist curl — 2×12–15 · RIR 1–2 · 3-1-1-0 · rest 60
+THU 8 · Pallof press + hold — 2×40 s/side · RIR — · isometric · rest 60
+FRI 1 · Low-to-high cable fly — 3×10–12 · RIR 1–2 · 3-1-X-0 · rest 75
+FRI 2 · Lat pulldown (neutral/underhand) — 3×8–12 · RIR 2 · 2-1-X-1 · rest 120
+FRI 3 · Cable lateral raise — 3×10–15 · RIR 1–2 · 3-1-X-0 · rest 75
+FRI 4 · Reverse pec-fly — 2×12–15 · RIR 1–2 · 3-1-1-0 · rest 60
+FRI 5 · Cable face pull — 2×12–15 · RIR 1–2 · 3-1-1-0 · rest 60
+FRI 6 · Overhead cable ext (single-arm) — 2×8–12 · RIR 1–2 · 3-1-X-0 · rest 75
+FRI 7 · Rope pushdown — 2×8–12 · RIR 1–2 · 3-1-1-0 · rest 75
+FRI 8 · Incline DB curl 55° — 2×8–12 · RIR 1–2 · 3-1-X-0 · rest 75
+FRI 9 · Seated bicep curl machine — 2×10–12 · RIR 1–2 · 3-1-1-0 · rest 75
+FRI 10 · Cable front raise (rope) — 2×10–12 · RIR 1–2 · 3-1-1-0 · rest 60
+SAT 1 · Smith standing calf raise — 2×10–12 · RIR 1–2 · 2-2-1-1 · rest 90
+SAT 2 · Seated calf raise — 2×12–15 · RIR 1–2 · 2-2-1-1 · rest 90
+SAT 3 · DB RDL (light) — 2×10–12 · RIR 1–2 · 3-1-1-0 · rest 90
+SAT 4 · EZ reverse curl — 2×10–12 · RIR 1–2 · 3-1-1-0 · rest 60
+SAT 5 · DB wrist curl — 2×12–15 · RIR 1–2 · 3-1-1-0 · rest 60
+SAT 6 · DB farmer hold — 2×45 s · RIR — · isometric · rest 60
+SAT 7 · Seated ab crunch (machine) — 2×10–12 · RIR 1–2 · 3-1-1-0 · rest 60
+SAT 8 · Side plank — 2×40 s/side · RIR — · isometric · rest 60
+SAT 9 · Stomach vacuum — 2×20 s · RIR — · isometric · rest 60
+SAT 10 · Mobility flow — 10 min · RIR — · — · rest —
+
+M4–7 · B2 ACCUMULATION — weeks 14–30 · weekly working sets 144 (MON 26 · TUE 22 · WED 26 · THU 22 · FRI 30 · SAT 18)
+Accumulation: every sub-component sits in its full weekly tier — lateral delts and lats at 11 direct sets across 3 exposures, each remaining sub-component at 4–6+ — all inside the 5–10 efficiency band (Pelland 2026). Compounds RIR 1–2, isolations RIR 0–1: closer to failure grows more (Robinson 2024), but failure itself is not required (Wu 2026).
+Load progresses by double progression only. Deload weeks 19/25/30 halve sets at RIR ≥ 4 — they cost no measurable growth (Coleman 2024; Pancar 2026) and buy recovery headroom.
+DELOAD WEEKS THIS BLOCK: 19, 25, 30 · week 30 ends the block
+MON 1 · Incline Smith press 30° — 4×6–10 · RIR 1–2 · 2-1-X-0 · rest 150
+MON 2 · Lat pulldown (pronated, med-wide) — 4×6–10 · RIR 1–2 · 2-1-X-1 · rest 120
+MON 3 · Chest-supported row — 3×8–10 · RIR 1–2 · 3-1-1-0 · rest 120
+MON 4 · Cable lateral raise — 4×10–15 · RIR 0–1 · 3-1-X-0 · rest 75
+MON 5 · Reverse pec-fly — 3×12–15 · RIR 0–1 · 3-1-1-0 · rest 75
+MON 6 · Rope overhead cable ext — 3×8–12 · RIR 0–1 · 3-1-X-0 · rest 75
+MON 7 · Incline DB curl 55° — 3×8–12 · RIR 0–1 · 3-1-X-0 · rest 75
+MON 8 · Pallof press + hold — 2×40 s/side · RIR — · isometric · rest 60
+TUE 1 · 45° hack squat — 4×6–10 · RIR 1–2 · 2-1-X-0 · rest 150
+TUE 2 · 3D Smith hip thrust — 3×8–10 · RIR 1 · 2-1-X-0 · rest 120
+TUE 3 · Seated leg curl — 4×8–12 · RIR 0–1 · 3-1-X-0 · rest 90
+TUE 4 · Leg extension — 3×10–12 · RIR 0–1 · 3-1-1-0 · rest 90
+TUE 5 · Smith standing calf raise — 4×8–12 · RIR 0–1 · 2-2-1-1 · rest 90
+TUE 6 · DB wrist curl — 2×12–15 · RIR 0–1 · 3-1-1-0 · rest 60
+TUE 7 · Stomach vacuum — 2×20 s · RIR — · isometric · rest 60
+WED 1 · Seated chest press (machine) — 3×8–10 · RIR 1–2 · 2-1-X-0 · rest 120
+WED 2 · Assisted chin-up (less assist) — 3×6–10 · RIR 1–2 · 2-1-X-1 · rest 120
+WED 3 · Chest-supported row — 3×8–10 · RIR 1–2 · 3-1-1-0 · rest 120
+WED 4 · Assisted dip (slight lean) — 2×6–10 · RIR 1–2 · 2-1-X-0 · rest 120
+WED 5 · DB shrug (2-s hold) — 3×8–12 · RIR 1 · 2-2-1-0 · rest 90
+WED 6 · Cable lateral raise (light) — 3×12–15 · RIR 0–1 · 3-1-X-0 · rest 60
+WED 7 · Rope pushdown — 3×8–12 · RIR 0–1 · 3-1-1-0 · rest 75
+WED 8 · Seated bicep curl machine — 3×8–12 · RIR 0–1 · 3-1-1-0 · rest 75
+WED 9 · DB hammer curl — 3×10–12 · RIR 0–1 · 3-1-1-0 · rest 75
+THU 1 · Barbell RDL — 4×6–10 · RIR 1–2 · 3-1-X-0 · rest 150
+THU 2 · 45° leg press — 3×6–10 · RIR 1–2 · 2-1-X-0 · rest 150
+THU 3 · Seated leg curl — 2×8–12 · RIR 0–1 · 3-1-X-0 · rest 90
+THU 4 · 3D Smith hip thrust — 3×8–10 · RIR 1 · 2-1-X-0 · rest 120
+THU 5 · Seated calf raise — 4×10–15 · RIR 0–1 · 2-2-1-1 · rest 90
+THU 6 · Seated ab crunch (machine) — 2×10–12 · RIR 0–1 · 3-1-1-0 · rest 60
+THU 7 · DB reverse wrist curl — 2×12–15 · RIR 0–1 · 3-1-1-0 · rest 60
+THU 8 · Pallof press + hold — 2×40 s/side · RIR — · isometric · rest 60
+FRI 1 · Low-to-high cable fly — 4×10–12 · RIR 0–1 · 3-1-X-0 · rest 75
+FRI 2 · Lat pulldown (neutral/underhand) — 4×8–12 · RIR 1–2 · 2-1-X-1 · rest 120
+FRI 3 · Cable lateral raise — 4×10–15 · RIR 0–1 · 3-1-X-0 · rest 75
+FRI 4 · Reverse pec-fly — 3×12–15 · RIR 0–1 · 3-1-1-0 · rest 60
+FRI 5 · Cable face pull — 3×12–15 · RIR 0–1 · 3-1-1-0 · rest 60
+FRI 6 · Overhead cable ext (single-arm) — 3×8–12 · RIR 0–1 · 3-1-X-0 · rest 75
+FRI 7 · Rope pushdown — 2×8–12 · RIR 0–1 · 3-1-1-0 · rest 75
+FRI 8 · Incline DB curl 55° — 3×8–12 · RIR 0–1 · 3-1-X-0 · rest 75
+FRI 9 · Seated bicep curl machine — 2×10–12 · RIR 0–1 · 3-1-1-0 · rest 75
+FRI 10 · Cable front raise (rope) — 2×10–12 · RIR 0–1 · 3-1-1-0 · rest 60
+SAT 1 · Smith standing calf raise — 2×10–12 · RIR 0–1 · 2-2-1-1 · rest 90
+SAT 2 · Seated calf raise — 2×12–15 · RIR 0–1 · 2-2-1-1 · rest 90
+SAT 3 · DB RDL (light) — 2×10–12 · RIR 1–2 · 3-1-1-0 · rest 90
+SAT 4 · EZ reverse curl — 2×10–12 · RIR 0–1 · 3-1-1-0 · rest 60
+SAT 5 · DB wrist curl — 2×12–15 · RIR 0–1 · 3-1-1-0 · rest 60
+SAT 6 · DB farmer hold — 2×45 s · RIR — · isometric · rest 60
+SAT 7 · Seated ab crunch (machine) — 2×10–12 · RIR 0–1 · 3-1-1-0 · rest 60
+SAT 8 · Side plank — 2×40 s/side · RIR — · isometric · rest 60
+SAT 9 · Stomach vacuum — 2×20 s · RIR — · isometric · rest 60
+SAT 10 · Mobility flow — 10 min · RIR — · — · rest —
+
+M8–11 · B3 INTENSIFICATION — weeks 31–48 · weekly working sets 144 (MON 26 · TUE 22 · WED 26 · THU 22 · FRI 30 · SAT 18)
+Intensification: the same volume, tighter proximity — compounds RIR 1, isolations RIR 0–1. The near-failure end of the curve is where growth-per-set is steepest (Robinson 2024); volume does not rise — stimulus-per-set does.
+Deload weeks 36/42/48. By now imaging-grade change is well above its error floor; the tape still reads in months — measure monthly, not weekly (the scheduler enforces this).
+DELOAD WEEKS THIS BLOCK: 36, 42, 48
+MON 1 · Incline Smith press 30° — 4×6–10 · RIR 1 · 2-1-X-0 · rest 150
+MON 2 · Lat pulldown (pronated, med-wide) — 4×6–10 · RIR 1 · 2-1-X-1 · rest 120
+MON 3 · Chest-supported row — 3×8–10 · RIR 1 · 3-1-1-0 · rest 120
+MON 4 · Cable lateral raise — 4×10–15 · RIR 0–1 · 3-1-X-0 · rest 75
+MON 5 · Reverse pec-fly — 3×12–15 · RIR 0–1 · 3-1-1-0 · rest 75
+MON 6 · Rope overhead cable ext — 3×8–12 · RIR 0–1 · 3-1-X-0 · rest 75
+MON 7 · Incline DB curl 55° — 3×8–12 · RIR 0–1 · 3-1-X-0 · rest 75
+MON 8 · Pallof press + hold — 2×40 s/side · RIR — · isometric · rest 60
+TUE 1 · 45° hack squat — 4×6–10 · RIR 1 · 2-1-X-0 · rest 150
+TUE 2 · 3D Smith hip thrust — 3×8–10 · RIR 1 · 2-1-X-0 · rest 120
+TUE 3 · Seated leg curl — 4×8–12 · RIR 0–1 · 3-1-X-0 · rest 90
+TUE 4 · Leg extension — 3×10–12 · RIR 0–1 · 3-1-1-0 · rest 90
+TUE 5 · Smith standing calf raise — 4×8–12 · RIR 0–1 · 2-2-1-1 · rest 90
+TUE 6 · DB wrist curl — 2×12–15 · RIR 0–1 · 3-1-1-0 · rest 60
+TUE 7 · Stomach vacuum — 2×20 s · RIR — · isometric · rest 60
+WED 1 · Seated chest press (machine) — 3×8–10 · RIR 1 · 2-1-X-0 · rest 120
+WED 2 · Assisted chin-up (less assist) — 3×6–10 · RIR 1 · 2-1-X-1 · rest 120
+WED 3 · Chest-supported row — 3×8–10 · RIR 1 · 3-1-1-0 · rest 120
+WED 4 · Assisted dip (slight lean) — 2×6–10 · RIR 1 · 2-1-X-0 · rest 120
+WED 5 · DB shrug (2-s hold) — 3×8–12 · RIR 1 · 2-2-1-0 · rest 90
+WED 6 · Cable lateral raise (light) — 3×12–15 · RIR 0–1 · 3-1-X-0 · rest 60
+WED 7 · Rope pushdown — 3×8–12 · RIR 0–1 · 3-1-1-0 · rest 75
+WED 8 · Seated bicep curl machine — 3×8–12 · RIR 0–1 · 3-1-1-0 · rest 75
+WED 9 · DB hammer curl — 3×10–12 · RIR 0–1 · 3-1-1-0 · rest 75
+THU 1 · Barbell RDL — 4×6–10 · RIR 1 · 3-1-X-0 · rest 150
+THU 2 · 45° leg press — 3×6–10 · RIR 1 · 2-1-X-0 · rest 150
+THU 3 · Seated leg curl — 2×8–12 · RIR 0–1 · 3-1-X-0 · rest 90
+THU 4 · 3D Smith hip thrust — 3×8–10 · RIR 1 · 2-1-X-0 · rest 120
+THU 5 · Seated calf raise — 4×10–15 · RIR 0–1 · 2-2-1-1 · rest 90
+THU 6 · Seated ab crunch (machine) — 2×10–12 · RIR 0–1 · 3-1-1-0 · rest 60
+THU 7 · DB reverse wrist curl — 2×12–15 · RIR 0–1 · 3-1-1-0 · rest 60
+THU 8 · Pallof press + hold — 2×40 s/side · RIR — · isometric · rest 60
+FRI 1 · Low-to-high cable fly — 4×10–12 · RIR 0–1 · 3-1-X-0 · rest 75
+FRI 2 · Lat pulldown (neutral/underhand) — 4×8–12 · RIR 1 · 2-1-X-1 · rest 120
+FRI 3 · Cable lateral raise — 4×10–15 · RIR 0–1 · 3-1-X-0 · rest 75
+FRI 4 · Reverse pec-fly — 3×12–15 · RIR 0–1 · 3-1-1-0 · rest 60
+FRI 5 · Cable face pull — 3×12–15 · RIR 0–1 · 3-1-1-0 · rest 60
+FRI 6 · Overhead cable ext (single-arm) — 3×8–12 · RIR 0–1 · 3-1-X-0 · rest 75
+FRI 7 · Rope pushdown — 2×8–12 · RIR 0–1 · 3-1-1-0 · rest 75
+FRI 8 · Incline DB curl 55° — 3×8–12 · RIR 0–1 · 3-1-X-0 · rest 75
+FRI 9 · Seated bicep curl machine — 2×10–12 · RIR 0–1 · 3-1-1-0 · rest 75
+FRI 10 · Cable front raise (rope) — 2×10–12 · RIR 0–1 · 3-1-1-0 · rest 60
+SAT 1 · Smith standing calf raise — 2×10–12 · RIR 0–1 · 2-2-1-1 · rest 90
+SAT 2 · Seated calf raise — 2×12–15 · RIR 0–1 · 2-2-1-1 · rest 90
+SAT 3 · DB RDL (light) — 2×10–12 · RIR 1 · 3-1-1-0 · rest 90
+SAT 4 · EZ reverse curl — 2×10–12 · RIR 0–1 · 3-1-1-0 · rest 60
+SAT 5 · DB wrist curl — 2×12–15 · RIR 0–1 · 3-1-1-0 · rest 60
+SAT 6 · DB farmer hold — 2×45 s · RIR — · isometric · rest 60
+SAT 7 · Seated ab crunch (machine) — 2×10–12 · RIR 0–1 · 3-1-1-0 · rest 60
+SAT 8 · Side plank — 2×40 s/side · RIR — · isometric · rest 60
+SAT 9 · Stomach vacuum — 2×20 s · RIR — · isometric · rest 60
+SAT 10 · Mobility flow — 10 min · RIR — · — · rest —
+
+M12 · B4 REVEAL — weeks 49–52 · weekly working sets 102 (MON 16 · TUE 14 · WED 18 · THU 16 · FRI 20 · SAT 18)
+Reveal: volume drops to the minimum effective dose (~4 weekly sets per sub-component — Pelland 2026's minimum effective tier) while the rate-sized deficit reveals the taper. The muscle-sparing stimulus in a deficit comes from effort and load, not volume.
+Keep loads and RIR honest through the deficit; week 52 is a taper/re-test week. The season then repeats with re-baselined fuel — the same method, year after year.
+WEEK 52 = taper / re-test — sets already reduced, loads honest
+MON 1 · Incline Smith press 30° — 2×6–10 · RIR 2 · 2-1-X-0 · rest 150
+MON 2 · Lat pulldown (pronated, med-wide) — 2×6–10 · RIR 2 · 2-1-X-1 · rest 120
+MON 3 · Chest-supported row — 2×8–10 · RIR 2 · 3-1-1-0 · rest 120
+MON 4 · Cable lateral raise — 2×10–15 · RIR 1 · 3-1-X-0 · rest 75
+MON 5 · Reverse pec-fly — 2×12–15 · RIR 1 · 3-1-1-0 · rest 75
+MON 6 · Rope overhead cable ext — 2×8–12 · RIR 1 · 3-1-X-0 · rest 75
+MON 7 · Incline DB curl 55° — 2×8–12 · RIR 1 · 3-1-X-0 · rest 75
+MON 8 · Pallof press + hold — 2×40 s/side · RIR — · isometric · rest 60
+TUE 1 · 45° hack squat — 2×6–10 · RIR 2 · 2-1-X-0 · rest 150
+TUE 2 · 3D Smith hip thrust — 2×8–10 · RIR 2 · 2-1-X-0 · rest 120
+TUE 3 · Seated leg curl — 2×8–12 · RIR 1 · 3-1-X-0 · rest 90
+TUE 4 · Leg extension — 2×10–12 · RIR 1 · 3-1-1-0 · rest 90
+TUE 5 · Smith standing calf raise — 2×8–12 · RIR 1 · 2-2-1-1 · rest 90
+TUE 6 · DB wrist curl — 2×12–15 · RIR 1 · 3-1-1-0 · rest 60
+TUE 7 · Stomach vacuum — 2×20 s · RIR — · isometric · rest 60
+WED 1 · Seated chest press (machine) — 2×8–10 · RIR 2 · 2-1-X-0 · rest 120
+WED 2 · Assisted chin-up (less assist) — 2×6–10 · RIR 2 · 2-1-X-1 · rest 120
+WED 3 · Chest-supported row — 2×8–10 · RIR 2 · 3-1-1-0 · rest 120
+WED 4 · Assisted dip (slight lean) — 2×6–10 · RIR 2 · 2-1-X-0 · rest 120
+WED 5 · DB shrug (2-s hold) — 2×8–12 · RIR 1 · 2-2-1-0 · rest 90
+WED 6 · Cable lateral raise (light) — 2×12–15 · RIR 1 · 3-1-X-0 · rest 60
+WED 7 · Rope pushdown — 2×8–12 · RIR 1 · 3-1-1-0 · rest 75
+WED 8 · Seated bicep curl machine — 2×8–12 · RIR 1 · 3-1-1-0 · rest 75
+WED 9 · DB hammer curl — 2×10–12 · RIR 1 · 3-1-1-0 · rest 75
+THU 1 · Barbell RDL — 2×6–10 · RIR 2 · 3-1-X-0 · rest 150
+THU 2 · 45° leg press — 2×6–10 · RIR 2 · 2-1-X-0 · rest 150
+THU 3 · Seated leg curl — 2×8–12 · RIR 1 · 3-1-X-0 · rest 90
+THU 4 · 3D Smith hip thrust — 2×8–10 · RIR 2 · 2-1-X-0 · rest 120
+THU 5 · Seated calf raise — 2×10–15 · RIR 1 · 2-2-1-1 · rest 90
+THU 6 · Seated ab crunch (machine) — 2×10–12 · RIR 1 · 3-1-1-0 · rest 60
+THU 7 · DB reverse wrist curl — 2×12–15 · RIR 1 · 3-1-1-0 · rest 60
+THU 8 · Pallof press + hold — 2×40 s/side · RIR — · isometric · rest 60
+FRI 1 · Low-to-high cable fly — 2×10–12 · RIR 1 · 3-1-X-0 · rest 75
+FRI 2 · Lat pulldown (neutral/underhand) — 2×8–12 · RIR 2 · 2-1-X-1 · rest 120
+FRI 3 · Cable lateral raise — 2×10–15 · RIR 1 · 3-1-X-0 · rest 75
+FRI 4 · Reverse pec-fly — 2×12–15 · RIR 1 · 3-1-1-0 · rest 60
+FRI 5 · Cable face pull — 2×12–15 · RIR 1 · 3-1-1-0 · rest 60
+FRI 6 · Overhead cable ext (single-arm) — 2×8–12 · RIR 1 · 3-1-X-0 · rest 75
+FRI 7 · Rope pushdown — 2×8–12 · RIR 1 · 3-1-1-0 · rest 75
+FRI 8 · Incline DB curl 55° — 2×8–12 · RIR 1 · 3-1-X-0 · rest 75
+FRI 9 · Seated bicep curl machine — 2×10–12 · RIR 1 · 3-1-1-0 · rest 75
+FRI 10 · Cable front raise (rope) — 2×10–12 · RIR 1 · 3-1-1-0 · rest 60
+SAT 1 · Smith standing calf raise — 2×10–12 · RIR 1 · 2-2-1-1 · rest 90
+SAT 2 · Seated calf raise — 2×12–15 · RIR 1 · 2-2-1-1 · rest 90
+SAT 3 · DB RDL (light) — 2×10–12 · RIR 2 · 3-1-1-0 · rest 90
+SAT 4 · EZ reverse curl — 2×10–12 · RIR 1 · 3-1-1-0 · rest 60
+SAT 5 · DB wrist curl — 2×12–15 · RIR 1 · 3-1-1-0 · rest 60
+SAT 6 · DB farmer hold — 2×45 s · RIR — · isometric · rest 60
+SAT 7 · Seated ab crunch (machine) — 2×10–12 · RIR 1 · 3-1-1-0 · rest 60
+SAT 8 · Side plank — 2×40 s/side · RIR — · isometric · rest 60
+SAT 9 · Stomach vacuum — 2×20 s · RIR — · isometric · rest 60
+SAT 10 · Mobility flow — 10 min · RIR — · — · rest —
+
+C5. Deloads (MANDATORY)
+Cadence: every 4–6 weeks.
+•  M1–3 (wks 1–13): deload weeks 4, 8, 12 (every 4th — connective-tissue protection). Week 13 = transition/re-
+test.
+•  M4–7 (wks 14–30): deload weeks 19, 25, 30 (~every 5–6 wk). Note: weeks 13–18 are a 6-week loading block (wk 
+13 transition is light); if recovery markers degrade, insert an early deload per C7 step 4.
+•  M8–11 (wks 31–48): deload weeks 36, 42, 48 (every 6 wk).
+•  M12 (wks 49–52): no full deload; week 52 = taper + measurement/test.
+Exact deload reduction (1 week): keep every exercise and every frequency (coverage persists even on deload); sets 
+× 0.5 (round down, minimum 1); load −10–15% (or keep load and halve reps); RIR ≥ 4, no failure; controlled tempo; 
+full rest; core isometric holds at ~50% duration; jump rope halved. Do not skip muscle groups on deload.
+C6. Autoregulation (MANDATORY)
+•  RIR-based load progression / double progression: when all sets hit the top of the rep range at target RIR for 2 
+consecutive sessions, add +2.5–5% load (dumbbells +1–2 kg; machines +1 plate). Otherwise add reps within the 
+range first.
+•  RIR calibration: beginners overestimate effort. Once per mesocycle, take the last set of a safe isolation (lateral 
+raise, pushdown, curl, calf) to technical failure (RIR 0–1) to calibrate the gauge. Compounds never to failure.
+
+V-Taper 12-Month Protocol · v2.0 · page 22
+•  Plateau protocol (stalled ≥ 2–3 weeks): with sleep/nutrition in order → (1) 1-week micro-deload of that muscle 
+(−50% sets); (2) swap a whitelist variation (pulldown grip, hack squat #17 → belt squat #19, chest press #2 → iso-lateral #13; pain: Smith incline → DB press, machine crunch → decline bench, RDL → hyperextension bench, 3D Smith hip thrust → barbell hip thrust); 
+(3) if systemic fatigue is high, −2 weekly sets for that muscle. Then re-test.
+•  Pain / stop rules: sharp, joint or nerve pain → stop the set, swap to a pain-free whitelist variation; persists > 1 
+week → see a clinician. Muscular burn is acceptable. DOMS > 72 h or performance down > 10% → −1–2 sets for 
+that muscle next week.
+•  Readiness adjustment: sleep < 6 h, resting HR +7–10 bpm, or low motivation ≥ 2 days → keep all exercises but 
+−1 set each, +1 RIR, skip rope that day.
+C7. Recovery guardrail (6-day split is fixed)
+Peak B2 (M4–7) is 30 sets/session (FRI 30; MON 26); the phase averages are 18.8 / 24.0 / 24.0 / 17.0 (B1 / B2 / B3 / B4) — the Friday specialization session is the upper end of 
+beginner MAV — flagged. If recovery markers degrade (performance down 2 sessions running, DOMS > 72 h, sleep 
+disturbance, joint aches), apply this trim ladder within the fixed structure:
+1.  −2 sets from Tier 3 (quads/glutes/calves) first.
+2.  −2 sets from Tier 2 (arms/forearms/abs).
+3.  Reduce Tier-1 isolations by 1–2 sets but never below floors: lateral ≥ 6, rear ≥ 4, lats ≥ 6, upper chest ≥ 4 weekly 
+sets; frequency never below 2× for Tier 1.
+4.  Still degraded → insert an early deload week.
+Saturday runs the detail & safeguard session — calves, light hamstring hinge, brachialis/forearms, grip, rectus and 
+the waist-safeguard yielding holds; its isolations reach RIR 0–1 in B2/B3 (the holds stay yielding). Volume/
+intensity are reduced within the 6-day structure; the structure itself is not changed.
+C8. Measurement checkpoints + decision rules
+•  Daily: morning body weight (post-void) → 7-day rolling average.
+•  Monthly (same day/conditions): waist (navel, relaxed exhale); shoulders (widest delt, arms down); chest (nipple 
+line); arm relaxed + flexed; thigh (midpoint). Photos front/side/back, same lighting/time.
+•  Every session: log load × reps × RIR.
+DECISION RULES — LIVE (the engine's own calibration; the retired v2.0 fixed-kcal phase steps,
+the waist-triggered cut fix and the scheduled M12 cut are retired as LIVE content — the v2.0
+history is preserved in A3/A5). The direction of energy flow is set by the BODY STATE vs the
+TARGET, never by the calendar week; training carries phase labels, fuel never resets at a
+phase boundary.
+•  Direction (routing): the freshest median-smoothed body-fat estimate (U.S. Navy tape; smoothed
+over 8 weeks, concordant readings gate state changes) vs the sex-specific target sets the direction —
+clearly above target → a rate-sized deficit that tapers near the target; at/near (±1–2.5 points) →
+maintenance, recomposition continuing; below → maintenance or a small building-phase surplus (+5% / +3.5%
+in the building phases only, waist-guarded). A target above the current reading can never produce a
+deficit. Without a body-fat reading, waist-to-height > 0.55 routes to the deficit; a low-confidence
+BMI-based fallback (Deurenberg) does the same, gently, at BMI ≥ 30.
+•  Refusals (no deficit ever programmed, the guard named): age < 18, pregnancy/breastfeeding,
+medical-supervision flag, disordered-eating history, BMI < 18.5. The lean guard holds maintenance
+at/below 10% M / 18% F EVERY week; the energy floor (BMR × 1.05; 1500/1200 kcal absolute) floors
+every day. The aggressive mode is opt-in and adds its own refusal list (addendum §3).
+•  Rate + deficit sizing: a body-fat-aware rate band (0.4–1.0 %BW/wk; Garthe 2011 / Helms 2014),
+converted to kcal/day as rate × weight × 7,700 ÷ 7, clamped by the Alpert fat-transfer ceiling (fat
+mass × 68 kcal/day), the 35% recomp / 30% cut caps, rest-day headroom and the energy floor — every
+binding clamp is REPORTED with its magnitude; silent clamping is a defect.
+•  Calibration (the controller): the 3-week weight trend vs the target band steps calories ±5%/wk
+(cumulative cap ±15%); the fix is held when back in band; the segment resets ONLY when the energy
+target genuinely changes — never on the calendar. Protein is never the adjustment variable.
+•  Guards on watch: the waist guard pauses any surplus at waist-to-height > 0.52 unless a fresh
+body-fat reading says lean; a no-progress guard pauses a deficit after 12+ weeks of
+scale-down-readings-flat; a diet break lands every 8th deficit week (it pauses the deficit clock,
+it does not cancel it); the measurement scheduler (default monthly) nudges when a body-fat re-log
+is due, and past the 12-week horizon the estimate is stale — a deficit is never tightened on stale
+data.
+Ratio checkpoints (month 6 & 12): recompute shoulder:waist and update the projection; if off-track, extend the 
+timeline honestly (A4) rather than fabricating progress.
+C9. Jump-rope integration (resolves the "x minutes" placeholder)
+LIVE (v5.0.2 pre-publish reconciliation): the separate weekly rope-conditioning cycles of the v2.0 document — and
+its optional Sunday rowing LISS (the rowing machine has been off the equipment whitelist since v2.1) — are
+RETIRED AS LIVE CONTENT. The addendum's WARM-UP section documents the removal: rope lives ONLY in the daily
+guided warm-up (3–5 min inside the RAMP structure, never logged separately — its energy is already covered by
+the activity preset; no eat-back during a cut). The warm-up raiser is jump rope or a brisk walk. The retired
+cycles' interference/timing/surface guidance is retained as history (A8 notes the retirement; version-chain zips
+carry the v2.0 original). No weekly rope-conditioning dose ships in the app; no rowing exists on the whitelist.
+C10. Proportion safeguards
+•  Capped lower-body volumes (quads ≤ 10, glutes effective ≤ 11.5 dynamic, hamstrings ≤ 12, calves ≤ 12 weekly) — 
+proportional, never skipped; protects knees/lumbar and controls girth on the long-leg frame.
+•  No loaded oblique hypertrophy: no weighted side bends, no loaded rotation; rotary-torso machine avoided. 
+Obliques/TVA trained only via isometric anti-movement (side plank, Pallof, vacuum, compound bracing). Rectus 
+abdominis controlled at 4 sets (front-back thickness, not lateral width).
+•  Long-leg / short-torso frame: machine squat/hinge patterns (hack squat, belt/leg press) reduce lumbar shear vs 
+barbell back squat; RDL starts light; visual compensation via lateral-delt + lat width, upper-chest shelf, and a 
+tight waist (A6).
+C11. Final coverage self-audit (run before output)
+Re-verified each of the 11 groups × 4 mesocycles in the C4 tables — all present. Sub-components confirmed in every 
+phase: rear delts   , triceps long head (overhead)   , brachialis   , soleus (seated)   , hamstring hip-extension✅✅✅✅ 
+(RDL)   , forearm extensors   , TVA/obliques (isometric) ✅✅✅. Frequency floors met (Tier 1 ≥ 2×, calves 3×, all ≥ 
+1×). Weekly set totals reconcile with the live planner: 113 / 144 / 144 / 102 — the v2.0 document's own A5 arithmetic (99 / 138 / 126 / 115) and the retired neural edition (116 / 131 / 119 / 104) are retained as history. No empty slots; no repairs needed. PLAN VALID.
+SECTION D — PHASE 2: NUTRITION PERIODIZATION (v2.0 client case retained as HISTORY; the LIVE system is the adaptive engine)
+All numbers in D1–D3 below are the audited v2.0 STARTING ESTIMATES for the synthetic reference case (23 y/o male, 175 cm, 72 kg), 
+retained as the historical record — they are not live prescriptions; the LIVE app sizes every user's fuel from their own 
+profile (sex, age, height, weight, activity, training age + optional body-fat/waist) and learns from their own weekly 
+weight trend — state-driven, guard-first, never calendar-driven (ADAPTIVE SYSTEM ADDENDUM, v4.7; decision rules in C8). 
+No meal plan and no specific food recommendations are given. Fuel never resets at a phase boundary.
+D1. Assumptions (v2.0 client case — the same Mifflin-St Jeor seed the LIVE engine uses when no body-fat reading exists)
+•  BMR (Mifflin-St Jeor): 10×72 + 6.25×175 − 5×23 + 5 = ≈ 1700 kcal.
+•  TDEE: ≈ BMR × 1.6 ≈ 2720 → use ~2750 kcal/day average (6 lifting days + jump rope averaging ~50 kcal/day + 
+NEAT).
+•  Body-fat estimate: 18–22% at start (MED confidence).
+
+V-Taper 12-Month Protocol · v2.0 · page 24
+•  Rope expenditure: ~10.5–15.5 kcal/min gross; already baked into the activity factor — not added again (no 
+double-counting).
+•  Protein floor: 1.6 g/kg = 115 g/day (never go below).
+D2. v2.0 starting-point daily targets per mesocycle (HISTORY — the reference client only; LIVE fuel is sized per user)
+LIVE sizing (how the engine actually computes a day): BMR from Katch-McArdle when a body-fat reading exists (else 
+Mifflin-St Jeor) × the activity preset → the equation-seed TDEE, replaced after 2–3 weeks of logged weight by the 
+learned TDEE (slew-limited to ≤5%/wk). Direction by body state vs the TARGET (C8); protein 1.6–2.6 g/kg scaled 
+(2.3–3.1 g/kg fat-free mass in any deficit, held fixed while calories move); fat ≥ 0.6 g/kg lean-reference weight; 
+carbs fill the remainder; fiber 14 g/1000 kcal; the energy floor (BMR × 1.05; 1500/1200 kcal absolute) floors every 
+day. The v2.0 table below (Training = Mon–Sat; Rest = Sun) is the audited starting point for ONE body — a different 
+body gets different numbers, the same quality of progress.
+PhaseDayCaloriesProtein (g)Carbs (g)Fats (g)Fiber (g)Weekly avg 
+kcal
+Energy 
+balance
+M1–3 
+Recomp
+Training28001553857030–38≈ 2743~maintenanc
+e (−7 
+kcal/day vs 
+TDEE 2750)
+Rest24001552857030–38
+M4–7 Lean 
+bulk
+Training30501554258030–38≈ 2993+~240
+Rest26501553258030–38
+M8–11 
+Strength
+Training30001604108030–38≈ 2943+~190
+Rest26001603108030–38
+M12 CutTraining24001752906030–40≈ 2343−~400
+Rest20001751906030–40
+Protein density: 2.15 / 2.15 / 2.22 / 2.43 g/kg across phases (higher in the cut to preserve muscle). Macro arithmetic 
+checks: e.g., M4–7 training = 155×4 + 80×9 + 425×4 = 620 + 720 + 1700 = 3040 ≈ 3050 kcal.
+D3. Physiological rationale per phase (v2.0 case, tied to A3 projections — HISTORY; the LIVE rationale is state-driven)
+•  M1–3 (recomp): exploit the beginner recomp window at ~maintenance calories + high protein → expect waist ↓ 
+and strength ↑ with roughly stable weight. Connective tissue adapts before heavy loading.
+•  M4–7 (lean bulk): +~240 kcal surplus to maximize the hypertrophy/volume phase → target +0.2–0.35 kg/wk, cap 
+waist gain (feeds the +3–4.5 kg cumulative FFM projection).
+•  M8–11 (strength): smaller +~190 kcal surplus to support intensity while limiting fat → +0.1–0.25 kg/wk (feeds 
++4.5–6.5 kg cumulative FFM).
+•  M12 (cut — the v2.0 calendar scheduling, retained as history; LIVE: a cut is entered by BODY STATE, estimate 
+above target, never by reaching week 48): controlled −~400 kcal/day deficit (computed −407: weekly avg 2343 vs 
+TDEE 2750), protein raised to 2.4 g/kg to preserve muscle → target −0.4–0.55 kg/wk. Reveals the taper (waist 
+toward 79–82 cm central; 76–78 best). If the leanness target is unmet, extend the timeline honestly (D4, D5) —
+never force the rate.
+D4. Calibration protocol (MANDATORY — LIVE engine rules; the v2.0 fixed-kcal steps and phase-scheduled fixes are retired)
+•  Weekly: 7-day average body weight; waist monthly; body-fat re-log at the scheduler's cadence (default monthly — 
+the tape cannot resolve weekly change; the Log tab shows the next due week and an overdue nudge).
+•  Rate-of-change adjustment: the 3-week weight trend vs the body-state rate band steps calories ±5%/wk (cumulative 
+cap ±15%), held when back in band; the segment resets ONLY when the energy target genuinely changes — never on the 
+calendar (full rules in C8). Protein is never the adjustment variable.
+•  Protein floor: never below 1.6 g/kg (115 g); in any deficit the dose is 2.3–3.1 g/kg fat-free mass (2.7 g/kg 
+anchor) — held fixed while calories move.
+•  Guards instead of phase extend/shorten: the waist guard pauses any surplus at waist-to-height > 0.52 unless a 
+fresh body-fat reading says lean (the v2.0 waist-triggered cut rule, generalized — nutrition-only, workouts 
+unchanged); the lean guard holds maintenance at/below 10% M / 18% F every week; a no-progress guard pauses a 
+deficit after 12+ weeks of scale-down-readings-flat. Repeated strength stalls with high fatigue → extend 
+recovery/deload, not the surplus. If the leanness target is unmet, extend the timeline honestly (do not fabricate 
+results) — never force the rate.
+•  Re-estimate TDEE continuously from the actual weight trend (adaptive thermogenesis) — the learned TDEE replaces 
+the equation seed after 2–3 weeks of logs and is slew-limited to ≤5% change per week.
+
+V-Taper 12-Month Protocol · v2.0 · page 25
+D5. Final honesty statement
+The 1.55–1.618 ratio is a goal, not a guarantee. The central 12-month outcome is 1.40–1.49; 1.618 is not naturally 
+achievable in 12 months (A4 math), and 1.55 is an upper-tail possibility (~10–20%). The closest reliably achievable 
+range at 12 months is 1.42–1.50, with 1.55–1.60 realistic at ~18–30 months and 1.618 at ~30–48+ months or 
+genetically capped on this rectangular frame. All projections are ranges with stated assumptions and confidence 
+flags; measured evidence is distinguished from extrapolation throughout.
+APPENDIX — EQUIPMENT WHITELIST & USAGE MAP (v2.1 machine-first remap)
+The 26-item list below is the SINGLE source of truth for equipment and numbering. Usage labels:
+"Core" = appears in the C3 master menu every mesocycle · "Fallback" = labeled pain/plateau
+alternative only · "Optional" = permitted but not required · "NOT USED" = on the whitelist but no
+slot requires it · "duplicate-of-#X" = functionally redundant with the canonical item. No
+non-whitelist equipment is used anywhere in this protocol. Item names follow the owner's gym inventory as given (the v5.2.1 name-integrity re-anchor: casing, slashes and hyphens preserved verbatim — item 6's non-breaking hyphen renders as a plain hyphen in this WinAnsi text edition).
+#Whitelist itemLabelUse in this plan
+1seated leg extension and leg curl machineCore: Seated leg curl (Tue, Thu; 8–12 reps); Leg extension (Tue; 10–12 reps) (hip-flexed, long-length — Maeo 2021)
+2plate-loaded seated chest press machineCore: Seated chest press (machine) (Wed; 8–10 reps) (machine-first; Muyor 2023 EMG)
+3adjustable decline abdominal benchFallback: machine-crunch pain alternative
+4cable crossover / functional trainer machineCore: Cable lateral raise (Mon, Fri; 10–15 reps); Rope overhead cable ext (Mon; 8–12 reps); Pallof press + hold (Mon, Thu); Cable lateral raise (light) (Wed; 12–15 reps); Rope pushdown (Wed, Fri; 8–12 reps); Low-to-high cable fly (Fri; 10–12 reps); Cable face pull (Fri; 12–15 reps); Overhead cable ext (single-arm) (Fri; 8–12 reps); Cable front raise (rope) (Fri; 10–12 reps)
+5hip abductor/adductor machineOptional: permitted but not required — no slot in any block; never prescribed
+6chest‑supported row machineduplicate-of-#14 — labeled fallback only
+7pec deck / rear delt fly machineCore: Reverse pec-fly (Mon, Fri; 12–15 reps) (rear delt)
+8Prone Leg Curl MachineFallback: seated-curl pain/plateau alternative (shorter muscle length — Maeo 2021)
+9Olympic flat bench press stationNOT USED — no slot; the live press prescriptions run on the fixed-path machines solo-safe; the free-weight station adds nothing this edition needs
+10assisted chin-up and dip machineCore: Assisted chin-up (less assist) (Wed; 6–10 reps); Assisted dip (slight lean) (Wed; 6–10 reps)
+11lat pulldown and seated cable row machineCore: Lat pulldown (pronated, med-wide) (Mon; 6–10 reps); Lat pulldown (neutral/underhand) (Fri; 8–12 reps) (row function consolidated on #14)
+123D Smith hip thrust machineCore: 3D Smith hip thrust (Tue, Thu; 8–10 reps) (dedicated machine replaces the barbell + bench + rack setup)
+13plate-loaded iso-lateral chest press machineFallback: chest-press pain/plateau alternative (iso-lateral variant of #2)
+14chest-supported seated row machineCore: Chest-supported row (Mon, Wed; 8–10 reps)
+15leg extension / leg curl machineduplicate-of-#1 — labeled fallback only
+16selectorized seated leg press machineNOT USED — no slot; the leg-press function is canonical on #20
+1745-degree hack squat machineCore: 45° hack squat (Tue; 6–10 reps) (successor to the removed V-squat)
+18Commercial Half RackFallback: no slot maps to the rack — the barbell work runs on #26's implements; the rack anchors barbell loading and #12's hip-thrust pain alternative
+19plate-loaded belt squat machineFallback: hack-squat pain alternative (spine-unloaded)
+2045-degree leg pressCore: 45° leg press (Thu; 6–10 reps)
+21plate-loaded seated bicep curl machineCore: Seated bicep curl machine (Wed, Fri; 8–12 / 10–12 reps)
+22plate-loaded seated abdominal crunch machineCore: Seated ab crunch (machine) (Thu, Sat; 10–12 reps) (machine-first; the weekly volume cap is Vispute 2011)
+23plate-loaded seated calf raiseCore: Seated calf raise (Thu, Sat; 10–15 / 12–15 reps) (soleus — knee-flexed)
+24Commercial Smith machine paired with an adjustable weight benchCore: Incline Smith press 30° (Mon; 6–10 reps); Smith standing calf raise (Tue, Sat; 8–12 / 10–12 reps)
+25hyperextension benchFallback: RDL pain alternative (lumbar-friendly erector work)
+26Common gym equipment (dumbbells, barbells, EZ bars, flat/incline/decline benches, etc.)Core: Incline DB curl 55° (Mon, Fri; 8–12 reps); DB wrist curl (Tue, Sat; 12–15 reps); DB shrug (2-s hold) (Wed; 8–12 reps); DB hammer curl (Wed; 10–12 reps); Barbell RDL (Thu; 6–10 reps); DB reverse wrist curl (Thu; 12–15 reps); DB RDL (light) (Sat; 10–12 reps); EZ reverse curl (Sat; 10–12 reps); DB farmer hold (Sat)
+Compliance notes. No rotary-torso machine exists on the whitelist (waist safeguard); anti-rotation is
+trained isometrically via the cable trainer (#4, Pallof). Obliques/TVA are isometric-only. The hip
+abductor/adductor machine (#5) is optional, not required. The barbell and EZ curl bar (#26) remain
+required for the RDL, shrugs, hammer/reverse curls and wrist work; every other slot runs on a machine,
+the Smith, or the cable crossover.
+Remap note (v2.1). The whitelist was renumbered and re-scoped: 8 items were removed (selectorized
+chest press, seated chest press, generic chest press, rowing machine, rotary torso, plate-loaded
+iso-lateral kneeling leg curl, seated cable leg press, plate-loaded V-squat) and 8 were added
+(plate-loaded seated + iso-lateral chest press, chest-supported row machine, prone leg curl, 3D Smith
+hip thrust, 45° hack squat, selectorized seated leg press, hyperextension bench). Every slot was
+re-audited under the machine-first rules (stimulus/neural gate first, then simplicity, guided-first,
+one canonical machine per movement, station economy, multiple machines only when anatomically
+necessary); the exercise-by-exercise rationale lives in the machine-first audit report.

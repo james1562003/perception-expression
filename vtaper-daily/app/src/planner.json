@@ -1,0 +1,2012 @@
+{
+  "dayHeaders": [
+    {
+      "day": "MON",
+      "title": "UPPER A",
+      "focus": "V-width: upper chest, lats, lateral + rear delts, triceps long head, biceps long head",
+      "duration": "55–75 min"
+    },
+    {
+      "day": "TUE",
+      "title": "LOWER A",
+      "focus": "quad bias + hamstring knee-flexion + gastroc + grip",
+      "duration": "50–70 min"
+    },
+    {
+      "day": "WED",
+      "title": "UPPER B",
+      "focus": "thickness + arms: mid/lower chest, rows, traps, all arm flexors",
+      "duration": "55–75 min"
+    },
+    {
+      "day": "THU",
+      "title": "LOWER B",
+      "focus": "hinge: RDL + hip thrust + knee flexion + soleus + anti-rotation core",
+      "duration": "55–75 min"
+    },
+    {
+      "day": "FRI",
+      "title": "UPPER C",
+      "focus": "V-taper specialization: upper-chest fly, lats, all three delt heads, arms",
+      "duration": "55–75 min"
+    },
+    {
+      "day": "SAT",
+      "title": "DETAIL / ARMOR",
+      "focus": "low fatigue: calves, forearms, hip-extension detail, waist-safe core, mobility",
+      "duration": "40–55 min"
+    }
+  ],
+  "phases": [
+    {
+      "id": "M1",
+      "name": "B1 · GROWTH FOUNDATION — weeks 1–13",
+      "shortName": "B1 · Foundation",
+      "weeksLabel": "Weeks 1–13",
+      "weeks": [
+        1,
+        13
+      ],
+      "setsPerDay": {
+        "MON": 19,
+        "TUE": 17,
+        "WED": 18,
+        "THU": 18,
+        "FRI": 23,
+        "SAT": 18,
+        "SUN": 0
+      },
+      "intro": [
+        "Phase goal: groove technique and build the work capacity inside the high-efficiency volume tier (Pelland 2026: the 5–10 fractional-sets band). Compounds 6–10 reps @ RIR 2 — pick every load by RIR, never test a max. Every set full ROM with a 1 s hold in the stretched position.",
+        "Rest 2–2.5 min on compounds, 60–90 s on isolations; effort ramps later. Imaging-grade growth starts within 2–4 weeks (Illera-Domínguez 2018) — the tape reads it months later (its error floor is ~3% girth)."
+      ],
+      "deloadHead": "DELOAD WEEKS THIS BLOCK: 4, 8, 12 · week 13 = transition / re-test",
+      "deloadExtra": "",
+      "days": {
+        "MON": [
+          {
+            "ex": "Incline Smith press 30°",
+            "target": "Upper chest · anterior delt",
+            "sr": "3×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "Lat pulldown (pronated, med-wide)",
+            "target": "Lats (flare)",
+            "sr": "3×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Chest-supported row",
+            "target": "Mid-back · lats",
+            "sr": "2×8–10",
+            "rir": "2",
+            "tempo": "3-1-1-0",
+            "rest": 120
+          },
+          {
+            "ex": "Cable lateral raise",
+            "target": "Lateral delt (V-width)",
+            "sr": "3×10–15",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Reverse pec-fly",
+            "target": "Rear delt",
+            "sr": "2×12–15",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Rope overhead cable ext",
+            "target": "Triceps long head (stretch)",
+            "sr": "2×8–12",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Incline DB curl 55°",
+            "target": "Biceps long head (stretch)",
+            "sr": "2×8–12",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Pallof press + hold",
+            "target": "Obliques (anti-rotation)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "TUE": [
+          {
+            "ex": "45° hack squat",
+            "target": "Quads (deep)",
+            "sr": "3×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "3D Smith hip thrust",
+            "target": "Glutes (direct)",
+            "sr": "2×8–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Seated leg curl",
+            "target": "Hamstrings · knee flexion (long length)",
+            "sr": "3×8–12",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 90
+          },
+          {
+            "ex": "Leg extension",
+            "target": "Quads · rectus femoris",
+            "sr": "2×10–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "Smith standing calf raise",
+            "target": "Gastrocnemius (knee-extended)",
+            "sr": "3×8–12",
+            "rir": "1–2",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "DB wrist curl",
+            "target": "Forearm flexors",
+            "sr": "2×12–15",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Stomach vacuum",
+            "target": "TVA (waist)",
+            "sr": "2×20 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "WED": [
+          {
+            "ex": "Seated chest press (machine)",
+            "target": "Mid chest",
+            "sr": "2×8–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Assisted chin-up (less assist)",
+            "target": "Lats · brachialis",
+            "sr": "2×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Chest-supported row",
+            "target": "Mid-back thickness",
+            "sr": "2×8–10",
+            "rir": "2",
+            "tempo": "3-1-1-0",
+            "rest": 120
+          },
+          {
+            "ex": "Assisted dip (slight lean)",
+            "target": "Lower chest",
+            "sr": "2×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "DB shrug (2-s hold)",
+            "target": "Traps",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "2-2-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "Cable lateral raise (light)",
+            "target": "Lateral delt (2nd exposure)",
+            "sr": "2×12–15",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 60
+          },
+          {
+            "ex": "Rope pushdown",
+            "target": "Triceps lateral/medial",
+            "sr": "2×8–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Seated bicep curl machine",
+            "target": "Biceps short head",
+            "sr": "2×8–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "DB hammer curl",
+            "target": "Brachialis",
+            "sr": "2×10–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          }
+        ],
+        "THU": [
+          {
+            "ex": "Barbell RDL",
+            "target": "Hamstrings · hip extension + erectors",
+            "sr": "3×6–10",
+            "rir": "2",
+            "tempo": "3-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "45° leg press",
+            "target": "Quads + glutes",
+            "sr": "2×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "Seated leg curl",
+            "target": "Hamstrings · knee flexion (2nd)",
+            "sr": "2×8–12",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 90
+          },
+          {
+            "ex": "3D Smith hip thrust",
+            "target": "Glutes (2nd exposure)",
+            "sr": "2×8–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Seated calf raise",
+            "target": "Soleus (knee-flexed)",
+            "sr": "3×10–15",
+            "rir": "1–2",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "Seated ab crunch (machine)",
+            "target": "Rectus abdominis",
+            "sr": "2×10–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB reverse wrist curl",
+            "target": "Forearm extensors",
+            "sr": "2×12–15",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Pallof press + hold",
+            "target": "Obliques (anti-rotation)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "FRI": [
+          {
+            "ex": "Low-to-high cable fly",
+            "target": "Upper chest (stretch)",
+            "sr": "3×10–12",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Lat pulldown (neutral/underhand)",
+            "target": "Lats (3rd exposure)",
+            "sr": "3×8–12",
+            "rir": "2",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Cable lateral raise",
+            "target": "Lateral delt (3rd exposure)",
+            "sr": "3×10–15",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Reverse pec-fly",
+            "target": "Rear delt (2nd exposure)",
+            "sr": "2×12–15",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Cable face pull",
+            "target": "Traps (2nd) · rear delt",
+            "sr": "2×12–15",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Overhead cable ext (single-arm)",
+            "target": "Triceps long head (2nd)",
+            "sr": "2×8–12",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Rope pushdown",
+            "target": "Triceps lateral/medial (2nd)",
+            "sr": "2×8–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Incline DB curl 55°",
+            "target": "Biceps long head (2nd)",
+            "sr": "2×8–12",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Seated bicep curl machine",
+            "target": "Biceps short head (2nd)",
+            "sr": "2×10–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Cable front raise (rope)",
+            "target": "Anterior delt (direct)",
+            "sr": "2×10–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          }
+        ],
+        "SAT": [
+          {
+            "ex": "Smith standing calf raise",
+            "target": "Gastrocnemius (2nd)",
+            "sr": "2×10–12",
+            "rir": "1–2",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "Seated calf raise",
+            "target": "Soleus (2nd)",
+            "sr": "2×12–15",
+            "rir": "1–2",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "DB RDL (light)",
+            "target": "Hamstrings hip-ext (2nd) · erectors",
+            "sr": "2×10–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "EZ reverse curl",
+            "target": "Brachialis · forearm extensors",
+            "sr": "2×10–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB wrist curl",
+            "target": "Forearm flexors (2nd)",
+            "sr": "2×12–15",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB farmer hold",
+            "target": "Grip · flexors (yielding)",
+            "sr": "2×45 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Seated ab crunch (machine)",
+            "target": "Rectus abdominis (2nd)",
+            "sr": "2×10–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Side plank",
+            "target": "Obliques (yielding isometric)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Stomach vacuum",
+            "target": "TVA (2nd)",
+            "sr": "2×20 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Mobility flow",
+            "target": "Hips, T-spine, ankles",
+            "sr": "10 min",
+            "rir": "—",
+            "tempo": "—",
+            "rest": "—"
+          }
+        ],
+        "SUN": []
+      }
+    },
+    {
+      "id": "M4",
+      "name": "B2 · ACCUMULATION — weeks 14–30",
+      "shortName": "B2 · Accumulation",
+      "weeksLabel": "Weeks 14–30",
+      "weeks": [
+        14,
+        30
+      ],
+      "setsPerDay": {
+        "MON": 26,
+        "TUE": 22,
+        "WED": 26,
+        "THU": 22,
+        "FRI": 30,
+        "SAT": 18,
+        "SUN": 0
+      },
+      "intro": [
+        "Accumulation: every sub-component sits in its full weekly tier — lateral delts and lats at 11 direct sets across 3 exposures, each remaining sub-component at 4–6+ — all inside the 5–10 efficiency band (Pelland 2026). Compounds RIR 1–2, isolations RIR 0–1: closer to failure grows more (Robinson 2024), but failure itself is not required (Wu 2026).",
+        "Load progresses by double progression only. Deload weeks 19/25/30 halve sets at RIR ≥ 4 — they cost no measurable growth (Coleman 2024; Pancar 2026) and buy recovery headroom."
+      ],
+      "deloadHead": "DELOAD WEEKS THIS BLOCK: 19, 25, 30 · week 30 ends the block",
+      "deloadExtra": "",
+      "days": {
+        "MON": [
+          {
+            "ex": "Incline Smith press 30°",
+            "target": "Upper chest · anterior delt",
+            "sr": "4×6–10",
+            "rir": "1–2",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "Lat pulldown (pronated, med-wide)",
+            "target": "Lats (flare)",
+            "sr": "4×6–10",
+            "rir": "1–2",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Chest-supported row",
+            "target": "Mid-back · lats",
+            "sr": "3×8–10",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 120
+          },
+          {
+            "ex": "Cable lateral raise",
+            "target": "Lateral delt (V-width)",
+            "sr": "4×10–15",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Reverse pec-fly",
+            "target": "Rear delt",
+            "sr": "3×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Rope overhead cable ext",
+            "target": "Triceps long head (stretch)",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Incline DB curl 55°",
+            "target": "Biceps long head (stretch)",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Pallof press + hold",
+            "target": "Obliques (anti-rotation)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "TUE": [
+          {
+            "ex": "45° hack squat",
+            "target": "Quads (deep)",
+            "sr": "4×6–10",
+            "rir": "1–2",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "3D Smith hip thrust",
+            "target": "Glutes (direct)",
+            "sr": "3×8–10",
+            "rir": "1",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Seated leg curl",
+            "target": "Hamstrings · knee flexion (long length)",
+            "sr": "4×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 90
+          },
+          {
+            "ex": "Leg extension",
+            "target": "Quads · rectus femoris",
+            "sr": "3×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "Smith standing calf raise",
+            "target": "Gastrocnemius (knee-extended)",
+            "sr": "4×8–12",
+            "rir": "0–1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "DB wrist curl",
+            "target": "Forearm flexors",
+            "sr": "2×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Stomach vacuum",
+            "target": "TVA (waist)",
+            "sr": "2×20 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "WED": [
+          {
+            "ex": "Seated chest press (machine)",
+            "target": "Mid chest",
+            "sr": "3×8–10",
+            "rir": "1–2",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Assisted chin-up (less assist)",
+            "target": "Lats · brachialis",
+            "sr": "3×6–10",
+            "rir": "1–2",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Chest-supported row",
+            "target": "Mid-back thickness",
+            "sr": "3×8–10",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 120
+          },
+          {
+            "ex": "Assisted dip (slight lean)",
+            "target": "Lower chest",
+            "sr": "2×6–10",
+            "rir": "1–2",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "DB shrug (2-s hold)",
+            "target": "Traps",
+            "sr": "3×8–12",
+            "rir": "1",
+            "tempo": "2-2-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "Cable lateral raise (light)",
+            "target": "Lateral delt (2nd exposure)",
+            "sr": "3×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 60
+          },
+          {
+            "ex": "Rope pushdown",
+            "target": "Triceps lateral/medial",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Seated bicep curl machine",
+            "target": "Biceps short head",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "DB hammer curl",
+            "target": "Brachialis",
+            "sr": "3×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          }
+        ],
+        "THU": [
+          {
+            "ex": "Barbell RDL",
+            "target": "Hamstrings · hip extension + erectors",
+            "sr": "4×6–10",
+            "rir": "1–2",
+            "tempo": "3-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "45° leg press",
+            "target": "Quads + glutes",
+            "sr": "3×6–10",
+            "rir": "1–2",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "Seated leg curl",
+            "target": "Hamstrings · knee flexion (2nd)",
+            "sr": "2×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 90
+          },
+          {
+            "ex": "3D Smith hip thrust",
+            "target": "Glutes (2nd exposure)",
+            "sr": "3×8–10",
+            "rir": "1",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Seated calf raise",
+            "target": "Soleus (knee-flexed)",
+            "sr": "4×10–15",
+            "rir": "0–1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "Seated ab crunch (machine)",
+            "target": "Rectus abdominis",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB reverse wrist curl",
+            "target": "Forearm extensors",
+            "sr": "2×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Pallof press + hold",
+            "target": "Obliques (anti-rotation)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "FRI": [
+          {
+            "ex": "Low-to-high cable fly",
+            "target": "Upper chest (stretch)",
+            "sr": "4×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Lat pulldown (neutral/underhand)",
+            "target": "Lats (3rd exposure)",
+            "sr": "4×8–12",
+            "rir": "1–2",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Cable lateral raise",
+            "target": "Lateral delt (3rd exposure)",
+            "sr": "4×10–15",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Reverse pec-fly",
+            "target": "Rear delt (2nd exposure)",
+            "sr": "3×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Cable face pull",
+            "target": "Traps (2nd) · rear delt",
+            "sr": "3×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Overhead cable ext (single-arm)",
+            "target": "Triceps long head (2nd)",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Rope pushdown",
+            "target": "Triceps lateral/medial (2nd)",
+            "sr": "2×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Incline DB curl 55°",
+            "target": "Biceps long head (2nd)",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Seated bicep curl machine",
+            "target": "Biceps short head (2nd)",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Cable front raise (rope)",
+            "target": "Anterior delt (direct)",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          }
+        ],
+        "SAT": [
+          {
+            "ex": "Smith standing calf raise",
+            "target": "Gastrocnemius (2nd)",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "Seated calf raise",
+            "target": "Soleus (2nd)",
+            "sr": "2×12–15",
+            "rir": "0–1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "DB RDL (light)",
+            "target": "Hamstrings hip-ext (2nd) · erectors",
+            "sr": "2×10–12",
+            "rir": "1–2",
+            "tempo": "3-1-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "EZ reverse curl",
+            "target": "Brachialis · forearm extensors",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB wrist curl",
+            "target": "Forearm flexors (2nd)",
+            "sr": "2×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB farmer hold",
+            "target": "Grip · flexors (yielding)",
+            "sr": "2×45 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Seated ab crunch (machine)",
+            "target": "Rectus abdominis (2nd)",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Side plank",
+            "target": "Obliques (yielding isometric)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Stomach vacuum",
+            "target": "TVA (2nd)",
+            "sr": "2×20 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Mobility flow",
+            "target": "Hips, T-spine, ankles",
+            "sr": "10 min",
+            "rir": "—",
+            "tempo": "—",
+            "rest": "—"
+          }
+        ],
+        "SUN": []
+      }
+    },
+    {
+      "id": "M8",
+      "name": "B3 · INTENSIFICATION — weeks 31–48",
+      "shortName": "B3 · Intensification",
+      "weeksLabel": "Weeks 31–48",
+      "weeks": [
+        31,
+        48
+      ],
+      "setsPerDay": {
+        "MON": 26,
+        "TUE": 22,
+        "WED": 26,
+        "THU": 22,
+        "FRI": 30,
+        "SAT": 18,
+        "SUN": 0
+      },
+      "intro": [
+        "Intensification: the same volume, tighter proximity — compounds RIR 1, isolations RIR 0–1. The near-failure end of the curve is where growth-per-set is steepest (Robinson 2024); volume does not rise — stimulus-per-set does.",
+        "Deload weeks 36/42/48. By now imaging-grade change is well above its error floor; the tape still reads in months — measure monthly, not weekly (the scheduler enforces this)."
+      ],
+      "deloadHead": "DELOAD WEEKS THIS BLOCK: 36, 42, 48",
+      "deloadExtra": "",
+      "days": {
+        "MON": [
+          {
+            "ex": "Incline Smith press 30°",
+            "target": "Upper chest · anterior delt",
+            "sr": "4×6–10",
+            "rir": "1",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "Lat pulldown (pronated, med-wide)",
+            "target": "Lats (flare)",
+            "sr": "4×6–10",
+            "rir": "1",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Chest-supported row",
+            "target": "Mid-back · lats",
+            "sr": "3×8–10",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 120
+          },
+          {
+            "ex": "Cable lateral raise",
+            "target": "Lateral delt (V-width)",
+            "sr": "4×10–15",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Reverse pec-fly",
+            "target": "Rear delt",
+            "sr": "3×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Rope overhead cable ext",
+            "target": "Triceps long head (stretch)",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Incline DB curl 55°",
+            "target": "Biceps long head (stretch)",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Pallof press + hold",
+            "target": "Obliques (anti-rotation)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "TUE": [
+          {
+            "ex": "45° hack squat",
+            "target": "Quads (deep)",
+            "sr": "4×6–10",
+            "rir": "1",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "3D Smith hip thrust",
+            "target": "Glutes (direct)",
+            "sr": "3×8–10",
+            "rir": "1",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Seated leg curl",
+            "target": "Hamstrings · knee flexion (long length)",
+            "sr": "4×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 90
+          },
+          {
+            "ex": "Leg extension",
+            "target": "Quads · rectus femoris",
+            "sr": "3×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "Smith standing calf raise",
+            "target": "Gastrocnemius (knee-extended)",
+            "sr": "4×8–12",
+            "rir": "0–1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "DB wrist curl",
+            "target": "Forearm flexors",
+            "sr": "2×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Stomach vacuum",
+            "target": "TVA (waist)",
+            "sr": "2×20 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "WED": [
+          {
+            "ex": "Seated chest press (machine)",
+            "target": "Mid chest",
+            "sr": "3×8–10",
+            "rir": "1",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Assisted chin-up (less assist)",
+            "target": "Lats · brachialis",
+            "sr": "3×6–10",
+            "rir": "1",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Chest-supported row",
+            "target": "Mid-back thickness",
+            "sr": "3×8–10",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 120
+          },
+          {
+            "ex": "Assisted dip (slight lean)",
+            "target": "Lower chest",
+            "sr": "2×6–10",
+            "rir": "1",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "DB shrug (2-s hold)",
+            "target": "Traps",
+            "sr": "3×8–12",
+            "rir": "1",
+            "tempo": "2-2-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "Cable lateral raise (light)",
+            "target": "Lateral delt (2nd exposure)",
+            "sr": "3×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 60
+          },
+          {
+            "ex": "Rope pushdown",
+            "target": "Triceps lateral/medial",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Seated bicep curl machine",
+            "target": "Biceps short head",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "DB hammer curl",
+            "target": "Brachialis",
+            "sr": "3×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          }
+        ],
+        "THU": [
+          {
+            "ex": "Barbell RDL",
+            "target": "Hamstrings · hip extension + erectors",
+            "sr": "4×6–10",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "45° leg press",
+            "target": "Quads + glutes",
+            "sr": "3×6–10",
+            "rir": "1",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "Seated leg curl",
+            "target": "Hamstrings · knee flexion (2nd)",
+            "sr": "2×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 90
+          },
+          {
+            "ex": "3D Smith hip thrust",
+            "target": "Glutes (2nd exposure)",
+            "sr": "3×8–10",
+            "rir": "1",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Seated calf raise",
+            "target": "Soleus (knee-flexed)",
+            "sr": "4×10–15",
+            "rir": "0–1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "Seated ab crunch (machine)",
+            "target": "Rectus abdominis",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB reverse wrist curl",
+            "target": "Forearm extensors",
+            "sr": "2×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Pallof press + hold",
+            "target": "Obliques (anti-rotation)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "FRI": [
+          {
+            "ex": "Low-to-high cable fly",
+            "target": "Upper chest (stretch)",
+            "sr": "4×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Lat pulldown (neutral/underhand)",
+            "target": "Lats (3rd exposure)",
+            "sr": "4×8–12",
+            "rir": "1",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Cable lateral raise",
+            "target": "Lateral delt (3rd exposure)",
+            "sr": "4×10–15",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Reverse pec-fly",
+            "target": "Rear delt (2nd exposure)",
+            "sr": "3×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Cable face pull",
+            "target": "Traps (2nd) · rear delt",
+            "sr": "3×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Overhead cable ext (single-arm)",
+            "target": "Triceps long head (2nd)",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Rope pushdown",
+            "target": "Triceps lateral/medial (2nd)",
+            "sr": "2×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Incline DB curl 55°",
+            "target": "Biceps long head (2nd)",
+            "sr": "3×8–12",
+            "rir": "0–1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Seated bicep curl machine",
+            "target": "Biceps short head (2nd)",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Cable front raise (rope)",
+            "target": "Anterior delt (direct)",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          }
+        ],
+        "SAT": [
+          {
+            "ex": "Smith standing calf raise",
+            "target": "Gastrocnemius (2nd)",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "Seated calf raise",
+            "target": "Soleus (2nd)",
+            "sr": "2×12–15",
+            "rir": "0–1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "DB RDL (light)",
+            "target": "Hamstrings hip-ext (2nd) · erectors",
+            "sr": "2×10–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "EZ reverse curl",
+            "target": "Brachialis · forearm extensors",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB wrist curl",
+            "target": "Forearm flexors (2nd)",
+            "sr": "2×12–15",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB farmer hold",
+            "target": "Grip · flexors (yielding)",
+            "sr": "2×45 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Seated ab crunch (machine)",
+            "target": "Rectus abdominis (2nd)",
+            "sr": "2×10–12",
+            "rir": "0–1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Side plank",
+            "target": "Obliques (yielding isometric)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Stomach vacuum",
+            "target": "TVA (2nd)",
+            "sr": "2×20 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Mobility flow",
+            "target": "Hips, T-spine, ankles",
+            "sr": "10 min",
+            "rir": "—",
+            "tempo": "—",
+            "rest": "—"
+          }
+        ],
+        "SUN": []
+      }
+    },
+    {
+      "id": "M12",
+      "name": "B4 · REVEAL — weeks 49–52",
+      "shortName": "B4 · Reveal",
+      "weeksLabel": "Weeks 49–52",
+      "weeks": [
+        49,
+        52
+      ],
+      "setsPerDay": {
+        "MON": 16,
+        "TUE": 14,
+        "WED": 18,
+        "THU": 16,
+        "FRI": 20,
+        "SAT": 18,
+        "SUN": 0
+      },
+      "intro": [
+        "Reveal: volume drops to the minimum effective dose (~4 weekly sets per sub-component — Pelland 2026's minimum effective tier) while the rate-sized deficit reveals the taper. The muscle-sparing stimulus in a deficit comes from effort and load, not volume.",
+        "Keep loads and RIR honest through the deficit; week 52 is a taper/re-test week. The season then repeats with re-baselined fuel — the same method, year after year."
+      ],
+      "deloadHead": "WEEK 52 = taper / re-test — sets already reduced, loads honest",
+      "deloadExtra": "",
+      "days": {
+        "MON": [
+          {
+            "ex": "Incline Smith press 30°",
+            "target": "Upper chest · anterior delt",
+            "sr": "2×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "Lat pulldown (pronated, med-wide)",
+            "target": "Lats (flare)",
+            "sr": "2×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Chest-supported row",
+            "target": "Mid-back · lats",
+            "sr": "2×8–10",
+            "rir": "2",
+            "tempo": "3-1-1-0",
+            "rest": 120
+          },
+          {
+            "ex": "Cable lateral raise",
+            "target": "Lateral delt (V-width)",
+            "sr": "2×10–15",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Reverse pec-fly",
+            "target": "Rear delt",
+            "sr": "2×12–15",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Rope overhead cable ext",
+            "target": "Triceps long head (stretch)",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Incline DB curl 55°",
+            "target": "Biceps long head (stretch)",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Pallof press + hold",
+            "target": "Obliques (anti-rotation)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "TUE": [
+          {
+            "ex": "45° hack squat",
+            "target": "Quads (deep)",
+            "sr": "2×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "3D Smith hip thrust",
+            "target": "Glutes (direct)",
+            "sr": "2×8–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Seated leg curl",
+            "target": "Hamstrings · knee flexion (long length)",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 90
+          },
+          {
+            "ex": "Leg extension",
+            "target": "Quads · rectus femoris",
+            "sr": "2×10–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "Smith standing calf raise",
+            "target": "Gastrocnemius (knee-extended)",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "DB wrist curl",
+            "target": "Forearm flexors",
+            "sr": "2×12–15",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Stomach vacuum",
+            "target": "TVA (waist)",
+            "sr": "2×20 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "WED": [
+          {
+            "ex": "Seated chest press (machine)",
+            "target": "Mid chest",
+            "sr": "2×8–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Assisted chin-up (less assist)",
+            "target": "Lats · brachialis",
+            "sr": "2×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Chest-supported row",
+            "target": "Mid-back thickness",
+            "sr": "2×8–10",
+            "rir": "2",
+            "tempo": "3-1-1-0",
+            "rest": 120
+          },
+          {
+            "ex": "Assisted dip (slight lean)",
+            "target": "Lower chest",
+            "sr": "2×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "DB shrug (2-s hold)",
+            "target": "Traps",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "2-2-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "Cable lateral raise (light)",
+            "target": "Lateral delt (2nd exposure)",
+            "sr": "2×12–15",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 60
+          },
+          {
+            "ex": "Rope pushdown",
+            "target": "Triceps lateral/medial",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Seated bicep curl machine",
+            "target": "Biceps short head",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "DB hammer curl",
+            "target": "Brachialis",
+            "sr": "2×10–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          }
+        ],
+        "THU": [
+          {
+            "ex": "Barbell RDL",
+            "target": "Hamstrings · hip extension + erectors",
+            "sr": "2×6–10",
+            "rir": "2",
+            "tempo": "3-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "45° leg press",
+            "target": "Quads + glutes",
+            "sr": "2×6–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 150
+          },
+          {
+            "ex": "Seated leg curl",
+            "target": "Hamstrings · knee flexion (2nd)",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 90
+          },
+          {
+            "ex": "3D Smith hip thrust",
+            "target": "Glutes (2nd exposure)",
+            "sr": "2×8–10",
+            "rir": "2",
+            "tempo": "2-1-X-0",
+            "rest": 120
+          },
+          {
+            "ex": "Seated calf raise",
+            "target": "Soleus (knee-flexed)",
+            "sr": "2×10–15",
+            "rir": "1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "Seated ab crunch (machine)",
+            "target": "Rectus abdominis",
+            "sr": "2×10–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB reverse wrist curl",
+            "target": "Forearm extensors",
+            "sr": "2×12–15",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Pallof press + hold",
+            "target": "Obliques (anti-rotation)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          }
+        ],
+        "FRI": [
+          {
+            "ex": "Low-to-high cable fly",
+            "target": "Upper chest (stretch)",
+            "sr": "2×10–12",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Lat pulldown (neutral/underhand)",
+            "target": "Lats (3rd exposure)",
+            "sr": "2×8–12",
+            "rir": "2",
+            "tempo": "2-1-X-1",
+            "rest": 120
+          },
+          {
+            "ex": "Cable lateral raise",
+            "target": "Lateral delt (3rd exposure)",
+            "sr": "2×10–15",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Reverse pec-fly",
+            "target": "Rear delt (2nd exposure)",
+            "sr": "2×12–15",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Cable face pull",
+            "target": "Traps (2nd) · rear delt",
+            "sr": "2×12–15",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Overhead cable ext (single-arm)",
+            "target": "Triceps long head (2nd)",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Rope pushdown",
+            "target": "Triceps lateral/medial (2nd)",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Incline DB curl 55°",
+            "target": "Biceps long head (2nd)",
+            "sr": "2×8–12",
+            "rir": "1",
+            "tempo": "3-1-X-0",
+            "rest": 75
+          },
+          {
+            "ex": "Seated bicep curl machine",
+            "target": "Biceps short head (2nd)",
+            "sr": "2×10–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 75
+          },
+          {
+            "ex": "Cable front raise (rope)",
+            "target": "Anterior delt (direct)",
+            "sr": "2×10–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          }
+        ],
+        "SAT": [
+          {
+            "ex": "Smith standing calf raise",
+            "target": "Gastrocnemius (2nd)",
+            "sr": "2×10–12",
+            "rir": "1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "Seated calf raise",
+            "target": "Soleus (2nd)",
+            "sr": "2×12–15",
+            "rir": "1",
+            "tempo": "2-2-1-1",
+            "rest": 90
+          },
+          {
+            "ex": "DB RDL (light)",
+            "target": "Hamstrings hip-ext (2nd) · erectors",
+            "sr": "2×10–12",
+            "rir": "2",
+            "tempo": "3-1-1-0",
+            "rest": 90
+          },
+          {
+            "ex": "EZ reverse curl",
+            "target": "Brachialis · forearm extensors",
+            "sr": "2×10–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB wrist curl",
+            "target": "Forearm flexors (2nd)",
+            "sr": "2×12–15",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "DB farmer hold",
+            "target": "Grip · flexors (yielding)",
+            "sr": "2×45 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Seated ab crunch (machine)",
+            "target": "Rectus abdominis (2nd)",
+            "sr": "2×10–12",
+            "rir": "1",
+            "tempo": "3-1-1-0",
+            "rest": 60
+          },
+          {
+            "ex": "Side plank",
+            "target": "Obliques (yielding isometric)",
+            "sr": "2×40 s/side",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Stomach vacuum",
+            "target": "TVA (2nd)",
+            "sr": "2×20 s",
+            "rir": "—",
+            "tempo": "isometric",
+            "rest": 60
+          },
+          {
+            "ex": "Mobility flow",
+            "target": "Hips, T-spine, ankles",
+            "sr": "10 min",
+            "rir": "—",
+            "tempo": "—",
+            "rest": "—"
+          }
+        ],
+        "SUN": []
+      }
+    }
+  ],
+  "deloadRules": [
+    "Deload weeks are template-relative and repeat every season: 4, 8, 12, 19, 25, 30, 36, 42, 48. Sets halve (never below 1 set), load −10–15%, RIR ≥ 4, warm-up unchanged.",
+    "Deloads are scheduled recovery, not lost gains: one-week deloads at the block midpoint cost no measurable growth or strength (Coleman 2024 — trained lifters, 9-wk program; Pancar 2026 — deloads at weeks 4 and 8, similar hypertrophy).",
+    "Week 13 is a transition / re-test week; week 52 is the season taper. Both render like deloads (halved sets) — the taper preserves performance while fatigue dissipates (Travis 2020).",
+    "If a stall flag fires three sessions in a row outside a deload week, the next deload week is the honest fix — do not add volume to break it."
+  ],
+  "progression": [
+    "Double progression, the only progression: hit the top of the rep range at the target RIR on every set → add 2.5–5% load next session; miss the bottom → strip 5%; three stalled sessions → hold load, and the next deload week resets the curve.",
+    "Load is the progress variable. Sets, reps, RIR and rest are fixed by the method — progression never adds fatigue-creep by stealth.",
+    "Ramps: 2–3 ramp-up sets on the first 2 exercises of each session, never near failure, never logged as working sets."
+  ],
+  "nutrition": [
+    {
+      "phase": "B1 Recomp",
+      "train": {
+        "kcal": 2800,
+        "p": 155,
+        "c": 385,
+        "f": 70,
+        "fiber": "30–38"
+      },
+      "rest": {
+        "kcal": 2400,
+        "p": 155,
+        "c": 285,
+        "f": 70,
+        "fiber": "30–38"
+      },
+      "weeklyAvg": "≈ 2743",
+      "balance": "~maintenance"
+    },
+    {
+      "phase": "B2 Neural surplus",
+      "train": {
+        "kcal": 2930,
+        "p": 155,
+        "c": 405,
+        "f": 75,
+        "fiber": "30–38"
+      },
+      "rest": {
+        "kcal": 2560,
+        "p": 155,
+        "c": 315,
+        "f": 75,
+        "fiber": "30–38"
+      },
+      "weeklyAvg": "≈ 2877",
+      "balance": "+~135 kcal/day (+5%)"
+    },
+    {
+      "phase": "B3 Intensity",
+      "train": {
+        "kcal": 2890,
+        "p": 160,
+        "c": 395,
+        "f": 75,
+        "fiber": "30–38"
+      },
+      "rest": {
+        "kcal": 2530,
+        "p": 160,
+        "c": 305,
+        "f": 75,
+        "fiber": "30–38"
+      },
+      "weeklyAvg": "≈ 2838",
+      "balance": "+~95 kcal/day (+3.5%)"
+    },
+    {
+      "phase": "B4 Reveal cut",
+      "train": {
+        "kcal": 2240,
+        "p": 175,
+        "c": 250,
+        "f": 60,
+        "fiber": "30–40"
+      },
+      "rest": {
+        "kcal": 2020,
+        "p": 175,
+        "c": 195,
+        "f": 60,
+        "fiber": "30–40"
+      },
+      "weeklyAvg": "≈ 2208",
+      "balance": "rate-sized (−0.5–0.8%/wk)"
+    }
+  ],
+  "routine": [
+    "Daily: morning body weight (post-void) → track the 7-day rolling average.",
+    "Daily: hit your protein floor (computed for your body in the Today tab — never below 1.6 g/kg scaled); sleep 7–9 h.",
+    "Every session: log load × reps × RIR for every working set — the app prescribes the next load from them (double progression).",
+    "6 training days (MON–SAT); Sunday is rest, morning weight, and the weekly waist measurement (navel, relaxed exhale).",
+    "Every muscle is trained 2–3×/week (frequency is a distribution device — at equal weekly volume it does not change growth; Boutagy 2026, Hamarsland 2021).",
+    "One method for every body: the planner is a pure function of the program week — never sex, weight, or body fat.",
+    "Warm-up: guided rope + ramp-ups inside the session (3–5 min) — no interference with growth at this dose (Conceição 2026).",
+    "Monthly (same day & conditions): waist · shoulders (widest delt, arms down) · chest (nipple line) · arm relaxed + flexed · thigh · photos front/side/back.",
+    "Continuously: the app re-estimates TDEE from your weight trend (adaptive thermogenesis) — log weekly to keep it learning.",
+    "Ratio checkpoints (weeks 26 & 52, repeating every season): recompute shoulder:waist; if off-track, extend the timeline honestly."
+  ],
+  "rate": [
+    "Honest growth ceilings (confidence-flagged): untrained whole-muscle growth ≈ 5–20% in 12 weeks depending on muscle and measurement (MRI-grade: quadriceps +4.9–7.1%, elbow flexors +17–22%, gluteus maximus +9%); trained lifters gain markedly less and year-2 gain is ~half of year-1 (MPS dampens with training age — Damas 2015).",
+    "The tape is the slow instrument: circumference measurement error is ~2.4–3% (Nel 2024), so girth change becomes tape-visible only across months of accumulated growth — read the ratio monthly, not weekly.",
+    "Specific tension (force per area) moves little (+9% long-term — Maden-Wilkinson 2019); size, not 'density', carries the V-taper.",
+    "No PED claims, no medical claims — this is an educational tool."
+  ],
+  "nutritionNotes": [
+    "Training day = Mon–Sat · Rest day = Sun. BMR/TDEE are computed from your profile (Mifflin-St Jeor, or Katch-McArdle when body-fat is known) × your activity preset — then learned from your weight trend.",
+    "Phase balances: B1 maintenance · B2 small surplus (+5%) · B3 smaller surplus (+3.5%) · B4 rate-sized cut. Surpluses are deliberately minimal — force, not bodyweight, is the goal. Your weekly average is computed in the Fuel card.",
+    "Protein floor: never below 1.6 g/kg of your scaling weight (personal — shown in the Today tab). Protein density by phase: 2.15 / 2.15 / 2.22 / 2.43 g/kg; deficits use 2.4 g/kg scaled or 2.7 g/kg lean.",
+    "Macro check: kcal ≈ 4×protein + 4×carbs + 9×fat (the engine keeps this identity for everyone).",
+    "When the 3-week weight trend misses the phase rate: the controller steps calories ±5% of TDEE (mostly carbs); protein is always held fixed."
+  ],
+  "honesty": [
+    "The 1.55 shoulder:waist ratio is the first milestone; 1.618 is a direction, not a deadline. Expect the tape to move over months, and only above its ~3% measurement error.",
+    "Growth happens between sessions, not during them; the deload weeks are part of the method, not a pause of it.",
+    "The workout is identical for every body and unchanged by nutrition — only fuel adapts (Aggressive Cut included: it changes calories, never a workout).",
+    "Muscles grow at different rates (gastrocnemius is stubborn; elbow flexors are generous); the plan gives the stubborn ones their evidence-backed tier, not a promise.",
+    "Nothing here is medical advice. The app is an educational tool; data stays on your device."
+  ],
+  "deloadNotes": {
+    "4": "First deload: sets are already halved below, RIR ≥ 4. Volume tiers resume at week 5 exactly where they left off.",
+    "8": "Deload. Imaging-grade growth has been underway since week 2–4 — keep the tape to the monthly schedule.",
+    "12": "Deload + block-1 wrap: week 13 is the transition/re-test week before accumulation.",
+    "19": "Deload (block 2).",
+    "25": "Deload (block 2).",
+    "30": "Deload — block 2 closes; accumulation becomes intensification with the same volume and tighter RIR.",
+    "36": "Deload (block 3).",
+    "42": "Deload (block 3).",
+    "48": "Deload — block 3 closes; the reveal block begins at the minimum effective dose."
+  },
+  "weekNotes": {
+    "1": "Block 1 begins: loads are chosen by RIR from day one — no max testing, ever. Log every working set; the app prescribes the next load.",
+    "4": "First deload: sets are already halved below, RIR ≥ 4. Volume tiers resume at week 5 exactly where they left off.",
+    "8": "Deload. Imaging-grade growth has been underway since week 2–4 — keep the tape to the monthly schedule.",
+    "12": "Deload + block-1 wrap: week 13 is the transition/re-test week before accumulation.",
+    "13": "Transition / re-test: halved sets, honest loads. Re-baseline fuel from the last 4 weekly logs before block 2.",
+    "19": "Deload (block 2).",
+    "25": "Deload (block 2).",
+    "30": "Deload — block 2 closes; accumulation becomes intensification with the same volume and tighter RIR.",
+    "36": "Deload (block 3).",
+    "42": "Deload (block 3).",
+    "48": "Deload — block 3 closes; the reveal block begins at the minimum effective dose.",
+    "52": "Taper / re-test week. The season repeats: week 53 = year-2 week 1 with re-baselined fuel."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "_comment": "THE ORACLE · tests/fixtures/canonical-equipment.json — the APPROVED BASELINE fixture (v5.2.1 name-integrity pass). Transcribed character-for-character from the task letter's §1 REFERENCE EQUIPMENT LIST — the user's gym inventory, as given: casing, spacing, slashes and word order preserved verbatim. Item 6 carries U+2011 NON-BREAKING HYPHEN (written as \\u2011 for byte-obviousness); item 14 carries the ordinary ASCII hyphen U+002D — the two are distinct on purpose. This fixture is the SOLE permitted equipment-name literal outside the canonical module (app/src/lib/equipment.ts). No app code may import it — only the test battery reads it. The byte-exact guard compares the shipped EQUIPMENT array to THIS file; a guard reading its expectations from the module under test would be tautological and could never catch a rename.",
+  "items": [
+    { "id": "1",  "name": "seated leg extension and leg curl machine" },
+    { "id": "2",  "name": "plate-loaded seated chest press machine" },
+    { "id": "3",  "name": "adjustable decline abdominal bench" },
+    { "id": "4",  "name": "cable crossover / functional trainer machine" },
+    { "id": "5",  "name": "hip abductor/adductor machine" },
+    { "id": "6",  "name": "chest\u2011supported row machine" },
+    { "id": "7",  "name": "pec deck / rear delt fly machine" },
+    { "id": "8",  "name": "Prone Leg Curl Machine" },
+    { "id": "9",  "name": "Olympic flat bench press station" },
+    { "id": "10", "name": "assisted chin-up and dip machine" },
+    { "id": "11", "name": "lat pulldown and seated cable row machine" },
+    { "id": "12", "name": "3D Smith hip thrust machine" },
+    { "id": "13", "name": "plate-loaded iso-lateral chest press machine" },
+    { "id": "14", "name": "chest-supported seated row machine" },
+    { "id": "15", "name": "leg extension / leg curl machine" },
+    { "id": "16", "name": "selectorized seated leg press machine" },
+    { "id": "17", "name": "45-degree hack squat machine" },
+    { "id": "18", "name": "Commercial Half Rack" },
+    { "id": "19", "name": "plate-loaded belt squat machine" },
+    { "id": "20", "name": "45-degree leg press" },
+    { "id": "21", "name": "plate-loaded seated bicep curl machine" },
+    { "id": "22", "name": "plate-loaded seated abdominal crunch machine" },
+    { "id": "23", "name": "plate-loaded seated calf raise" },
+    { "id": "24", "name": "Commercial Smith machine paired with an adjustable weight bench" },
+    { "id": "25", "name": "hyperextension bench" },
+    { "id": "26", "name": "Common gym equipment (dumbbells, barbells, EZ bars, flat/incline/decline benches, etc.)" }
+  ]
+}

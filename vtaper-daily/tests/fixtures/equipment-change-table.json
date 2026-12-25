@@ -1,0 +1,97 @@
+{
+  "_comment": "THE CHANGE TABLE - tests/fixtures/equipment-change-table.json (v5.2.1 name-integrity pass; EXTENDED by the v5.2.2 note-integrity pass). Canonical-name changes: ZERO - the user's 26 names ship as given (the approved baseline = tests/fixtures/canonical-equipment.json byte-exact). This ledger records every SANCTIONED difference the passes apply on derived/copy surfaces, each with its necessity class (a=FACTUAL ERROR, b=ENCODING IMPOSSIBILITY, c=RENDERING/INTEGRITY DEFECT, d=USER-DIRECTED), its reason, its evidence and every surface it touches. NOT admissible and never used here: brand removal, biomechanical precision, casing/punctuation tidying, appendix matching, deduplication, stylistic preference. The change-table completeness guard (engine sections 78 + 79) asserts the count of canonical-name rows is zero and that every row carries class+reason+surfaces - an undocumented difference fails the build.",
+  "rows": [
+    {
+      "id": "C1",
+      "class": "b",
+      "class_label": "ENCODING IMPOSSIBILITY",
+      "surface": "the protocol PDF's text layer, appendix row #6 only (the one canonical string carrying U+2011)",
+      "from": "chest‑supported row machine (U+2011 non-breaking hyphen, the data form)",
+      "to": "chest-supported row machine (ASCII U+002D hyphen, the PDF text-layer render)",
+      "reason": "the house PDF writer (app/scripts/make-protocol-pdf.mjs) is a zero-dependency base-14 Helvetica writer with WinAnsiEncoding, which has no U+2011 glyph; the writer's Unicode→WinAnsi MAP carries the only possible rendering (0x2011 → '-'). The DATA stays byte-exact everywhere else — equipment.ts, the UI, the set-log CSV, the JSON backup, the fixture (U+2011 preserved); only the affected PDF rendering substitutes.",
+      "evidence": "WinAnsiEncoding has no U+2011; U+2011 decomposes by COMPATIBILITY to U+2010 (Unicode; fileformat.info U+2011 entry), and NFC/NFD preserve it while NFKC/NFKD would destroy it (Unicode TR15 §241–244) — the writer neither normalizes nor embeds a U+2011-capable font, so it transliterates. Tested: the extraction of the regenerated PDF carries the ASCII hyphen in row #6 while the fixture + module + JSON round-trip carry U+2011.",
+      "surfaces": [
+        "app/public/docs/V-Taper_12-Month_Protocol.pdf",
+        "app/out/docs/V-Taper_12-Month_Protocol.pdf",
+        "the appendix row #6 as rendered (not the extracted text source, which keeps U+2011 byte-exact)"
+      ],
+      "effect": "the PDF's appendix row #6 shows an ordinary hyphen; every app surface shows the true U+2011",
+      "rollback": "embed a TTF subset carrying U+2011 in the house writer, then delete this row and assert extraction preserves U+2011"
+    },
+    {
+      "id": "C2",
+      "class": "d",
+      "class_label": "USER-DIRECTED (the one sanctioned copy change, §4.6)",
+      "surface": "the Equipment editor's substitute-input placeholder (UI copy)",
+      "from": "e.g. Prime Fitness Incline Press (v5.1.0) / per-item `e.g. ${item.altMachine}` (v5.2.0, e.g. 'e.g. converging incline press machine')",
+      "to": "e.g. chest press machine, bands, pull-up bar",
+      "reason": "explicit instruction in this task (§4.6): replace the Alternative Equipment placeholder with the brand-neutral fixed string showing the range of acceptable inputs (machine / bands / pull-up bar). Keep the 64-char cap and the live sanitizer unchanged; the string contains no digits.",
+      "evidence": "the task letter §4.6 verbatim; asserted in the v521 UI + live gates (placeholder === the exact string, no digits).",
+      "surfaces": [
+        "app/src/components/Equipment.tsx (placeholder attr)",
+        "verify-ui-v521.cjs",
+        "verify-live-v521.cjs",
+        "tests/engine.test.mjs §78"
+      ],
+      "effect": "the substitute input's placeholder is the fixed brand-neutral example string",
+      "rollback": "restore the per-item altMachine placeholder (the v5.2.0 form)"
+    },
+    {
+      "id": "C3",
+      "class": "a",
+      "class_label": "FACTUAL ERROR (planner-derived)",
+      "surface": "whitelist item #18's usage label (the editor row, the appendix row, the suite's shipped-label assertion)",
+      "from": "Core (the v2.1 neural-era appendix row: 'Core: Thu barbell RDL; barbell-hip-thrust fallback anchor')",
+      "to": "Fallback (computed from actual slot usage: NO planner slot maps to #18 in any mesocycle - the barbell RDL runs on #26's implements; the rack anchors barbell loading and #12's hip-thrust pain alternative)",
+      "reason": "a label is a fact too (the v5.2.2 task, Job 1): Core requires at least one slot in every mesocycle; EX_EQUIPMENT maps no slot to the rack, so the shipped Core label was prose carried forward from the neural-era appendix, not a fact of the live plan.",
+      "evidence": "the planner-derived truth table (app/scripts/derive-equipment-facts.mjs over planner.json + EX_EQUIPMENT): zero slots for #18 across all four mesocycles; the classification guard (engine 79) re-derives it from planner.json on every suite run.",
+      "surfaces": [
+        "app/src/lib/equipment.ts (the use field is REMOVED - the label is now computed by lib/equipmentFacts.ts)",
+        "app/src/components/Equipment.tsx (computedUse)",
+        "protocol_extracted.txt appendix row #18",
+        "the regenerated PDF",
+        "tests/engine.test.mjs (the USES sequence assertion, rewritten)"
+      ],
+      "effect": "the editor row and the appendix render 'Fallback' with the honest no-slot rationale; nothing else changes (no slot, no set, no name).",
+      "rollback": "add a planner slot mapped to #18 (a training change - not sanctioned) or re-pin the label by hand (would fail the classification guard)"
+    },
+    {
+      "id": "C4",
+      "class": "a",
+      "class_label": "FACTUAL ERROR (planner-derived)",
+      "surface": "the factual content of the 26 'Why this was chosen' notes and the appendix 'Use in this plan' column",
+      "from": "hand-transcribed neural-era prose (worked defects: #24 'Incline press (Mon/Fri)' vs the live Mon-only incline + Tue/Sat calf; #11 'Mon/Wed/Fri pulldowns' / 'three weekly exposures' vs the live Mon + Fri; #9's '2-5-rep' retired rep range; #5's '2 light Sat glute-med sets' vs no live Saturday slot; #22's hand-typed '4-set cap')",
+      "to": "generated facts (lib/equipmentFacts.ts: factualClause/computedUse from planner.json + EX_EQUIPMENT) + bounded day-free editorial rationale (equipment.ts rationale field)",
+      "reason": "the v5.2.2 task objective: one source of truth for facts (the planner), one bounded editorial layer for rationale (the live edition's own reasoning); any note stating days, exercises, rep ranges or frequency must be re-derived from planner.json or it is a defect.",
+      "evidence": "the drift table + the planner-derived truth table (the v26 report, sections 1 and 2); the note-fact guard (engine 79) re-derives the day/exercise/rep-range set per item from planner.json with the test's own formatter and asserts the rendered clause equals it - a hand-typed day fails the build.",
+      "surfaces": [
+        "app/src/lib/equipment.ts (note field -> rationale)",
+        "app/src/lib/equipmentFacts.ts (NEW - the single generator)",
+        "app/src/components/Equipment.tsx (renders the generated clause + rationale)",
+        "protocol_extracted.txt (26 regenerated appendix rows, via app/scripts/gen-appendix-usage.mjs)",
+        "the regenerated PDF"
+      ],
+      "effect": "every day/exercise/rep-range claim the product renders about a whitelist item is a rendering of the planner-derived table; retired vocabulary never appears as a current reason.",
+      "rollback": "none admissible - hand-typing facts is the defect this row removes"
+    },
+    {
+      "id": "C5",
+      "class": "d",
+      "class_label": "USER-DIRECTED (the placeholder retirement)",
+      "surface": "the Equipment editor's substitute-input placeholder (UI copy)",
+      "from": "e.g. chest press machine, bands, pull-up bar (the v5.2.1 fixed string; v5.1.0 originally 'e.g. Prime Fitness Incline Press')",
+      "to": "(none - the attribute is absent; the field renders empty until the user types)",
+      "reason": "explicit instruction in the v5.2.2 task (Job 4): the Alternative Equipment field carries NO example. The label already states exactly what belongs in the field; an example anchors the user on a brand or a machine class and is not needed. Do not replace it with any example, brand, machine class, implement list or generic 'e.g.' of any kind.",
+      "evidence": "the task letter Job 4 verbatim; the no-example guard (engine 79) asserts the input has no placeholder text and no example construction in its label/helper/aria/adjacent copy; the v522 UI + live gates assert the empty field renders.",
+      "surfaces": [
+        "app/src/components/Equipment.tsx (placeholder attribute removed)",
+        "verify-ui-v522.cjs",
+        "verify-live-v522.cjs",
+        "tests/engine.test.mjs (the rewritten former placeholder assertions in 77/78 + the new 79 guard)"
+      ],
+      "effect": "the unfilled field is visually empty; the label alone carries the instruction; the 64-char cap, the live sanitizer, the sparse-override contract, the '(Sub: not set)' fallback, the set-log stamping and the reset flow are unchanged",
+      "rollback": "restore a placeholder (would fail the no-example guard)"
+    }
+  ],
+  "canonical_name_changes": 0
+}

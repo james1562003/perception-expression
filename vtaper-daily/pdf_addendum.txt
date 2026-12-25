@@ -1,0 +1,783 @@
+
+================================================================================
+V-TAPER PROTOCOL - TEXT EDITION (audited v2.0) + ADAPTIVE SYSTEM ADDENDUM (v5.2.2)
+================================================================================
+
+HOW TO READ THIS DOCUMENT IN THE ADAPTIVE APP
+---------------------------------------------
+This is the audited 52-week SEASON TEMPLATE. The app no longer treats it as a
+12-month deadline: the program clock is unbounded, and week 53 is simply
+Season 2 - week 1. The exercise menu, phase structure and deload cadence repeat
+every season; fuel, rate targets and load progression adapt to the person.
+
+ONE WORKOUT FOR EVERY BODY
+--------------------------
+The 6-day split, exercises, sets, reps, RIR, tempos and deloads depend ONLY on
+the program week - never on sex, body weight or body fat. A 30%-body-fat
+beginner runs the exact same training as a lean one. Aesthetic specialization
+and relative-strength biasing come from volume/intensity/selection within the
+template, never from omitting a muscle group or sub-component. All 11 groups
+and every sub-head / dual-joint function are trained in EVERY mesocycle, with
+the yielding isometric holds (Pallof, side plank, vacuum, farmer hold)
+carrying the frozen waist safeguard, grip and anti-rotation. Overcoming
+isometrics were REMOVED in v5.0 (see the v5.0 section below).
+
+NUTRITION THAT ADAPTS TO THE PERSON
+-----------------------------------
+Calories/protein/carbs/fat are computed from a 6-field profile (sex, age,
+height, weight, activity preset, training age), improved by optional body-fat
+and waist data (U.S. Navy tape estimate built in), and then LEARNED from the
+user's own weekly weight trend (+ optional logged intake). High-body-fat users
+are routed into a nutrition-only deficit (same workouts) until they lean out;
+the reveal phase then shows the muscle that was built underneath.
+
+v4.7.1 VERIFICATION & DOCUMENT-RECONCILIATION PASS (previous edition)
+-----------------------------------------------------------------
+1. The UI shipped with v4.7.0 was verified END-TO-END on the real rendered
+   production build (static export served over HTTP; Chromium at 390x844,
+   fresh install): the opt-in toggle + informed-consent confirmation panel,
+   save blocked without the confirmation, both named refusal paths
+   (medical-supervision flag, disordered-eating history), the Today
+   aggressive banner + the weekly muscle-preservation status + the week-8
+   diet break, and the Rules sections (aggressive copy + the full 17-row
+   parameter and 28-row engine-constant tables, uncut at the 520px column).
+   Screenshots are archived with the v13 report.
+2. Documentation drift fixed honestly. The PDF cover still said v4.6.0
+   while the app shipped v4.7 (this addendum already carried the v4.7
+   engine); and Section D / C8 still taught the retired calendar-driven
+   nutrition as LIVE content: the fixed-kcal phase table, the +/-150 kcal
+   adjustment rules, the scheduled M12 cut and the waist-triggered cut
+   fix. D and C8 are now reconciled to the LIVE engine (state-driven
+   routing, rate controller +/-5%/wk with the +/-15% cap and no calendar
+   resets, the always-on waist and lean guards, the measurement scheduler,
+   the aggressive constrained optimum); the v2.0 client case is retained as
+   explicitly labeled history. The version chain (package, lockfile,
+   APP_VERSION, README, changelog, PDF cover, this header) is synced to
+   4.7.1 and a drift-guard now asserts it every test run.
+3. The engine, the training planner and all guard math are UNCHANGED (this
+   pass verified and reconciled; it did not modify the engine). The full
+   engine suite re-runs green; the 156-week and 520-week simulations
+   re-run with every weekly invariant holding.
+
+v4.7 AGGRESSIVE MUSCLE-SPARING CUT (engine edition - OPT-IN)
+-----------------------------------------------------------
+1. AGGRESSIVE CUT MODE is an explicit opt-in (profile toggle + informed-consent
+   confirmation), OFF by default and never a default behavior. For a user who
+   names a target body-fat %, the engine computes the FASTEST rate of fat loss
+   that still preserves lean mass - a CONSTRAINED OPTIMUM, not "cut without
+   limit": maximize weekly fat-loss rate subject to projected lean loss <=
+   0.3% of lean mass per week (the muscle-preservation threshold).
+2. The deficit every week is the minimum of four constraints, and the binding
+   one is REPORTED with its magnitude (silent clamping is a defect):
+   the Alpert fat-transfer ceiling (fat mass x 68 kcal/day - the hard physical
+   limit on fat-derived energy; beyond it the shortfall is taken from lean
+   tissue), the Forbes partition bound (lean share of any weight change =
+   10.4/(FM+10.4) kg - the leaner the body, the more of the deficit is paid in
+   lean mass), the athlete rate cap (<=1.0%/wk; 0.75 within 6 points of the
+   target; 0.5 within 3 - Garthe 2011: 0.7%/wk preserved lean mass and
+   performance, 1.4%/wk did not; Helms 2014), and the energy floor (BMR x 1.05
+   and 1500/1200 kcal absolute - the floor STAYS in aggressive mode: it
+   protects metabolism and adherence, not just safety).
+3. Refused - with the guard named and a clinician referral - for: age < 18,
+   pregnancy or breastfeeding, medical-supervision flag, disordered-eating
+   history, BMI < 18.5, or a target at/below the sex-specific essential-fat
+   floor (5% M / 12% F). The engine NEVER runs an aggressive cut into
+   essential-fat territory; the leanness floor still overrides the target
+   exactly as in v4.6. A BMI-based body-fat estimate can never size it.
+4. The workout never changes - cutting changes FUEL, never the training
+   (heavy lifting is exactly what preserves muscle in a cut). Protein is held
+   FIXED at the muscle-sparing dose (2.3-3.1 g/kg fat-free mass; Helms 2014;
+   Refalo/Trexler/Helms 2025; ISSN 2026) while calories move, including
+   through the maintenance hold at the target.
+5. THE MUSCLE GUARD: lean mass is tracked as a trend (the same smoothing
+   window as body fat). Lean eroding beyond the tolerance while the scale
+   falls SOFTENS the deficit (x0.75) and then PAUSES it - "scale down,
+   readings flat" means the weight coming off is not fat. The 3-week weight
+   trend leaving the muscle-sparing band steps calories +/-5%/wk (cap +/-15%);
+   protein never moves. A weekly muscle-preservation status surfaces fat vs
+   lean, not just scale weight.
+6. Refeeds and the hold: a maintenance refeed lands every ~8th deficit week
+   (MATADOR favored intermittent restriction; ICECAP found mostly endurance
+   effects - the synthesis is mixed; kept for adherence, honestly framed; the
+   break pauses the deficit clock, it does not cancel it). On two concordant
+   fresh readings at/below target + tolerance the mode flips to maintenance
+   (0% balance) with the protein held, and re-enters only beyond the +2.5
+   point margin - weight noise cannot flap it. The projection is a RANGE with
+   a conservative upper bound (x1.4 fresh / x1.8 stale) - a direction, not a
+   deadline.
+7. Honest disclosure, not softened: aggressive cutting near an already-lean
+   body trades speed for muscle-preservation risk; the fastest muscle-sparing
+   rate is slower than the fastest possible rate; fatigue, strength and
+   hormonal markers may dip; the engine will slow itself if muscle is being
+   lost. Educational tool - not medical advice. Anyone with a medical
+   condition, on medication, or with an eating-disorder history must be
+   clinician-guided.
+8. Verification: 472 engine assertions green (was 351), TypeScript clean,
+   production build clean; the 156-week (2-body) and 520-week (4-body, incl.
+   an aggressive-cut body) simulations re-run with new weekly invariants -
+   no deficit below the energy floor, no rate above the derived ceiling, no
+   lean erosion past the tolerance at any week - all held across 2,080
+   decade-scale plans.
+
+v4.6 GOAL-DRIVEN RECOMPOSITION ENGINE (previous edition)
+-----------------------------------------------------
+1. TARGET BODY-FAT % is now a first-class input (onboarding + edit profile +
+   backup import), validated against SEX-SPECIFIC essential fat (5% M / 12% F
+   - rejected below, warned below 10% M / 18% F). Empty target defaults to the
+   sex-specific reveal midpoint (12% M / 21% F).
+2. ONE state-driven recomp mode - no bulking phase, no cutting phase. The
+   freshest estimate vs the target sets the DIRECTION of energy flow: clearly
+   above target -> a rate-sized deficit that TAPERS as the estimate approaches
+   the target; at/near target (within the +/-3-4% tape error, tolerant,
+   concordant-readings hysteresis) -> maintenance with recomposition
+   continuing; below target -> maintenance or a small neural surplus. A target
+   above the current reading can never produce a deficit. Safety flags, BMI
+   <18.5 and the leanness floor (10% M / 18% F, every week) override any
+   target, and the engine names the guard that held.
+3. The old calendar-driven M12 cut is retired: without body-state data the
+   reveal phase holds maintenance instead of cutting an unknown body. Phase
+   balances apply only WITHIN the direction set by the body state.
+4. Deficit physics stated exactly: 7,700 kcal/kg is the ADIPOSE-TISSUE density
+   (87% lipid, not pure fat's 9,400); total fat stores x 7,700 are the
+   mobilizable RESERVE (context only - never divided by days as an intake
+   target, rejected explicitly in tests and UI copy); any daily deficit is
+   capped by the Alpert fat-transfer ceiling (fat mass x 68 kcal/day); the rate
+   comes from Garthe 2011 / Helms 2014 bands scaled to body fat. Every clamp
+   that binds the deficit is REPORTED with its magnitude - silent clamping is
+   a defect.
+5. Measurement layer: Navy (Hodgdon-Beckett) tape estimate with typed failure
+   guards and the +/-3-4% error model made explicit (tolerances, smoothing,
+   projection width x1.4 fresh / x1.8 stale); readings median-smoothed over 8
+   weeks; goal-reached and deficit re-entry need CONCORDANT readings so a
+   single noisy measurement cannot flap the engine. A re-measurement scheduler
+   (weekly / biweekly / monthly, default monthly) exposes the next due week,
+   overdue nudges and a freshness grade; stale estimates never tighten the
+   deficit. A BMI/age/sex regression (Deurenberg) exists as a LOW-confidence
+   last resort ONLY at BMI >= 30 - it routes gently, never sizes an aggressive
+   deficit, and never feeds BMR or protein math.
+6. New guards: the lean guard applies in EVERY week (was the M12 cut only);
+   the waist guard is always on (any surplus); a NO-PROGRESS guard pauses a
+   deficit after 12+ weeks when the scale fell but the readings did not improve
+   (lean erosion / measurement drift); borderline-underweight BMI bodies
+   (18.5-19.5) that are not genuinely adipose hold maintenance instead of
+   micro-cutting across the line.
+7. The persistent rate controller now segments on the ENERGY POLICY, not the
+   calendar phase: a maintenance-direction body keeps ONE calibration segment
+   across all phases; nothing resets at a phase boundary unless the target
+   genuinely changed. Multi-year memory is uncapped, as before.
+8. Verification: 351 engine assertions green (was 243), TypeScript clean,
+   production build clean; the 156-week and 520-week (10-year) simulations
+   re-run in the goal-driven mode with new invariants (no deficit while the
+   direction is maintenance/surplus; taper near the target; scheduler fields
+   finite) - all held across 1,560 decade-scale plans.
+
+v4.2 CONSISTENCY & RESEARCH REFRESH (previous edition)
+--------------------------------------------------
+1. Rendered-text consistency: the Rules tab now states the NEURAL engine values
+   everywhere (standard phases 0 / +5% / +3.5% / rate-sized lean-guarded cut;
+   novice surplus +0.1-0.25%/wk; rest NEVER reduced in any year). Stale
+   hypertrophy-edition numbers (+8.7% / +6.9%, "tighter RIR and rest", old block
+   labels) were removed and a regression test now guards against drift.
+2. Coverage-audit labels use the live block names (B1 Foundation, B2
+   Accumulation, B3 Intensity, B4 Reveal).
+3. Added a verified "Evidence anchors - 2025-2026 research refresh" section to
+   the Rules tab: Pelland 2025/2026 dose-response meta-regressions (Sports Med
+   56:481-505), Refalo/Trexler/Helms 2025 protein x FFM meta-regression, Aragon
+   et al. 2026 ISSN position stand (JISSN), Oranchuk 2019 isometrics review,
+   Schoenfeld 2017 load specificity, Bohm 2015 tendon adaptation, Garthe 2011
+   loss rates, Behm 2016 stretching, Van Every 2025 hypertrophy mechanisms,
+   Bickel 2011 maintenance dosing, 2024 Adult Compendium rope METs, and the
+   adaptive-TDEE accuracy literature. All re-verified against primary sources.
+4. Independent re-verification: TypeScript clean, full engine suite green,
+   156-week (3-year) simulation re-run end-to-end (100 kg / 30% BF -> ~84 kg /
+   ~10.5% BF, identical 6-day split throughout, no 12-month wall).
+
+v4.8 THE TAPE TIER, THE HONEST LADDER, THE EXPLICIT COMMIT, THE CONSENT TIER (previous edition)
+------------------------------------------------------------------------------------------
+1. TAPE-DERIVED BODY FAT, AUTO-COMPUTED. Neck (and hip for the female
+   equation) enter the onboarding first screen AND the weekly log grid. When
+   no stated body-fat % exists, a U.S. Navy estimate is computed LIVE every
+   week from the freshest waist+neck(+hip) across weekly log then profile -
+   never stored as a reading (a derived value must never masquerade as user
+   truth). Source ladder: logged % > profile % > tape > BMI regression (BMI
+   >= 30 only) > unknown. The manual estimate button is REMOVED: with the
+   tape tier it was redundant and actively harmful (it laundered model output
+   into the log). The tape estimate carries the +/-3-4% method error, ranks
+   below any stated %, and goes stale with its waist input.
+2. MEALS PER DAY 2-8. The protein-pacing preference extends to 8 feedings
+   (Auto or 2-8). Daily total is primary, distribution secondary; below
+   ~0.3 g/kg per meal an honesty note fires (non-blocking, totals unchanged).
+3. PROFILE REVIEW + SYNC + THE EXPLICIT WEEKLY COMMIT. The profile is the
+   stated baseline; the weekly log is the ground truth that supersedes it in
+   every engine read - nothing writes the profile silently. Convergence is
+   explicit: Edit profile pre-fills fields from the freshest committed logs
+   ("from your week N log - save to adopt"), and a one-tap sync adopts them
+   (an adopted body-fat keeps its SOURCE week - syncing never makes a stale
+   reading fresh). A 12-week review clock (profileSync.lastReviewWeek)
+   prompts non-blockingly when due. The weekly grid now stages edits until
+   "Save week" commits the whole week atomically (Discard restores exactly;
+   switching with unsaved edits prompts - never silent loss).
+4. ACCEPTED MUSCLE LOSS TIERS (aggressive cut only, opt-in). A three-value
+   enum - Protective 0.3% / Balanced 0.45% / Maximal 0.6% of lean mass per
+   week - scales the Forbes partition bound and the muscle-guard thresholds
+   the user consents to. Anchored on the two measured arms of Garthe 2011
+   (0.7 %BW/wk preserved lean mass; the 1.0-1.4 %BW/wk arm kept DEXA lean
+   statistically unchanged); the middle tier is an explicit DESIGN
+   interpolation. Protein NEVER changes with the tier, and every hard rail
+   stays tier-invariant: energy floor, Alpert ceiling, the 1.0 %BW/wk rate
+   cap, the safety refusals, essential-fat and leanness floors, no-progress
+   guard, 8-week diet-break cadence, the maintenance hold, and the BMI-
+   estimate exclusion. When a hard rail binds, the tier buys no extra speed
+   and the copy says so.
+5. WORKED-EXAMPLE DE-IDENTIFICATION. The protocol head no longer carries a
+   client metric line; the worked example is framed as synthetic illustrative
+   values - the app computes every target from the user's own numbers.
+
+v4.9 THE FIELD-STUDY INSTRUMENT (previous edition)
+----------------------------------------------
+1. A PURE ANALYSIS SCRIPT. scripts/analyze-field-study.mjs (zero dependencies,
+   deterministic - no clock in the scoring path; the same input file always
+   yields a byte-identical report) reads the calibration export the app's
+   Log -> Backup button produces and scores the four criteria pre-registered
+   BEFORE any data existed: (a) at least 70% of weeks inside the predicted
+   rate band or with the controller opposing the deviation; (b) median
+   adaptive-TDEE error vs the logged energy balance within 150 kcal/day; (c)
+   the tape-tier body-fat estimate within 4 points of a reference measurement
+   (DEXA or 4-site calipers) - with NO reference in the file, criterion (c)
+   reports NOT ASSESSED, never a silent pass and never a fail; (d) the
+   data-grade ladder never silently regresses a previously-earned grade.
+2. THE SYNTHETIC BASELINE. A deterministic synthetic 12-week dual-scenario
+   trial (one honest-adherence-drift body, one dishonest-logging body - the
+   user eats the engine target but logs +12%) proves the pipeline separates
+   "the engine is wrong" from "the log is wrong": the honest run passes all
+   four criteria; the dishonest run fails (b) with the hand-derived median
+   error while the observed rate stays in-band (the body followed the
+   target). Archived under download/v16-artifacts/synthetic-trial/ with the
+   generation command. SYNTHETIC != PHYSIOLOGY: this validates the tooling
+   only - parsing, residual algebra, criterion scoring, determinism. No
+   physiological constant is upgraded by it; physiology waits for real
+   n=1 runs.
+3. CONTRIBUTE YOUR DATA. The Rules tab carries a "Field Study - contribute
+   your data" section with the exact steps and the command; the engine ships
+   calibrated math and unvalidated physiology-in-you, and one person is one
+   data point. Results update the project's confidence notes in a LATER
+   pass - never the one that collects the data.
+
+v4.1 PRODUCTION FIXES (previous edition)
+------------------------------------
+1. Hydration anchor now actually capped at 4 L/day (33 ml/kg overshoots at
+   extreme body weights; the cap existed as a note but not in the value).
+2. Essential-fat floor now scales with the LEAN REFERENCE weight, not total
+   body weight (a 180 kg user is no longer prescribed 108 g fat by default).
+3. LEAN GUARD: the annual reveal cut no longer pushes an already-lean user
+   below the typical reveal range. At/below 10% (M) / 18% (F) the cut phase
+   holds maintenance; near it, the rate softens to -0.3%/week. The rate
+   controller reads the same guarded band, so it never forces a loss the
+   guard cancelled.
+4. Fixed four missing imports that crashed the Rules/Today/Train/Log tabs
+   (blockShort, blockLabel, navyBodyFat). TypeScript now compiles clean.
+
+WARM-UP
+-------
+The separate weekly jump-rope conditioning cycles are REMOVED. Rope lives in
+the daily warm-up section (3-5 min) inside a RAMP structure: 2 min easy rope
+-> dynamic forward bend / backward bend / side twist / deep squat -> day-
+specific activation -> 3-5 min rope -> potentiation primer -> ramp-up sets. Static
+stretching moved to the optional post-session cooldown. See the Warm-up tab.
+
+The full audited protocol text follows on the next pages.
+
+
+
+
+
+
+v4.10 · THE DUAL-DOSE (D2) MODE — HISTORY (the opt-in mode was REMOVED in v5.0)
+
+HISTORY — as shipped in v4.10.0. In v5.0.0 the D2 opt-in mode was REMOVED (one
+training method, no selector; the growth channel became the core plan itself).
+The text below is retained as the historical record of that edition.
+A second, strictly opt-in TRAINING mode is now available from the Train tab:
+"DUAL-DOSE (D2) — maximal growth + power-per-kg", a 12-week evidence-derived
+window. The complete findings matrix (every decision variable, every opened
+source with effect sizes), the search log, the one-method ranking table with
+rejected alternatives, and the Appendices A/B/C ledgers live in the project
+report file (vtaper-enhancement-report-v17.md) and in the app's Rules tab
+("Dual-Dose (D2)" section) with the live citation chain — they are NOT
+duplicated here. This addendum only points to them.
+
+What the mode is, in one paragraph: a 6-day Push/Pull/Legs x2 split giving
+every muscle two weekly exposures — a POWER channel (4-6 heavy sets of 3-5
+reps, RIR 2-3, maximal concentric intent, 3-4 min rests) sized to the
+measured strength-saturation dose (Pelland 2026: beyond ~5 fractional sets
+per muscle per week, additional sets do not consistently add strength), plus
+a GROWTH channel (6-8 sets of 6-10 reps, RIR 1-2, stretch-position emphasis)
+riding the hypertrophy high-efficiency tier (5-10 fractional sets). The
+dual-objective trade-off rule is explicit: in-set fatigue buys hypertrophy
+(b = +0.006 per velocity-loss unit) while it costs jump height (b = -0.040)
+and bar speed (b = -0.018) — Jukic 2023 — so heavy sets stay far from
+failure, growth sets carry the near-failure work, and weekly volume is
+capped where growth-per-set is still efficient. Deloads at mode weeks 4 and
+8; week 12 is the transition (halved volume, optional re-test); post-horizon
+the app automatically returns to the frozen base plan. The nutrition engine,
+guards, aggressive-cut math and offline contract are untouched; D2 sessions
+keep their own namespaced set logs (G| keys) so no base-plan log, check or
+note is ever re-keyed or corrupted. Honest ceilings stated in the app:
+muscle quality (specific tension) moves little (+9% long-term between
+trained and untrained; +12% in 6-month novices); size carries force; RFD may
+not improve at all in trained lifters (Nakatani 2024). The evidence anchors
+stay live-web links (Rules tab); no third-party papers are bundled.
+
+v5.0 · THE ONE TRAINING METHOD — MAXIMUM MEASURABLE MUSCLE GROWTH (major edition)
+
+The training domain's core objective is now: maximize the rate of MEASURABLE
+skeletal-muscle growth (cross-sectional area / lean mass) per unit of
+recoverable training stress, distributed to serve the shoulder:waist V-taper.
+Exactly ONE method ships — the single best-supported structure the research
+derived. There is no training mode menu, no toggle, no variant: the base plan
+IS the method, for every body, every week. The nutrition domain is FROZEN
+byte-for-byte; Aggressive Cut remains the product's ONLY opt-in feature —
+nutrition-exclusive, default OFF, never changing a workout (THE WALL).
+
+The method in one paragraph: a 6-day Upper/Lower/Upper/Lower/Upper/Detail
+split where every sub-component of all 11 muscle groups is trained 2-3x/week
+with straight sets inside the 5-10 fractional-sets high-efficiency weekly
+tier (Pelland et al. 2026, Sports Medicine, 67-study dose-response
+meta-regression: the first detectable increment beyond 4 weekly sets costs
+~6 additional sets in the 5-10 band; per-session diminishing returns begin
+near ~11 fractional sets — Remmert et al. 2026, Sports Medicine; published
+Dec 2026, cited as the 2025 preprint in v5.0.0). Compounds run 6-10 reps at
+RIR 1-2; isolations 8-15 at RIR 0-1 (closer to failure grows more —
+Robinson et al. 2024; failure itself is not required — Wu et al. 2026,
+20 RCTs). Rest is fixed: 120-180 s compounds, 60-90 s isolations (Singer et
+al. 2024; Grgic et al. 2018), never reduced in any training year. Tempo is
+controlled (2-3 s eccentric, 1 s stretched-position hold, deliberate
+concentric — Enes et al. 2025: tempo differences are trivial); every set is
+full ROM with the exercise chosen for its long-length stretch — seated leg
+curl (hams +14.1% vs +9.3% prone, Maeo 2021), overhead triceps (+28.5% vs
++19.6%, Maeo 2023), standing calf (+12.4% vs +1.7% gastroc, Kinoshita
+2023), incline curl (biceps +22.1% vs +18.9%, Kobayashi 2026), leg
+extension for rectus femoris (+13.2% vs +1.1% via leg press, Kinoshita
+2026). Lengthened partials were rejected (parity with full ROM — Wolf et
+al. 2025). Overcoming isometrics were REMOVED: their growth rate
+(0.86-1.69%/wk at long lengths, Oranchuk et al. 2019) is an order below the
+dynamic trials' — isometric work survives only as the frozen waist
+safeguard (obliques/TVA yielding holds), grip and anti-rotation. Deloads
+stay on the template clock (weeks 4/8/12/19/25/30/36/42/48) — one-week
+deloads cost no measurable growth (Coleman et al. 2024; Pancar et al.
+2026). Phase structure: B1 Growth Foundation (wks 1-13) ramp, B2
+Accumulation (14-30) + B3 Intensification (31-48) at the full efficiency
+tier (RIR tightens in B3), B4 Reveal (49-52) at the minimum effective dose
+during the deficit; the season then repeats.
+
+Honest ceilings (confidence-flagged): untrained whole-muscle growth is
+about 5-20% in 12 weeks depending on muscle and measurement (MRI-grade
+trials: quadriceps +4.9-7.1%, elbow flexors +17-22%, gluteus maximus +9%);
+trained lifters gain markedly less (MPS dampens with training age — Damas
+et al. 2015) and year-2 gain is roughly half of year-1. The tape reads
+later: its measurement error is ~2.4-3% of girth (Nel et al. 2024), so
+visible taper movement is a months-to-years signal. No PED claims, no
+medical claims — educational tool only.
+
+The complete findings matrix (every decision variable, every opened source
+with effect sizes), the search log, rejected alternatives with reasons, and
+the Appendices A/B/C ledgers live in the project report
+(vtaper-enhancement-report-v18.md) and in the app's Rules tab ("The ONE
+method" section) with the live citation chain — they are NOT duplicated
+here. The v4.10 D2 pointer above is retained as history. Live weekly
+working-set totals: 113 / 144 / 144 / 102 (B1 / B2 / B3 / B4).
+
+The full audited protocol text follows on the next pages.
+v5.0.1 - THE GROWTH-EDITION RECONCILIATION PASS (previous edition)
+------------------------------------------------------------------
+1. NO TRAINING DATA, NO NUTRITION MATH, NO GUARDS CHANGED. This pass
+   reconciles copy and tests to the v5.0 growth edition after the
+   paradigm switch: the front matter's ONE WORKOUT FOR EVERY BODY
+   paragraph still promised the retired 6-12-s overcoming-isometric overlay
+   for all 11 groups - contradicting the v5.0 removal. It now states
+   the yielding-hold truth (waist safeguard, grip, anti-rotation).
+   The warm-up's primer step is labeled "potentiation primer" everywhere
+   (an earlier draft of this document used the retired neural-era name for
+   that step; the step itself is unchanged).
+2. LIVE copy re-anchored: the per-session meta-regression is now cited to
+   its published version (Remmert et al. 2026, Sports Medicine - the 2025
+   preprint was cited in v5.0.0); the potentiation primer is anchored to
+   acute potentiation evidence (3 x 4 s isometric squats raised jump
+   height for up to 9 min in trained men - Kozlenia & Domaradzki 2024,
+   JSCR); progression copy states the growth bands (compounds 6-10 reps,
+   isolations 8-15; deloads halve the yielding holds' sets and durations).
+3. The engine suite re-runs green with the reconciled assertions; both
+   multi-year simulations re-run byte-identical to the v5.0.0 baseline
+   (the frozen domains are provably untouched). The nutrition engine,
+   aggressive-cut math and all guards are byte-identical. Version chain
+   5.0.0 -> 5.0.1 (package, lockfile, APP_VERSION, README, PDF cover and
+   metadata, this header). SHELL_CACHE v22 -> v23 (shell copy changed);
+   DOCS_CACHE v6 -> v7 (these PDF bytes changed).
+
+v5.0.2 - THE PRE-PUBLISH CLEANUP & POLISH PASS (previous edition)
+------------------------------------------------------------------
+1. PROGRESSIVE DISCLOSURE EVERYWHERE (relocation, not deletion). One
+   reusable "Science & sources" affordance (labelled button, >=44x44 hit
+   area, aria-label naming its topic) opens the app's existing full-screen
+   sheet pattern with the existing focus-trap hook: focus enters the sheet,
+   cycles inside it, returns to the opening button on close. The sheets
+   carry the relocated derivations, the cited sources as live links with
+   confidence flags, and an explicit "what this does NOT change" list; they
+   work offline (the app's own bytes) while citation links stay live-web
+   anchors. The aggressive-cut consent panel now reads: one status line per
+   tier (tolerance + measured/DESIGN status), ONE shared line for the
+   whole group (protein dose + every hard rail identical at every tier),
+   and the science - Garthe 2011 both arms, the Forbes-projected maximal
+   tier, the DESIGN-interpolated balanced tier, the ~13 kcal/kg FFM/day
+   economics, the full rails list - one tap away. The sheet layers ABOVE
+   the onboarding dialog, returns focus to its button, and closing it never
+   dismisses onboarding or loses staged form values (asserted in the UI
+   gates). The same pattern ships on the Today aggressive banner, the Fuel
+   card's engine notes (the engine's safety voice - clamps, guards,
+   refusals, holds - stays INLINE; the explanatory notes render verbatim
+   one tap away), the tape measurement standard, the weekly-log and
+   profile-sync mechanics, the Diagnostics offline contract, and the Rules
+   nutrition/aggressive sheets gained scannable subheads. Safety stays
+   inline everywhere: the tier tolerance + DESIGN/measured status, the
+   named binding constraint and its magnitude, the named refusals, the
+   confirmation checkbox, the save-blocked-without-confirmation behavior.
+2. LIVE-DOCUMENT RECONCILIATION (Job 3 of the audit). The pre-publish
+   audit (prepub-audit.md) verified every named drift before any edit:
+   fixed in the live text - A7's "RIR 3-4 / 99 sets/wk / 99->138->126->115"
+   (live: RIR 2 compounds at 113 sets/wk; 113/144/144/102), C1's Tuesday
+   and Saturday emphasis rows (the live Saturday runs calves, light
+   hamstring hinge, brachialis/forearms, grip, rectus + waist-safeguard
+   holds; NO delt work; isolations reach RIR 0-1 in B2/B3), C7's
+   "Saturday always stays low-fatigue (RIR 3-4)" (the live sentence now
+   states the detail & safeguard session), C9's retired weekly
+   rope-conditioning cycles + optional rowing LISS (rowing machine off the
+   whitelist since v2.1 - RETIRED AS LIVE CONTENT; rope lives only in the
+   daily warm-up), A8's dangling C9 pointer, the A1 "Pelland 2025" year
+   label (unified to Pelland 2026 - the 2026-issue Sports Medicine paper,
+   pub. Dec 2025), and Section B's coverage table (regenerated from
+   planner.json - the old rows carried the retired neural numbers). C3/C4
+   were regenerated and asserted BYTE-IDENTICAL to the shipped bytes
+   (planner unchanged). The v2.0 history in A5 and the explicitly-labelled
+   history sections are untouched.
+3. A PERMANENT DRIFT GUARD joined the engine suite: it parses planner.json
+   and asserts the document's live claims (isometric presence/absence,
+   weekly totals, rep/RIR/rest bands, Saturday's effort, coverage floors)
+   and bans the retired-live strings, with a per-claim diff message on
+   failure.
+4. NO ENGINE MATH, NO TRAINING DATA CHANGED. nutrition.ts, cycles.ts and
+   bodyfat.ts are byte-frozen; planner.json is byte-identical to
+   v5.0.0/v5.0.1/v5.0.2-defects; the tier VALUES (0.3/0.45/0.6), every
+   guard, rail, refusal and the consent requirement are untouched. Both
+   multi-year simulations re-run byte-identical. Version chain stays
+   5.0.2 (this pass finalizes the release: the four-defects zip is
+   superseded by this final artifact). SHELL_CACHE v24 -> v25 (the shell
+   bytes change - disclosure copy); DOCS_CACHE v7 -> v8 (these PDF bytes
+   change - the reconciliation + version strings); ASSET_CACHE stays v1.
+
+v5.1.0 - THE EQUIPMENT SUBSTITUTION SYSTEM (previous edition)
+------------------------------------------------------------------
+1. PRACTICAL ACCOMMODATION WITHOUT PROGRAMMATIC COMPROMISE. The v2.1
+   26-item machine-first whitelist (the appendix below) remains the SINGLE
+   source of truth for the program's stimulus and safety choices - nothing
+   in the prescription changes. New: a Gym Equipment editor (Train tab)
+   lets a user mark any of the 26 whitelist items unavailable in their gym
+   and name a CUSTOM alternative (free text, max 64 characters, stripped of
+   HTML/script tags on entry, on every store write and on import). The
+   substitution RENAMES the slot in the Train tab - "[Canonical] (Sub:
+   [user's alternative])" - and every logged set is stamped with BOTH the
+   canonical whitelist item and the substitute actually used (the JSON
+   backup and the new set-log CSV export reflect what the user actually
+   did). The state (equipmentOverrides) is local-only: the editor works
+   100% offline and makes no external requests; a backup round-trip
+   preserves it through a hardened sanitizer (unknown keys dropped, sparse
+   normalization, substitute strings tag-stripped and capped).
+2. THE SUBSTITUTION RULE (frozen): a substitute is a practical
+   accommodation, NOT a programmatic redesign. Sets, reps, RIR, tempo and
+   rest are FROZEN; planner.json, the coverage audit and every engine read
+   the canonical slots and never see the substitute; the periodization, the
+   volume math and the 11-group coverage invariants are untouched. The app
+   assumes the substitute fulfills the same movement pattern - if it does
+   not, that is user error, not an engine failure. No automatic re-routing
+   of the workout exists: the app renames slots, it never generates a new
+   program.
+3. HONESTY. Substituting a fixed-path machine with a less-stable
+   free-weight version increases lumbar/sheer demand - the protocol's A6
+   torso/leg analysis CHOSE machine squat/hinge/press patterns to reduce
+   lumbar shear on the long-leg frame (C10 proportion safeguards), and the
+   chest-supported row removes lumbar shear by design. The editor surfaces
+   a one-line caution for the stability-class items (e.g., hack squat,
+   leg press, chest-supported row) when they are marked unavailable, and a
+   neutral pattern-assumption note for the rest. No medical claims are made
+   about user-chosen substitutes.
+4. Verification: the engine suite re-runs green with new assertions for
+   the whitelist data (26 items, all 35 equipment-mapped planner slots
+   resolve), the sanitizer (script-tag stripping, the 64-char cap, unknown
+   keys dropped), state mutation + reset, and the rendering/source
+   contracts; the frozen engines (nutrition.ts, cycles.ts, bodyfat.ts) are
+   byte-identical; planner.json is byte-identical; both multi-year
+   simulations re-run byte-identical. Version chain 5.0.2 -> 5.1.0
+   (package, lockfile, APP_VERSION, README, PDF cover/subtitle/metadata,
+   this header). SHELL_CACHE v25 -> v26 (the shell bytes change - the
+   Train tab gains the editor + substituted display names); DOCS_CACHE
+   v8 -> v9 (these PDF bytes change - this section); ASSET_CACHE stays v1.
+
+v5.1.1 - TEMPORAL REACTIVITY - THE ZOMBIE-DAY FIX (previous edition)
+------------------------------------------------------------------
+1. THE DEFECT (a physiological safety defect). The date object lived only
+   at render time: the Today tab called the program clock per render, the
+   Train and Log tabs captured the day/week ONCE into component state at
+   mount, and NOTHING subscribed to the passage of time. An app left open
+   (or suspended in the background) across midnight kept serving the
+   previous day's nutritional targets and training session - a Rest-Day
+   user could see Training-Day calories (and vice versa), an immediate
+   misalignment with the engine's periodization.
+2. THE FIX - TEMPORAL REACTIVITY (a hybrid observer, zero dependencies,
+   fully offline). A useToday() hook backed by a pure temporal clock
+   re-derives the local date (and the program position) the moment the
+   local calendar day changes, and re-renders Today, Train, Log, the
+   warm-up sheet and the shell. The observer: a 60-second foreground
+   heartbeat; an IMMEDIATE state shock on document visibilitychange the
+   millisecond the tab becomes visible again (throttled background timers
+   cannot be trusted to fire on time; Periodic Background Sync cannot run
+   at midnight-scale granularity and requires an installed PWA anyway); a
+   cross-tab storage-event wake (another tab's write also refreshes this
+   tab's date AND its whole store state); pageshow (bfcache restore) and
+   window focus as additional wake signals. NO SERVER TIME: the clock
+   reads the local clock only - no network request exists anywhere in it.
+3. DST AND TIMEZONE SAFETY (by construction). Rollover detection compares
+   LOCAL CALENDAR LABELS (YYYY-MM-DD from the local calendar fields), never
+   epoch-millisecond midnight arithmetic: a 23-hour spring-forward day
+   and a 25-hour fall-back day each advance the label EXACTLY once (a
+   repeated wall hour yields the same label; a skipped hour yields the
+   same label); the program clock keeps counting WHOLE local calendar
+   days across DST transitions (never 23 h / 25 h epoch math). Dateline
+   travel is the same mechanism - the next check (the visibility shock
+   on open) sees the new local label and the app resets to the new local
+   Today immediately. Follow semantics: the Train session view and the Log
+   week selector ADVANCE on a rollover only while they are still "on
+   today" (a browsed week/day is never yanked); the Log auto-advance never
+   fires while the weekly grid holds uncommitted edits; a subtle
+   Day-Advanced toast confirms the refresh when the user is present.
+4. Verification: the engine suite gains section 76 - the midnight
+   rollover (23:59 -> 00:01 advances the label; the program week
+   increments exactly at week edges), the zombie tab (hidden + 24 h +
+   visible -> the state advanced IMMEDIATELY on the visibility event,
+   with the heartbeat provably NOT fired), DST spring-forward and
+   fall-back walked at 30-minute cadence inside a real America/New_York
+   timezone child process (exactly one advance per local midnight; the
+   23 h / 25 h days verified as such), the dateline jump, the cross-tab
+   storage wake, the snapshot-identity discipline (no spurious
+   re-renders), and THE WALL (the frozen engines never reference the
+   clock; nutrition/cycles/bodyfat/coverage/planner/progression bytes
+   untouched; planner.json byte-identical). Browser time-travel UI gates
+   (Chromium + Firefox + offline leg) patch the Date constructor in-page
+   and assert the live UI re-derives. Version chain 5.1.0 -> 5.1.1
+   (package, lockfile, APP_VERSION, calibration ship string, README, PDF
+   cover/subtitle/metadata, this header). SHELL_CACHE v26 -> v27 (the
+   shell bytes change - the temporal hook + the component re-wiring);
+   DOCS_CACHE v9 -> v10 (these PDF bytes change - this section);
+   ASSET_CACHE stays v1.
+
+v5.2.0 - THE BRAND-AGNOSTIC EQUIPMENT LEXICON & BIOMECHANICAL ALTERNATIVES (previous edition)
+---------------------------------------------------------------------------
+1. THE PROBLEM. The v5.1.0 substitution system let a user mark a whitelist
+   machine unavailable and name a custom alternative, but the canonical
+   names, the placeholder example and parts of the stimulus notes leaned on
+   proprietary brand names ("3D Smith hip thrust", "e.g. Prime Fitness
+   Incline Press") - confusing for users whose gyms carry different brands,
+   and the system offered no pre-validated substitute for a user who simply
+   does not know one.
+2. THE BRAND BAN (M1 - biomechanical translation). Proprietary brand names
+   (3D Smith, Hammer Strength, Prime Fitness, Technogym, Cybex, Life
+   Fitness, Nautilus, Matrix, and the rest of the banned list) are removed
+   from the canonical names, the UI placeholder, the stimulus notes and the
+   honesty cautions. Every one of the 26 whitelist items is now named by a
+   brand-agnostic biomechanical descriptor - movement pattern, resistance
+   profile, stability requirement, muscle length targeted: "3D Smith hip
+   thrust machine" -> "plate-loaded hip thrust machine with fixed vertical
+   path"; "Commercial Smith machine paired with an adjustable weight bench"
+   -> "fixed-track barbell station with adjustable bench"; the free-weight
+   tier's "hammer/EZ reverse curls" -> "neutral-grip/EZ reverse curls".
+   The planner's own slot labels (the frozen exercise names the engines and
+   the coverage audit read) are BYTE-FROZEN DATA and stay untouched; the
+   brand-agnostic translation happens at the RENDER layer only - Train
+   displays "Fixed-track incline press 30°", "Machine hip thrust (fixed
+   path)", "Fixed-track standing calf raise", "DB neutral-grip curl" while
+   the data underneath is identical (the WALL holds; planner.json
+   byte-identical).
+3. THE ALTERNATIVES MATRIX (M2 - every item, two researched alternatives
+   plus a documented trade-off). Each whitelist item now carries: a
+   legitimate MACHINE alternative and a legitimate FREE-WEIGHT or
+   BODYWEIGHT alternative that preserve the PRIMARY stimulus (the same
+   movement pattern, target muscle and length emphasis), plus a per-item
+   trade-off warning. The grounding is the protocol's own citations plus
+   the v5.2.0 research batch: seated vs prone leg curl (Maeo 2021 - the
+   long-head +14.4% vs +6.5% length contrast), Nordic hamstring curl EMG
+   (Krommes 2021: 65-82% peak), unsupported-row lumbar load (Fenwick
+   2009), back-squat vs hack-squat trunk demand (Clark 2019), belt-squat
+   erector sparing (Joseph 2020: -45-52% lumbar-erector activation at
+   similar leg demand), the thrust-pattern argument (Plotkin 2023),
+   machine-vs-bench clavicular-pec activity (Muyor 2023), leg-press vs
+   squat quad activity (Sjoberg 2021; Martin-Fuentes 2020), cable vs
+   dumbbell lateral raises (Larsen 2025 - similarly effective), Roman-chair
+   vs machine back-extension patterns (Andersen 2021) and curl grip EMG
+   (Marcolin 2018). The Equipment editor surfaces the pair as
+   quick-select chips the moment an item is toggled OFF - a tap fills the
+   alternative input (still editable, still sanitized); the custom text
+   input remains for hyper-specific gym equipment; the trade-off warning
+   renders below (the A6/C10 lumbar-shear cautions rewritten in
+   brand-agnostic terms).
+4. Verification: the engine suite gains section 77 - the banned-brand
+   regex over the whole lexicon surface (zero matches), the 26/26
+   alternatives coverage with trade-off warnings, the display-map
+   completeness (every frozen slot label that carries a brand term has a
+   brand-agnostic render label), the chips/placeholder source contracts,
+   and the re-run of the v5.1.0 hardening battery under the new display
+   contract. UI gates (Chromium + Firefox) walk the chips end-to-end
+   (tap -> fill -> persist -> Train renders the substituted, brand-free
+   label); the live gates re-run on the preview URL. The engines, the
+   nutrition math, the periodization and the coverage audit are untouched;
+   both simulations byte-identical. Version chain 5.1.1 -> 5.2.0 (package,
+   lockfile, APP_VERSION, calibration ship string, README, PDF
+   cover/subtitle/metadata, this header). SHELL_CACHE v27 -> v28 (the
+   shell bytes change - the lexicon + the alternative chips + the display
+   map); DOCS_CACHE v10 -> v11 (these PDF bytes change - this section);
+   ASSET_CACHE stays v1.
+v5.2.1 - EQUIPMENT-NAME INTEGRITY: THE USER'S NAMES ARE THE DEFAULT (previous edition)
+-------------------------------------------------------------------------
+1. THE DEFECT. The v5.2.0 pass rewrote all 26 canonical equipment names
+   wholesale into brand-agnostic biomechanical descriptors with no per-name
+   justification and no record of what changed or why. Those 26 names are the
+   owner's actual gym inventory - silently rewriting them breaks the ability
+   to identify the machine on the gym floor, changes what the set log and
+   the CSV record, and defeats the substitution system, which exists so the
+   USER decides alternatives.
+2. THE FIX (name integrity). The approved baseline is the owner's list AS
+   GIVEN - casing, spacing, slashes, hyphens and word order preserved
+   verbatim: item 6 "chest-supported row machine" carries a NON-BREAKING
+   HYPHEN (U+2011; rendered as a plain hyphen in this WinAnsi text edition -
+   the documented encoding exception; the data stays byte-exact everywhere
+   else), item 14 the ordinary ASCII hyphen, items 8/18/24/26 their given
+   casing. The canonical names are anchored to an independent committed
+   fixture (tests/fixtures/canonical-equipment.json) - the byte-exact guard
+   compares the shipped list to that file, never to the module under test.
+   The v5.2.0 display-map translation is REVERTED: Train renders the
+   planner's own frozen slot labels verbatim again. This appendix is the
+   DERIVED surface - its 26 names now match the baseline character for
+   character (casing included), never the reverse. The brand ban as applied
+   to canonical names is RESCINDED: "3D Smith", "Commercial Half Rack",
+   "Commercial Smith", "Olympic" and "Prone Leg Curl Machine" are the
+   owner's machines; no banned-brand assertion may ever again target the
+   canonical list (any brand scan is scoped to the suggestion layer).
+3. THE CHANGE TABLE. Canonical-name changes: ZERO - the owner's names ship
+   as given. Two sanctioned rows on derived surfaces only: (b) the PDF
+   text-layer glyph substitution for item 6's U+2011 (WinAnsiEncoding has
+   no glyph; documented + tested, the data byte-exact in app/CSV/JSON) and
+   (d) the substitute-input placeholder becomes the fixed brand-neutral
+   example "e.g. chest press machine, bands, pull-up bar". Every row is
+   recorded in tests/fixtures/equipment-change-table.json with its
+   necessity class, reason, evidence and touched surfaces.
+4. THE CONTRACT. Substitution stays strictly USER-INITIATED: the app never
+   marks a machine unavailable, never pre-fills a substitute and never
+   applies an alternative on the owner's behalf - not on first run, not on
+   import, not on reset. Default state: all 26 available, zero overrides.
+   The researched alternatives (v5.2.0) are retained as INERT, explicitly
+   labelled suggestion chips inside the detail sheet of an item the user
+   has ALREADY toggled unavailable; a tap fills the substitute field and
+   nothing commits until the user saves. An available item renders its
+   baseline name unchanged; an unavailable item renders that name plus the
+   user's own substitute; the set log stamps the whitelist id and the
+   substitute actually used; the set-log CSV carries the baseline names
+   verbatim in the canonical column (comma-bearing fields quoted per RFC
+   4180) and the user's string in the substitute column. The sanitizer
+   cleans the user's free text only and never transforms, normalizes or
+   rewrites a canonical name.
+5. Verification: the engine suite gains section 78 - the byte-exact
+   fixture guard, the change-table completeness guard, the Unicode guard
+   (U+2011 survives export/import round-trips; no NFKC/NFKD anywhere on
+   the canonical path), the RFC 4180 CSV guard (item 26 survives as ONE
+   field), the no-auto-substitution guard (fresh store/import/reset all
+   carry an empty override map), the mapping-integrity guard (every
+   exercise slot resolves to its original canonical id; the (#N) tags,
+   the planner bytes, the coverage totals and both simulations are
+   unchanged), and the no-duplicated-literal guard (no app module outside
+   the canonical module hard-codes an equipment name). The UI + live gates
+   (Chromium + Firefox) verify the 26 baseline names render, the U+2011
+   code point in the editor, the comma-bearing item 26 in the editor and
+   the CSV, the chips' fill-only contract and the placeholder string.
+   Version chain 5.2.0 -> 5.2.1 (package, lockfile, APP_VERSION,
+   calibration ship string, README, PDF cover/subtitle/metadata, this
+   header). SHELL_CACHE v28 -> v29 (the shell bytes change - the restored
+   names, the reverted display map, the placeholder); DOCS_CACHE v11 ->
+   v12 (these PDF bytes change - this section + the re-anchored appendix);
+   ASSET_CACHE stays v1.
+
+v5.2.2 - EQUIPMENT-NOTE INTEGRITY: EVERY FACT FROM THE LIVE PLANNER (this edition)
+-------------------------------------------------------------------------
+1. THE DEFECT (a class, not an instance). The equipment editor's
+   "Why this was chosen" notes and this appendix's "Use in this plan"
+   column were editorial strings transcribed from the v2.1 whitelist
+   document - prose written for the RETIRED neural edition and carried
+   forward unchanged by later passes. Worked examples: item 24's note
+   claimed "Incline press (Mon/Fri)" while the LIVE planner places the
+   incline Smith press on MON only (Friday's session opens with the
+   low-to-high cable fly); the standing calf runs Tue + Sat. Item 11's
+   column claimed "Mon/Wed/Fri pulldowns" while the live menu places the
+   pulldowns on Mon + Fri (Wednesday's vertical pull is the assisted
+   chin-up on #10). Item 9's NOT USED reason cited "solo heavy 2-5-rep
+   work" - a retired rep range; the live compounds run 6-10 reps at RIR
+   1-2. Item 5's column claimed "2 light Sat glute-med sets" - a
+   placement that does not exist in any live Saturday session. Item 18's
+   "Core: Thu barbell RDL" label was also neural-era prose: NO planner
+   slot maps to the rack (the barbell RDL runs on #26's implements; the
+   rack anchors #12's hip-thrust pain alternative) - a label is a fact
+   too, and the computed classification is Fallback.
+2. THE FIX (two layers, explicitly separated). FACTS come from data,
+   never from prose: a single generator (lib/equipmentFacts.ts) derives
+   from planner.json + the frozen exercise-to-id map, for every whitelist
+   item, the exact (slot, day, rep-range) set it serves in every
+   mesocycle; the factual clause of every note and every appendix row is
+   a rendering of that table (e.g. #24: "Incline Smith press 30° (Mon;
+   6-10 reps); Smith standing calf raise (Tue, Sat; 8-12 / 10-12
+   reps)"). RATIONALE is a short editorial string anchored to the live
+   edition's own reasoning (the long-length stretch selection, full ROM,
+   machine-first stability, the proximity-to-failure policy, the A6/C10
+   lumbar-shear rules; trials named are already in the project's ledger:
+   Maeo 2021/2023, Kinoshita 2023, Muyor 2023, Vispute 2011, Plotkin
+   2023 et al.) - it states no days, exercises, frequencies or
+   prescription ranges. Retired-edition rationale may appear only in
+   labelled history, never as a current reason. The classification
+   (Core/Fallback/Optional/NOT USED/duplicate) is COMPUTED from actual
+   slot usage. This appendix's 26 rows are REGENERATED from the generator
+   (never hand-typed); the editor renders the same generated clause plus
+   the bounded rationale. No canonical name is renamed, no slot is
+   re-mapped, no training value changes (planner.json byte-frozen; both
+   simulations byte-identical).
+3. THE OTHER DEFECT - the example in the input. The "Alternative
+   Equipment (what your gym actually has)" field carried a placeholder
+   example (v5.1.0 shipped "e.g. Prime Fitness Incline Press"; v5.2.1
+   "e.g. chest press machine, bands, pull-up bar"). The input now ships
+   with NO placeholder at all: the label alone carries the instruction,
+   and no example, brand, machine class, implement list or "e.g."
+   construction appears in the label, the helper copy, the aria or the
+   preview line. The label text, the 64-character cap, the live
+   sanitizer, the sparse-override contract, the "(Sub: not set)"
+   honest fallback, the set-log stamping and the reset flow are
+   unchanged. The researched alternatives stay as the sanctioned inert
+   suggestion chips (a selection interaction, not field copy).
+4. Verification: the engine suite gains section 79 - the note-fact
+   guard (re-derived independently from planner.json; a hand-typed day
+   fails the build), the classification guard, the retired-rationale
+   guard (the neural-era strings banned from the live note surfaces),
+   the no-hard-coded-facts guard, the no-example guard (a reintroduced
+   placeholder or "e.g." in the field's copy fails the build), plus the
+   re-asserted canonical-name and substitution-contract guards. The
+   appendix-fact guard re-derives every "Use in this plan" row from the
+   planner. New UI + live gates (verify-ui-v522 / verify-live-v522)
+   verify the corrected notes render and the field renders EMPTY.
+   Version chain 5.2.1 -> 5.2.2 (package, lockfile, APP_VERSION,
+   calibration ship string, README, PDF cover/subtitle/metadata, this
+   header). SHELL_CACHE v29 -> v30 (the editor's rendered notes + the
+   empty input change the shell bytes); DOCS_CACHE v12 -> v13 (the
+   re-derived appendix + this section change the PDF bytes); ASSET_CACHE
+   stays v1.
